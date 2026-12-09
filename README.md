@@ -4,11 +4,20 @@ Extracts the tables and text of Vietnamese financial reports (BCTC) from PDFs / 
 See `README_FLOW.md` for the end-to-end flow, commands and result folders, and `REPRODUCE.md` for how to
 reproduce every result table of the report (data, model files, commands).
 
+## License
+
+- **Code**: GNU Affero General Public License v3.0 (AGPL-3.0) - see [`LICENSE`](LICENSE).
+  You may use, modify and redistribute it; if you distribute it or run a modified version as a network service,
+  you must release your source code under the same licence.
+- **Data** (`data/ocr_labels/`, `data/yolo_labels/`): Creative Commons Attribution 4.0 (CC BY 4.0) -
+  see [`data/LICENSE.md`](data/LICENSE.md). You may reuse it for any purpose with credit to the FinSightAI team.
+
 ## Layout
 
 ```
 pipeline_full/
 ├── main.py                 ← ENTRY POINT (steps 1..9, step 10 optional)
+├── LICENSE                 ← code licence (AGPL-3.0)
 ├── requirements.txt
 ├── requirements-lock.txt
 ├── requirements-eval.txt
