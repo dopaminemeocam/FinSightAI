@@ -1,0 +1,517 @@
+{
+  "ocr": [
+    {
+      "text": "STT",
+      "bbox": [
+        0,
+        9,
+        82,
+        35
+      ]
+    },
+    {
+      "text": "Tên đơn vị",
+      "bbox": [
+        91,
+        9,
+        279,
+        42
+      ]
+    },
+    {
+      "text": "Địa chi",
+      "bbox": [
+        714,
+        9,
+        841,
+        42
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        0,
+        36,
+        67,
+        41
+      ]
+    },
+    {
+      "text": "Chi nhánh tổng công ty cổ phần dịch vụ",
+      "bbox": [
+        96,
+        76,
+        687,
+        116
+      ]
+    },
+    {
+      "text": "Số",
+      "bbox": [
+        716,
+        77,
+        781,
+        109
+      ]
+    },
+    {
+      "text": "1",
+      "bbox": [
+        0,
+        82,
+        37,
+        107
+      ]
+    },
+    {
+      "text": "73,",
+      "bbox": [
+        780,
+        80,
+        849,
+        113
+      ]
+    },
+    {
+      "text": "Đường 30/4",
+      "bbox": [
+        843,
+        81,
+        1069,
+        114
+      ]
+    },
+    {
+      "text": "Phường",
+      "bbox": [
+        1073,
+        81,
+        1205,
+        114
+      ]
+    },
+    {
+      "text": "Kỹ thuật dầu khí việt nam - công ty tàu",
+      "bbox": [
+        98,
+        113,
+        677,
+        151
+      ]
+    },
+    {
+      "text": "CONTENDED",
+      "bbox": [
+        186,
+        109,
+        236,
+        116
+      ]
+    },
+    {
+      "text": "Thắng Nhất,",
+      "bbox": [
+        716,
+        113,
+        924,
+        150
+      ]
+    },
+    {
+      "text": "Thành phố Vũng",
+      "bbox": [
+        923,
+        112,
+        1205,
+        151
+      ]
+    },
+    {
+      "text": "Conters",
+      "bbox": [
+        1176,
+        117,
+        1205,
+        123
+      ]
+    },
+    {
+      "text": "Dịch vụ Dầu khí",
+      "bbox": [
+        98,
+        150,
+        339,
+        187
+      ]
+    },
+    {
+      "text": "Tàu, Việt Nam",
+      "bbox": [
+        715,
+        154,
+        935,
+        187
+      ]
+    },
+    {
+      "text": "2",
+      "bbox": [
+        0,
+        229,
+        40,
+        254
+      ]
+    },
+    {
+      "text": "Chi nhánh tổng công ty cổ phần dịch vụ",
+      "bbox": [
+        96,
+        223,
+        681,
+        261
+      ]
+    },
+    {
+      "text": "Số 55A Đường 30/4, Phường",
+      "bbox": [
+        716,
+        223,
+        1205,
+        297
+      ]
+    },
+    {
+      "text": "Thắng Nhất,",
+      "bbox": [
+        715,
+        257,
+        925,
+        299
+      ]
+    },
+    {
+      "text": "Kỹ thuật Dầu khí Việt Nam - Công ty Cảng",
+      "bbox": [
+        98,
+        260,
+        698,
+        299
+      ]
+    },
+    {
+      "text": "Dịch vụ Dầu khí",
+      "bbox": [
+        98,
+        296,
+        339,
+        336
+      ]
+    },
+    {
+      "text": "Tàu, Việt Nam",
+      "bbox": [
+        716,
+        301,
+        936,
+        333
+      ]
+    },
+    {
+      "text": "3",
+      "bbox": [
+        0,
+        375,
+        40,
+        399
+      ]
+    },
+    {
+      "text": "Chi nhánh tổng công ty cổ phần dịch vụ",
+      "bbox": [
+        90,
+        368,
+        681,
+        407
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        130,
+        367,
+        165,
+        372
+      ]
+    },
+    {
+      "text": "Số 1, Đường 3 - Quân Hải",
+      "bbox": [
+        714,
+        367,
+        1205,
+        442
+      ]
+    },
+    {
+      "text": "Ký thuật Dầu khí Việt Nam - Công ty Dịch",
+      "bbox": [
+        90,
+        404,
+        686,
+        478
+      ]
+    },
+    {
+      "text": "Nam",
+      "bbox": [
+        717,
+        447,
+        807,
+        473
+      ]
+    },
+    {
+      "text": "CHỈ THÂN THỊ TỔNG ÔNG TY CỔ CHÂN ĐỊNH VI",
+      "bbox": [
+        94,
+        512,
+        694,
+        625
+      ]
+    },
+    {
+      "text": "Cảng Hôn Lạ Xã Quảng Đông",
+      "bbox": [
+        716,
+        518,
+        1205,
+        592
+      ]
+    },
+    {
+      "text": "4",
+      "bbox": [
+        0,
+        520,
+        47,
+        546
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        100,
+        548,
+        176,
+        554
+      ]
+    },
+    {
+      "text": "Bình, Việt Nam",
+      "bbox": [
+        717,
+        592,
+        946,
+        625
+      ]
+    },
+    {
+      "text": "5",
+      "bbox": [
+        0,
+        667,
+        41,
+        692
+      ]
+    },
+    {
+      "text": "Chi nhánh tổng công ty cổ phần dịch vụ",
+      "bbox": [
+        95,
+        660,
+        681,
+        699
+      ]
+    },
+    {
+      "text": "Áp, Thanh Đức, Xã Long Đức,",
+      "bbox": [
+        715,
+        660,
+        1205,
+        738
+      ]
+    },
+    {
+      "text": "Kỹ thuật dầu khí việt nam - ban dự án",
+      "bbox": [
+        98,
+        697,
+        658,
+        735
+      ]
+    },
+    {
+      "text": "Nhiệt điện Long Phú",
+      "bbox": [
+        98,
+        736,
+        400,
+        771
+      ]
+    },
+    {
+      "text": "Việt Nam",
+      "bbox": [
+        715,
+        739,
+        866,
+        772
+      ]
+    },
+    {
+      "text": "6",
+      "bbox": [
+        0,
+        813,
+        40,
+        838
+      ]
+    },
+    {
+      "text": "Chi nhánh PTSC Abu Dhabi",
+      "bbox": [
+        95,
+        812,
+        503,
+        839
+      ]
+    },
+    {
+      "text": "Phòng 1721, Tầng 17, The Offices",
+      "bbox": [
+        717,
+        807,
+        1205,
+        848
+      ]
+    },
+    {
+      "text": "World",
+      "bbox": [
+        716,
+        849,
+        822,
+        879
+      ]
+    },
+    {
+      "text": "Trade",
+      "bbox": [
+        830,
+        849,
+        938,
+        876
+      ]
+    },
+    {
+      "text": "Center,",
+      "bbox": [
+        948,
+        849,
+        1075,
+        880
+      ]
+    },
+    {
+      "text": "Central",
+      "bbox": [
+        1083,
+        850,
+        1205,
+        880
+      ]
+    },
+    {
+      "text": "Contractionalists",
+      "bbox": [
+        856,
+        878,
+        925,
+        883
+      ]
+    },
+    {
+      "text": "Market, Al Markaziya, Abu Dhabi,",
+      "bbox": [
+        717,
+        886,
+        1205,
+        920
+      ]
+    },
+    {
+      "text": "UAE",
+      "bbox": [
+        718,
+        923,
+        806,
+        950
+      ]
+    },
+    {
+      "text": "7",
+      "bbox": [
+        0,
+        996,
+        40,
+        1023
+      ]
+    },
+    {
+      "text": "Văn phòng đại diên Tổng công ty Cổ phân",
+      "bbox": [
+        97,
+        990,
+        697,
+        1065
+      ]
+    },
+    {
+      "text": "Số 142, Đường Nguyễn Khuyên",
+      "bbox": [
+        716,
+        991,
+        1205,
+        1069
+      ]
+    },
+    {
+      "text": "Nội",
+      "bbox": [
+        98,
+        1067,
+        174,
+        1101
+      ]
+    },
+    {
+      "text": "Đa, Thành phố hà nội, việt nam",
+      "bbox": [
+        715,
+        1065,
+        1188,
+        1102
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        1171,
+        1068,
+        1205,
+        1073
+      ]
+    }
+  ]
+}

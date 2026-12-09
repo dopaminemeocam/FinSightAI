@@ -1,0 +1,400 @@
+{
+  "ocr": [
+    {
+      "text": "Công ty",
+      "bbox": [
+        3,
+        5,
+        103,
+        45
+      ]
+    },
+    {
+      "text": "Địa điểm",
+      "bbox": [
+        536,
+        5,
+        649,
+        41
+      ]
+    },
+    {
+      "text": "Tỷ lệ",
+      "bbox": [
+        851,
+        5,
+        922,
+        44
+      ]
+    },
+    {
+      "text": "Hoạt động chính",
+      "bbox": [
+        1072,
+        7,
+        1271,
+        42
+      ]
+    },
+    {
+      "text": "sở hữu",
+      "bbox": [
+        832,
+        50,
+        922,
+        83
+      ]
+    },
+    {
+      "text": "Dịch vu khai thác kho",
+      "bbox": [
+        986,
+        96,
+        1261,
+        124
+      ]
+    },
+    {
+      "text": "Rong Doi MV12 Private Limited",
+      "bbox": [
+        9,
+        116,
+        373,
+        143
+      ]
+    },
+    {
+      "text": "Singapore",
+      "bbox": [
+        573,
+        113,
+        699,
+        152
+      ]
+    },
+    {
+      "text": "33,00%",
+      "bbox": [
+        820,
+        115,
+        919,
+        143
+      ]
+    },
+    {
+      "text": "chứa nổi (FSO)",
+      "bbox": [
+        985,
+        125,
+        1160,
+        164
+      ]
+    },
+    {
+      "text": "Malaysia VietNam Offshore Terminal",
+      "bbox": [
+        9,
+        184,
+        449,
+        211
+      ]
+    },
+    {
+      "text": "Dịch vụ khai thác kho",
+      "bbox": [
+        986,
+        184,
+        1262,
+        211
+      ]
+    },
+    {
+      "text": "Malaysia",
+      "bbox": [
+        588,
+        197,
+        698,
+        234
+      ]
+    },
+    {
+      "text": "49,00%",
+      "bbox": [
+        820,
+        200,
+        919,
+        228
+      ]
+    },
+    {
+      "text": "(Labuan) Limited",
+      "bbox": [
+        11,
+        218,
+        209,
+        246
+      ]
+    },
+    {
+      "text": "chứa nổi (FSO)",
+      "bbox": [
+        985,
+        216,
+        1161,
+        249
+      ]
+    },
+    {
+      "text": "Dịch vụ khai thác kho",
+      "bbox": [
+        986,
+        268,
+        1261,
+        296
+      ]
+    },
+    {
+      "text": "Vietnam Offshore Floating Terminal",
+      "bbox": [
+        8,
+        284,
+        439,
+        313
+      ]
+    },
+    {
+      "text": "Malaysia",
+      "bbox": [
+        590,
+        301,
+        698,
+        335
+      ]
+    },
+    {
+      "text": "60,00%",
+      "bbox": [
+        819,
+        303,
+        919,
+        332
+      ]
+    },
+    {
+      "text": "nổi chứa, xử lý và xuất",
+      "bbox": [
+        986,
+        303,
+        1262,
+        331
+      ]
+    },
+    {
+      "text": "(Ruby) Limited",
+      "bbox": [
+        11,
+        320,
+        182,
+        349
+      ]
+    },
+    {
+      "text": "dầu thô (FPSO)",
+      "bbox": [
+        986,
+        336,
+        1166,
+        369
+      ]
+    },
+    {
+      "text": "Dịch vụ khai thác kho",
+      "bbox": [
+        985,
+        386,
+        1262,
+        423
+      ]
+    },
+    {
+      "text": "PTSC South East Asia Private Limited",
+      "bbox": [
+        8,
+        408,
+        449,
+        435
+      ]
+    },
+    {
+      "text": "Singapore",
+      "bbox": [
+        572,
+        405,
+        699,
+        442
+      ]
+    },
+    {
+      "text": "51,00%",
+      "bbox": [
+        825,
+        408,
+        919,
+        438
+      ]
+    },
+    {
+      "text": "chứa nổi (FSO)",
+      "bbox": [
+        986,
+        424,
+        1160,
+        457
+      ]
+    },
+    {
+      "text": "Dịch vụ khai thác kho",
+      "bbox": [
+        986,
+        473,
+        1264,
+        510
+      ]
+    },
+    {
+      "text": "PTSC Asia Pacific Private Limited",
+      "bbox": [
+        8,
+        512,
+        397,
+        539
+      ]
+    },
+    {
+      "text": "Singapore",
+      "bbox": [
+        572,
+        509,
+        699,
+        546
+      ]
+    },
+    {
+      "text": "51,00%",
+      "bbox": [
+        825,
+        512,
+        919,
+        540
+      ]
+    },
+    {
+      "text": "nổi chứa, xử lý và xuất",
+      "bbox": [
+        984,
+        508,
+        1265,
+        543
+      ]
+    },
+    {
+      "text": "dầu thô (FPSO)",
+      "bbox": [
+        986,
+        544,
+        1166,
+        577
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Chế tạo Giàn khoan Dầu",
+      "bbox": [
+        9,
+        600,
+        491,
+        632
+      ]
+    },
+    {
+      "text": "Dịch vụ chế tạo, lắp đặt",
+      "bbox": [
+        989,
+        603,
+        1262,
+        631
+      ]
+    },
+    {
+      "text": "Việt Nam",
+      "bbox": [
+        583,
+        616,
+        701,
+        654
+      ]
+    },
+    {
+      "text": "28,75%",
+      "bbox": [
+        823,
+        620,
+        919,
+        649
+      ]
+    },
+    {
+      "text": "khí",
+      "bbox": [
+        7,
+        636,
+        47,
+        665
+      ]
+    },
+    {
+      "text": "công trình dầu khí",
+      "bbox": [
+        988,
+        638,
+        1203,
+        666
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Cảng Tổng hợp Thị Vải",
+      "bbox": [
+        8,
+        694,
+        477,
+        726
+      ]
+    },
+    {
+      "text": "Việt Nam",
+      "bbox": [
+        583,
+        691,
+        701,
+        727
+      ]
+    },
+    {
+      "text": "21,46%",
+      "bbox": [
+        829,
+        694,
+        919,
+        724
+      ]
+    },
+    {
+      "text": "Dịch vụ căn cứ cảng",
+      "bbox": [
+        985,
+        689,
+        1225,
+        730
+      ]
+    }
+  ]
+}

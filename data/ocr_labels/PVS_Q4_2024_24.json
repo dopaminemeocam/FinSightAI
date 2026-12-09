@@ -1,0 +1,256 @@
+{
+  "ocr": [
+    {
+      "text": "Bộ phận Kinh doanh",
+      "bbox": [
+        11,
+        11,
+        264,
+        41
+      ]
+    },
+    {
+      "text": "Hoạt động",
+      "bbox": [
+        478,
+        7,
+        615,
+        46
+      ]
+    },
+    {
+      "text": "Dịch vụ tàu kỹ thuật dầu khí",
+      "bbox": [
+        12,
+        65,
+        362,
+        93
+      ]
+    },
+    {
+      "text": "Cung cấp dịch vụ cho thuê và cho thuê lại tàu dịch vụ dầu khí",
+      "bbox": [
+        481,
+        64,
+        1249,
+        96
+      ]
+    },
+    {
+      "text": "Dịch vụ cung ứng kho nổi chứa, xử",
+      "bbox": [
+        11,
+        117,
+        456,
+        148
+      ]
+    },
+    {
+      "text": "lý và xuất dầu thô (FSO,FPSO)",
+      "bbox": [
+        10,
+        157,
+        392,
+        185
+      ]
+    },
+    {
+      "text": "nổi chứa, xuất dầu thô (\"FSO\"), kho nổi chứa, xử lý và xuất dầu thô",
+      "bbox": [
+        477,
+        155,
+        1317,
+        188
+      ]
+    },
+    {
+      "text": "(\"FPSO\")",
+      "bbox": [
+        481,
+        192,
+        584,
+        223
+      ]
+    },
+    {
+      "text": "Dịch vụ khảo sát địa chán, địa chất",
+      "bbox": [
+        11,
+        246,
+        457,
+        277
+      ]
+    },
+    {
+      "text": "công trình và khảo sát sửa chữa",
+      "bbox": [
+        11,
+        282,
+        460,
+        316
+      ]
+    },
+    {
+      "text": "Công trình ngầm bằng thiết bị",
+      "bbox": [
+        11,
+        321,
+        453,
+        352
+      ]
+    },
+    {
+      "text": "Dịch vụ căn cứ cảng",
+      "bbox": [
+        9,
+        370,
+        260,
+        408
+      ]
+    },
+    {
+      "text": "Cung cấp dịch vụ căn cứ cảng, cung cấp các dịch vụ khác có liên",
+      "bbox": [
+        481,
+        374,
+        1318,
+        407
+      ]
+    },
+    {
+      "text": "quan",
+      "bbox": [
+        484,
+        418,
+        544,
+        445
+      ]
+    },
+    {
+      "text": "Dịch vụ cơ khí, đóng mới và xây lắp",
+      "bbox": [
+        11,
+        465,
+        459,
+        496
+      ]
+    },
+    {
+      "text": "Cung cấp dịch vụ gia công, lắp ráp, chế tạo các cầu kiện, thiết bị dầu",
+      "bbox": [
+        473,
+        463,
+        1317,
+        496
+      ]
+    },
+    {
+      "text": "khí và năng lượng tái tạo",
+      "bbox": [
+        481,
+        503,
+        791,
+        534
+      ]
+    },
+    {
+      "text": "Dịch vụ sửa chữa, bảo dưỡng, vận",
+      "bbox": [
+        10,
+        552,
+        456,
+        587
+      ]
+    },
+    {
+      "text": "hành và xây dựng lắp đặt công",
+      "bbox": [
+        8,
+        589,
+        462,
+        626
+      ]
+    },
+    {
+      "text": "trình biển",
+      "bbox": [
+        11,
+        631,
+        129,
+        657
+      ]
+    },
+    {
+      "text": "Dịch vụ khác",
+      "bbox": [
+        11,
+        683,
+        169,
+        713
+      ]
+    },
+    {
+      "text": "Cung cấp các dịch vụ khác phục vụ cho ngành dầu khí",
+      "bbox": [
+        481,
+        681,
+        1158,
+        716
+      ]
+    },
+    {
+      "text": "Cung cấp dịch vụ quản lý, kinh doanh, vận hành khai thác các kho",
+      "bbox": [
+        480,
+        116,
+        1317,
+        148
+      ]
+    },
+    {
+      "text": "Cung cấp dịch vụ quản lý, vận hành tàu khảo sát địa chấn 2D, 3D,",
+      "bbox": [
+        480,
+        245,
+        1318,
+        274
+      ]
+    },
+    {
+      "text": "khảo sát địa chất, khảo sát sửa chữa công trình ngầm bằng thiết bị",
+      "bbox": [
+        478,
+        280,
+        1321,
+        315
+      ]
+    },
+    {
+      "text": "ROV",
+      "bbox": [
+        480,
+        319,
+        537,
+        351
+      ]
+    },
+    {
+      "text": "Cung cấp dịch vụ sửa chữa, vận hành, lắp đặt và bảo dưỡng các",
+      "bbox": [
+        479,
+        551,
+        1323,
+        585
+      ]
+    },
+    {
+      "text": "công trình khai thác dầu khí",
+      "bbox": [
+        477,
+        590,
+        839,
+        623
+      ]
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "ocr": [
+    {
+      "text": "Bộ phận Kinh doanh",
+      "bbox": [
+        0,
+        10,
+        279,
+        41
+      ]
+    },
+    {
+      "text": "Hoạt động",
+      "bbox": [
+        469,
+        7,
+        629,
+        42
+      ]
+    },
+    {
+      "text": "Dịch vụ tàu kỹ thuật dầu khí",
+      "bbox": [
+        0,
+        61,
+        377,
+        98
+      ]
+    },
+    {
+      "text": "Cung cấp dịch vụ cho thuê và cho thuê lại tàu dịch vụ dầu khí",
+      "bbox": [
+        469,
+        62,
+        1271,
+        96
+      ]
+    },
+    {
+      "text": "Dịch vụ cung ứng kho nổi chứa, xử",
+      "bbox": [
+        0,
+        116,
+        468,
+        151
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        21,
+        100,
+        53,
+        105
+      ]
+    },
+    {
+      "text": "Cung cấp dịch vụ quản lý, kinh doanh, vận hành khai thác các kho",
+      "bbox": [
+        469,
+        112,
+        1328,
+        152
+      ]
+    },
+    {
+      "text": "lý và xuất dầu thô (FSO, FPSO)",
+      "bbox": [
+        0,
+        152,
+        407,
+        186
+      ]
+    },
+    {
+      "text": "nổi chứa, xuất dầu thô ('FSO?), kho nổi chứa, xử lý và xuất dầu thô",
+      "bbox": [
+        469,
+        151,
+        1328,
+        190
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        109,
+        180,
+        165,
+        185
+      ]
+    },
+    {
+      "text": "('FPSO?)",
+      "bbox": [
+        470,
+        189,
+        597,
+        224
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        102,
+        239,
+        160,
+        244
+      ]
+    },
+    {
+      "text": "Cung cấp dịch vụ quản lý, vận hành tàu khảo sát địa chấn 2D. 3D.",
+      "bbox": [
+        469,
+        239,
+        1328,
+        280
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        996,
+        239,
+        1055,
+        244
+      ]
+    },
+    {
+      "text": "Dịch vụ khảo sát địa chấn, địa chất",
+      "bbox": [
+        0,
+        241,
+        467,
+        276
+      ]
+    },
+    {
+      "text": "công trình và khảo sát sửa chữa",
+      "bbox": [
+        0,
+        279,
+        465,
+        314
+      ]
+    },
+    {
+      "text": "khảo sát địa chất, khảo sát sửa chữa công trình ngầm bằng thiết bị",
+      "bbox": [
+        470,
+        279,
+        1328,
+        314
+      ]
+    },
+    {
+      "text": "công trình ngầm bằng thiết bị ROV",
+      "bbox": [
+        0,
+        312,
+        461,
+        351
+      ]
+    },
+    {
+      "text": "ROV",
+      "bbox": [
+        469,
+        321,
+        550,
+        345
+      ]
+    },
+    {
+      "text": "Dịch vụ căn cứ cảng",
+      "bbox": [
+        0,
+        373,
+        279,
+        407
+      ]
+    },
+    {
+      "text": "Cung cấp dịch vụ căn cứ cảng, cung cấp các dịch vụ khác có liên",
+      "bbox": [
+        469,
+        367,
+        1328,
+        407
+      ]
+    },
+    {
+      "text": "quan",
+      "bbox": [
+        467,
+        417,
+        558,
+        442
+      ]
+    },
+    {
+      "text": "Starter",
+      "bbox": [
+        254,
+        427,
+        285,
+        432
+      ]
+    },
+    {
+      "text": "Dịch vụ cơ khí, đóng mới và xây lắp Cung cấp dịch vụ gia công, lắp ráp, chế tạo các cấu kiện, thiết bị dầu",
+      "bbox": [
+        0,
+        461,
+        1328,
+        497
+      ]
+    },
+    {
+      "text": "khí và năng lượng tái tạo",
+      "bbox": [
+        470,
+        497,
+        806,
+        537
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        114,
+        526,
+        145,
+        531
+      ]
+    },
+    {
+      "text": "Dịch vụ sửa chữa, bảo dưỡng. vận",
+      "bbox": [
+        0,
+        554,
+        465,
+        585
+      ]
+    },
+    {
+      "text": "Cung cấp dịch vụ sửa chữa, vận hành, lắp đặt và bảo dưỡng các",
+      "bbox": [
+        469,
+        551,
+        1328,
+        586
+      ]
+    },
+    {
+      "text": "hành và xây dựng lắp đặt công",
+      "bbox": [
+        0,
+        586,
+        470,
+        625
+      ]
+    },
+    {
+      "text": "công trình khai thác dầu khí",
+      "bbox": [
+        469,
+        589,
+        846,
+        622
+      ]
+    },
+    {
+      "text": "trình biển",
+      "bbox": [
+        0,
+        623,
+        143,
+        654
+      ]
+    },
+    {
+      "text": "Contract",
+      "bbox": [
+        1031,
+        674,
+        1063,
+        679
+      ]
+    },
+    {
+      "text": "Dịch vụ khác",
+      "bbox": [
+        0,
+        680,
+        183,
+        719
+      ]
+    },
+    {
+      "text": "Cung cấp các dịch vụ khác phục vụ cho ngành dầu khí",
+      "bbox": [
+        467,
+        680,
+        1173,
+        722
+      ]
+    }
+  ]
+}

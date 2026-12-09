@@ -1,0 +1,24 @@
+{
+  "_comment": [
+    "Data and model files that are NOT kept in git. tools/download_data.py reads this file.",
+    "url: where the file can be downloaded. Empty until the team publishes it.",
+    "     Accepted forms: https://... | file://... | hf://<model|dataset>/<owner>/<repo>/<path/in/repo>",
+    "sha256: checksum of the downloaded file (fill it with `python tools/download_data.py --hash <name>`).",
+    "Never put access tokens or private share links in this file: it is meant to be public.",
+    "access: public = anyone may download."
+  ],
+  "sources": [
+    {
+      "name": "yolo_weights",
+      "description": "YOLOv10n table-detection weights trained by the team (pipeline step 4)",
+      "dest": "models/best_model.pt",
+      "size": "5.7 MB",
+      "url": "",
+      "sha256": "70f952c092b3e59a437df349dfe7b0f9b64423ff2622625e15196352121ff3e0",
+      "access": "public",
+      "owner": "FinSightAI team",
+      "license": "to be chosen by the team before publishing",
+      "notes": "Planned host: Hugging Face (model repository). Until the URL is filled, the file is shared inside the team."
+    }
+  ]
+}

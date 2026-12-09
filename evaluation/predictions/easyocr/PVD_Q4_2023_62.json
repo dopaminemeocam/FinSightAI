@@ -1,0 +1,202 @@
+{
+  "ocr": [
+    {
+      "text": "10. Chi phí thuế thu nhập doanh nghiệp hoãn lại",
+      "bbox": [
+        7,
+        5,
+        523,
+        46
+      ]
+    },
+    {
+      "text": "Quý 4/2023",
+      "bbox": [
+        858,
+        12,
+        968,
+        38
+      ]
+    },
+    {
+      "text": "Quý 4/2022",
+      "bbox": [
+        1124,
+        12,
+        1230,
+        38
+      ]
+    },
+    {
+      "text": "Chi phí thuế thu nhập doanh nghiệp hoãn lại phát sinh",
+      "bbox": [
+        21,
+        47,
+        561,
+        85
+      ]
+    },
+    {
+      "text": "(792,096)",
+      "bbox": [
+        907,
+        64,
+        1006,
+        94
+      ]
+    },
+    {
+      "text": "(967,526)",
+      "bbox": [
+        1176,
+        66,
+        1274,
+        94
+      ]
+    },
+    {
+      "text": "từ các khoản chênh lệch tam thời phải chịu thuế:",
+      "bbox": [
+        6,
+        80,
+        490,
+        112
+      ]
+    },
+    {
+      "text": "Chi phí thuế thu nhập doanh nghiệp hoãn lại phát sinh từ việc hoàn nhập tài",
+      "bbox": [
+        21,
+        103,
+        773,
+        139
+      ]
+    },
+    {
+      "text": "29,666",
+      "bbox": [
+        928,
+        122,
+        998,
+        148
+      ]
+    },
+    {
+      "text": "29,507",
+      "bbox": [
+        1196,
+        122,
+        1266,
+        148
+      ]
+    },
+    {
+      "text": "sản thuế thu nhâp hoãn lai:",
+      "bbox": [
+        6,
+        134,
+        278,
+        164
+      ]
+    },
+    {
+      "text": "Thu nhập thuế thu nhập doanh nghiệp hoãn lại phát sinh",
+      "bbox": [
+        22,
+        162,
+        580,
+        194
+      ]
+    },
+    {
+      "text": "(13,635)",
+      "bbox": [
+        920,
+        178,
+        1006,
+        204
+      ]
+    },
+    {
+      "text": "(54,237)",
+      "bbox": [
+        1188,
+        178,
+        1274,
+        206
+      ]
+    },
+    {
+      "text": "từ các khoản chênh lêch tam thời đươc khấu trừ:",
+      "bbox": [
+        6,
+        188,
+        488,
+        220
+      ]
+    },
+    {
+      "text": "Thu nhập thuế thu nhập doanh nghiệp hoãn lại phát sinh",
+      "bbox": [
+        21,
+        215,
+        581,
+        251
+      ]
+    },
+    {
+      "text": "2,616",
+      "bbox": [
+        940,
+        234,
+        998,
+        260
+      ]
+    },
+    {
+      "text": "(4,287)",
+      "bbox": [
+        1200,
+        232,
+        1274,
+        260
+      ]
+    },
+    {
+      "text": "từ viêc hoàn nhâp thuế thu nhâp hoãn lai phải trả:",
+      "bbox": [
+        6,
+        246,
+        500,
+        276
+      ]
+    },
+    {
+      "text": "Cộng",
+      "bbox": [
+        379,
+        284,
+        448,
+        322
+      ]
+    },
+    {
+      "text": "(773,449)",
+      "bbox": [
+        910,
+        288,
+        1006,
+        314
+      ]
+    },
+    {
+      "text": "(996,543)",
+      "bbox": [
+        1178,
+        288,
+        1274,
+        316
+      ]
+    }
+  ]
+}

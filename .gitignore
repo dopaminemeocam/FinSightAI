@@ -1,0 +1,67 @@
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Virtual environments ─────────────────────────────────
+.venv/
+venv/
+env/
+
+# ── Secrets / API keys ───────────────────────────────────
+.env
+.env.*
+key.txt
+*.key
+secrets*.json
+
+# ── Model weights (large files: share them separately, e.g. Google Drive / Git LFS) ──
+*.pt
+*.pth
+*.onnx
+*.safetensors
+models/
+weights/
+
+# ── Pipeline data: input images, PDFs and every intermediate/final output ──
+pipeline_input/
+pipeline_output/
+validation/
+validation_predictions/
+pred_*/
+teds_report.json
+teds_*.json
+results/
+*_evaluation.json
+*.pdf
+
+# ── Datasets and archives: published outside GitHub, fetched with tools/download_data.py ──
+#    (list of files: tools/data_sources.json)
+data/yolo/
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# result files behind the numbers in the report stay in git (re-included after the patterns above)
+!evaluation/reported_results/
+!evaluation/reported_results/*
+
+# ── LLM response caches (step 8 / step 10) ───────────────
+_llm_cache/
+
+# ── Web demo: uploaded jobs and local timing stats ───────
+webapp/jobs/
+webapp/stats.json
+
+# ── Editors / OS ─────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

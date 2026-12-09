@@ -1,0 +1,22 @@
+{
+  "ocr": [
+    {
+      "text": "Contractional",
+      "bbox": [
+        732,
+        0,
+        782,
+        5
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        786,
+        2,
+        819,
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "ocr": [
+    {
+      "text": "Current period",
+      "bbox": [
+        691,
+        7,
+        868,
+        37
+      ]
+    },
+    {
+      "text": "Previous period",
+      "bbox": [
+        943,
+        9,
+        1132,
+        34
+      ]
+    },
+    {
+      "text": "Unrealized and realized gain from foreign",
+      "bbox": [
+        7,
+        69,
+        583,
+        101
+      ]
+    },
+    {
+      "text": "exchange rate difference",
+      "bbox": [
+        10,
+        106,
+        293,
+        130
+      ]
+    },
+    {
+      "text": "15,776,504,724",
+      "bbox": [
+        676,
+        104,
+        866,
+        130
+      ]
+    },
+    {
+      "text": "15,531,515,629",
+      "bbox": [
+        943,
+        103,
+        1130,
+        129
+      ]
+    },
+    {
+      "text": "Dividend from investments in subsidiaries",
+      "bbox": [
+        7,
+        134,
+        581,
+        164
+      ]
+    },
+    {
+      "text": "associates, and joint ventures",
+      "bbox": [
+        8,
+        170,
+        370,
+        194
+      ]
+    },
+    {
+      "text": "13,291,396,500",
+      "bbox": [
+        942,
+        168,
+        1131,
+        193
+      ]
+    },
+    {
+      "text": "Demand deposit interest income and deposits",
+      "bbox": [
+        7,
+        199,
+        583,
+        227
+      ]
+    },
+    {
+      "text": "of less than three (03) months maturity",
+      "bbox": [
+        6,
+        230,
+        477,
+        261
+      ]
+    },
+    {
+      "text": "13,112,883,094",
+      "bbox": [
+        675,
+        231,
+        864,
+        257
+      ]
+    },
+    {
+      "text": "15,118,408,765",
+      "bbox": [
+        943,
+        232,
+        1131,
+        257
+      ]
+    },
+    {
+      "text": "Other investment income",
+      "bbox": [
+        7,
+        262,
+        314,
+        290
+      ]
+    },
+    {
+      "text": "21,383,629,138",
+      "bbox": [
+        673,
+        264,
+        866,
+        290
+      ]
+    },
+    {
+      "text": "45,976,478,632",
+      "bbox": [
+        938,
+        262,
+        1131,
+        290
+      ]
+    },
+    {
+      "text": "Total",
+      "bbox": [
+        5,
+        321,
+        75,
+        348
+      ]
+    },
+    {
+      "text": "50,273,016,956",
+      "bbox": [
+        672,
+        315,
+        864,
+        340
+      ]
+    },
+    {
+      "text": "89,917,799,526",
+      "bbox": [
+        939,
+        316,
+        1131,
+        340
+      ]
+    }
+  ]
+}

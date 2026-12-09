@@ -1,0 +1,166 @@
+{
+  "ocr": [
+    {
+      "text": "STONES",
+      "bbox": [
+        334,
+        475,
+        368,
+        481
+      ]
+    },
+    {
+      "text": "1",
+      "bbox": [
+        0,
+        693,
+        16,
+        703
+      ]
+    },
+    {
+      "text": "Stat",
+      "bbox": [
+        0,
+        732,
+        19,
+        737
+      ]
+    },
+    {
+      "text": "Contractional",
+      "bbox": [
+        280,
+        735,
+        352,
+        741
+      ]
+    },
+    {
+      "text": "177 The pháp khác",
+      "bbox": [
+        0,
+        760,
+        188,
+        852
+      ]
+    },
+    {
+      "text": "14. Lợi nhuận/(Lỗ) khác",
+      "bbox": [
+        0,
+        864,
+        236,
+        897
+      ]
+    },
+    {
+      "text": "15. Tổng lợi nhuận/(Lỗ) kế toán trước thuế",
+      "bbox": [
+        0,
+        917,
+        421,
+        950
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        194,
+        915,
+        226,
+        920
+      ]
+    },
+    {
+      "text": "Till",
+      "bbox": [
+        0,
+        946,
+        39,
+        959
+      ]
+    },
+    {
+      "text": "16. Chi phí thuế TNDN hiện hành",
+      "bbox": [
+        0,
+        971,
+        316,
+        1006
+      ]
+    },
+    {
+      "text": "Stat",
+      "bbox": [
+        0,
+        1010,
+        19,
+        1017
+      ]
+    },
+    {
+      "text": "Cons",
+      "bbox": [
+        0,
+        1004,
+        19,
+        1009
+      ]
+    },
+    {
+      "text": "17. Chi phi/(Thu nhập) thuế TNDN hoãn lại",
+      "bbox": [
+        0,
+        1023,
+        405,
+        1062
+      ]
+    },
+    {
+      "text": "18. Lợi nhuận sau thuế thu nhập doanh nghiệp",
+      "bbox": [
+        0,
+        1080,
+        461,
+        1112
+      ]
+    },
+    {
+      "text": "19. Lợi nhuận/(Lỗ) sau thuế của công ty mẹ",
+      "bbox": [
+        0,
+        1132,
+        405,
+        1168
+      ]
+    },
+    {
+      "text": "21. Lãi/(Lỗ) cơ bản trên cổ phiếu",
+      "bbox": [
+        0,
+        1234,
+        310,
+        1273
+      ]
+    },
+    {
+      "text": "States",
+      "bbox": [
+        451,
+        1266,
+        484,
+        1272
+      ]
+    },
+    {
+      "text": "22. Lãi/(Lỗ) suy giảm trên cổ phiếu",
+      "bbox": [
+        0,
+        1291,
+        326,
+        1329
+      ]
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BCTC Extractor</title>
+<style>
+:root{
+  --blue-700:#1e40af; --blue-600:#1d4ed8; --blue-500:#2563eb; --blue-100:#dbeafe; --blue-50:#eff6ff;
+  --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --bg:#f6f9ff; --danger:#b91c1c;
+  --rfs:16px;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font-family:"Segoe UI",Inter,system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:#fff}
+button{font:inherit;cursor:pointer}
+main{height:100%;position:relative}
+.view{display:none;height:100%}
+.view.active{display:flex}
+.btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:9px;padding:8px 14px;font-size:14px;transition:.15s}
+.btn:hover{border-color:var(--blue-500);color:var(--blue-600)}
+.btn.primary{background:var(--blue-600);border-color:var(--blue-600);color:#fff;font-weight:600}
+.btn.primary:hover{background:var(--blue-700);color:#fff}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+
+/* ---------- upload ---------- */
+#v-upload{align-items:center;justify-content:center;padding:4vh 0;overflow:auto;background:#fff}
+.up{width:68vw;min-width:min(560px,92vw);min-height:64vh;margin:auto;padding:48px 32px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  background:#fff;border:1px solid #e3e6ea;border-radius:8px;box-shadow:0 14px 30px -8px rgba(15,23,42,.20),0 3px 8px rgba(15,23,42,.06);transition:border-color .15s,box-shadow .15s,background .15s}
+#v-upload.over .up{border-color:var(--blue-500);background:#f8fbff;box-shadow:0 14px 30px -8px rgba(29,78,216,.28),0 3px 8px rgba(15,23,42,.06)}
+.up .cloud{width:64px;height:64px;color:var(--blue-600)}
+.up h1{font-size:32px;line-height:1.25;margin:20px 0 8px;font-weight:700;color:var(--ink)}
+.up p.sub{margin:0 0 28px;font-size:18px;color:var(--muted)}
+.selbtn{display:inline-flex;align-items:center;gap:12px;background:var(--blue-600);color:#fff;border:0;border-radius:6px;
+  padding:15px 30px;font-size:22px;font-weight:500;box-shadow:0 4px 12px rgba(29,78,216,.25);transition:.15s}
+.selbtn:hover{background:var(--blue-700);transform:translateY(-1px)}
+.selbtn svg{width:26px;height:26px;flex:none}
+.selbtn small{font-size:11px;font-weight:400;opacity:.92;margin-left:2px;align-self:center}
+#files{list-style:none;margin:26px 0 0;padding:0;max-height:200px;overflow:auto;text-align:left;width:min(560px,100%)}
+#files li{display:flex;align-items:center;gap:10px;padding:8px 12px;border:1px solid var(--line);background:#fff;border-radius:10px;margin-bottom:6px;font-size:14px}
+#files li .ic{color:var(--blue-600);font-size:12px;font-weight:700;border:1px solid var(--blue-100);background:var(--blue-50);border-radius:5px;padding:1px 6px}
+#files li .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#files li .sz{color:var(--muted);font-size:12.5px}
+#files li button{border:0;background:none;color:var(--muted);font-size:18px;line-height:1}
+#files li button:hover{color:var(--danger)}
+.note{font-size:13px;color:var(--muted);margin-top:10px;min-height:18px}
+.note.err{color:var(--danger)}
+#startrow{display:none;margin-top:14px;align-items:center;justify-content:center;gap:18px}
+#startrow.on{display:flex}
+label.chk{font-size:13.5px;color:var(--muted);display:flex;gap:7px;align-items:center}
+
+/* ---------- cards (progress / error) ---------- */
+.stage{align-items:center;justify-content:center;padding:24px;overflow:auto;background:var(--bg)}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 10px 30px rgba(30,64,175,.07);width:min(720px,100%);padding:30px}
+.card h2{margin:0 0 6px;font-size:22px;color:var(--blue-700)}
+.card p.lead{margin:0 0 20px;color:var(--muted);font-size:14.5px}
+.pct{font-size:56px;font-weight:700;color:var(--blue-600);line-height:1}
+.bar{height:14px;border-radius:99px;background:var(--blue-100);overflow:hidden;margin:18px 0 12px}
+.bar>i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--blue-500),#60a5fa);transition:width .6s ease;position:relative;overflow:hidden}
+.bar>i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:sh 1.4s infinite}
+@keyframes sh{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;font-size:14.5px;color:var(--muted)}
+.meta b{color:var(--ink)}
+.cur{margin-top:14px;font-weight:600}
+.cur small{font-weight:400;color:var(--muted)}
+#steps{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;font-size:13.5px}
+#steps li{display:flex;gap:8px;align-items:center;color:var(--muted)}
+#steps li .dot{width:16px;height:16px;border-radius:50%;border:2px solid var(--line);flex:none;display:grid;place-items:center;font-size:10px;color:#fff}
+#steps li.done{color:var(--ink)} #steps li.done .dot{background:var(--blue-500);border-color:var(--blue-500)}
+#steps li.active{color:var(--blue-700);font-weight:600} #steps li.active .dot{border-color:var(--blue-500);border-top-color:transparent;animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.row{display:flex;align-items:center;gap:14px;margin-top:18px}
+.row .grow{flex:1}
+#v-error pre{background:#0f172a;color:#e2e8f0;border-radius:10px;padding:12px;font-size:12.5px;max-height:260px;overflow:auto;white-space:pre-wrap}
+
+/* ---------- result ---------- */
+#v-result{flex-direction:column;background:#fff}
+.rbar{flex:none;display:flex;align-items:center;gap:10px;padding:10px 18px;background:#fff;border-bottom:1px solid var(--line)}
+.rbar .fn{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:46vw}
+.rbar .st{color:var(--muted);font-size:13px}
+.rbar .spacer{flex:1}
+#r-doc{display:none;font:inherit;font-size:13.5px;max-width:30vw;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+#r-doc:focus{outline:2px solid var(--blue-100);border-color:var(--blue-500)}
+.split{flex:1;min-height:0;display:flex}
+.pane{display:flex;flex-direction:column;min-width:0;min-height:0;background:#fff}
+#pane-left{flex:0 0 42%;border-right:1px solid var(--line);background:#eef3fb}
+#pane-right{flex:1}
+.ph{flex:none;display:flex;align-items:center;gap:8px;padding:9px 14px;border-bottom:1px solid var(--line);background:#fff;font-size:13.5px}
+.ph .ttl{font-weight:600;color:var(--blue-700)}
+.ph .spacer{flex:1}
+.mini{border:1px solid var(--line);background:#fff;border-radius:7px;padding:3px 10px;font-size:13px;min-width:30px}
+.mini:hover{border-color:var(--blue-500);color:var(--blue-600)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:#fff;padding:4px 12px;font-size:13px}
+.seg button.on{background:var(--blue-600);color:#fff}
+#imgwrap{flex:1;min-height:0;overflow:auto;padding:14px;text-align:center}
+#imgwrap img{display:block;margin:0 auto;box-shadow:0 2px 14px rgba(15,23,42,.18);background:#fff;max-width:none}
+#pager{flex:none;display:flex;align-items:center;justify-content:center;gap:12px;padding:10px;background:#fff;border-top:1px solid var(--line)}
+#pager .nav{width:42px;height:38px;border:1px solid var(--line);border-radius:9px;background:#fff;font-size:18px;color:var(--blue-600)}
+#pager .nav:hover:not(:disabled){background:var(--blue-50);border-color:var(--blue-500)}
+#pager .nav:disabled{opacity:.35;cursor:not-allowed}
+#pager .pg{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--muted)}
+#pgin{width:62px;text-align:center;font:inherit;font-weight:600;padding:7px 4px;border:1px solid #93c5fd;border-radius:8px;color:var(--blue-700)}
+#pgin:focus{outline:2px solid var(--blue-100);border-color:var(--blue-500)}
+#out{flex:1;min-height:0;overflow:auto;padding:22px 28px 40px;font-size:var(--rfs);line-height:1.6}
+#out .ln{white-space:pre-wrap;word-break:break-word;margin:0}
+#out .blk{margin:0 0 18px}
+#out h1,#out h2,#out h3{color:var(--blue-700);margin:18px 0 8px}
+#out blockquote{margin:0 0 14px;padding:8px 14px;border-left:4px solid var(--blue-500);background:var(--blue-50);color:var(--muted)}
+.tw{overflow-x:auto;margin:0 0 22px;border:1px solid #d9dde3}
+#out table{border-collapse:collapse;width:100%;font-size:.96em;color:var(--ink)}
+#out th,#out td{padding:6px 12px;border-bottom:1px solid #e5e8ec;vertical-align:top;background:#fff;text-align:left}
+#out th{font-weight:700;border-bottom:1px solid #9aa3af}
+#out tr.sec td,#out tr.tot td{font-weight:700}
+#out tr.tot td{border-top:1px solid #9aa3af}
+#out td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+#out pre.raw{white-space:pre-wrap;word-break:break-word;font:13.5px/1.55 Consolas,"Courier New",monospace;margin:0}
+.empty{color:var(--muted);text-align:center;margin-top:60px}
+@media (max-width:900px){.split{flex-direction:column}#pane-left{flex:0 0 45%;border-right:0;border-bottom:1px solid var(--line)}.up h1{font-size:24px}.up{width:92vw}}
+</style>
+</head>
+<body>
+<main>
+  <!-- 1. UPLOAD -->
+  <section class="view active" id="v-upload">
+    <div class="up">
+      <svg class="cloud" viewBox="0 0 24 24" fill="currentColor"><path d="M19.35 10.04A7.49 7.49 0 0012 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 000 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/><path d="M12 8l4 4h-3v4h-2v-4H8z" fill="#fff"/></svg>
+      <h1>Select your file to convert</h1>
+      <p class="sub">or drop your file here.</p>
+      <button class="selbtn" id="btn-select" type="button">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M14 2H7a2 2 0 00-2 2v16a2 2 0 002 2h10a2 2 0 002-2V7z" fill="#fff"/><path d="M14 2v5h5" fill="#bfdbfe"/><path d="M12 11v6M9 14h6" stroke="#1d4ed8" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <span>Select File</span><small>(PDF or image files)</small>
+      </button>
+      <input type="file" id="fileinput" multiple accept=".pdf,application/pdf,image/*" hidden>
+      <ul id="files"></ul>
+      <div class="note" id="upnote"></div>
+      <div id="startrow">
+        <label class="chk" id="llmrow" style="display:none"><input type="checkbox" id="llm"> Fix text errors with an LLM (slower)</label>
+        <button class="btn primary" id="btn-start" disabled>Start extraction</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. PROGRESS -->
+  <section class="view stage" id="v-progress">
+    <div class="card">
+      <h2>Processing…</h2>
+      <p class="lead" id="pg-file"></p>
+      <div class="pct" id="pct">0%</div>
+      <div class="bar"><i id="barfill"></i></div>
+      <div class="meta"><span>Remaining: <b id="eta">estimating…</b></span><span>Elapsed: <b id="elapsed">0:00</b></span></div>
+      <div class="cur" id="cur"></div>
+      <ul id="steps"></ul>
+      <div class="note">Times are estimates and get more accurate with every run.</div>
+      <div class="row"><span class="grow"></span><button class="btn" id="btn-cancel">Cancel</button></div>
+    </div>
+  </section>
+
+  <!-- 3. ERROR -->
+  <section class="view stage" id="v-error">
+    <div class="card">
+      <h2 style="color:var(--danger)" id="err-title">Something went wrong</h2>
+      <pre id="err-msg"></pre>
+      <div class="row"><span class="grow"></span><button class="btn primary" id="btn-retry">Try again</button></div>
+    </div>
+  </section>
+
+  <!-- 4. RESULT -->
+  <section class="view" id="v-result">
+    <div class="rbar">
+      <span class="fn" id="r-fn"></span><span class="st" id="r-st"></span>
+      <span class="spacer"></span>
+      <select id="r-doc" aria-label="Document"></select>
+      <a class="btn" id="r-dl" style="text-decoration:none">Download Markdown</a>
+      <button class="btn primary" id="btn-new">Process another file</button>
+    </div>
+    <div class="split">
+      <div class="pane" id="pane-left">
+        <div class="ph"><span class="ttl">Original page</span><span class="spacer"></span>
+          <button class="mini" id="z-out" title="Zoom out">−</button>
+          <button class="mini" id="z-fit" title="Fit width">Fit</button>
+          <button class="mini" id="z-in" title="Zoom in">+</button>
+        </div>
+        <div id="imgwrap"><img id="pageimg" alt="Report page"></div>
+        <div id="pager">
+          <button class="nav" id="prev" title="Previous page (←)">◀</button>
+          <div class="pg"><input id="pgin" type="text" inputmode="numeric" autocomplete="off" aria-label="Page number"><span>/ <b id="pgtot">1</b></span></div>
+          <button class="nav" id="next" title="Next page (→)">▶</button>
+        </div>
+      </div>
+      <div class="pane" id="pane-right">
+        <div class="ph"><span class="ttl" id="r-title">Result · page 1</span><span class="spacer"></span>
+          <button class="mini" id="f-out" title="Smaller text">A−</button>
+          <button class="mini" id="f-in" title="Larger text">A+</button>
+          <span class="seg"><button id="m-view" class="on">Rendered</button><button id="m-raw">Markdown</button></span>
+        </div>
+        <div id="out"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+const $ = s => document.querySelector(s);
+const views = {upload:$('#v-upload'), progress:$('#v-progress'), error:$('#v-error'), result:$('#v-result')};
+function show(name){ for(const k in views) views[k].classList.toggle('active', k===name); }
+
+const S = {files:[], job:null, timer:null, pages:[], docs:[], total:1, page:1, zoom:100, mode:'view'};
+
+/* ---------- helpers ---------- */
+const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const isPdf = f => /\.pdf$/i.test(f.name) || f.type === 'application/pdf';
+const isImg = f => f.type.startsWith('image/') || /\.(jpe?g|png|bmp|tiff?|webp)$/i.test(f.name);
+const collator = new Intl.Collator(undefined,{numeric:true,sensitivity:'base'});
+const fmtSize = b => b>1e6 ? (b/1e6).toFixed(1)+' MB' : Math.max(1,Math.round(b/1e3))+' KB';
+function fmtClock(s){ s=Math.round(s); return Math.floor(s/60)+':'+String(s%60).padStart(2,'0'); }
+function fmtEta(s){
+  if(s==null) return 'estimating…';
+  s=Math.round(s); if(s<5) return 'almost done';
+  if(s<60) return '~'+s+' sec';
+  const m=Math.floor(s/60), r=s%60;
+  return '~'+m+' min'+(m<10 && r>=5 ? ' '+r+' sec':'');
+}
+
+/* ---------- upload ---------- */
+const up=$('#v-upload'), input=$('#fileinput');
+$('#btn-select').onclick=()=>input.click();
+input.onchange=()=>{ addFiles(input.files); input.value=''; };
+// the whole upload screen is a drop target
+['dragenter','dragover'].forEach(ev=>window.addEventListener(ev,e=>{ e.preventDefault(); if(up.classList.contains('active')) up.classList.add('over'); }));
+window.addEventListener('dragleave',e=>{ if(!e.relatedTarget) up.classList.remove('over'); });
+window.addEventListener('drop',e=>{ e.preventDefault(); up.classList.remove('over'); if(up.classList.contains('active')) addFiles(e.dataTransfer.files); });
+
+function note(msg, err){ const n=$('#upnote'); n.textContent=msg||''; n.classList.toggle('err',!!err); }
+function addFiles(list){
+  const arr=[...list]; note('');
+  const pdfs=arr.filter(isPdf), imgs=arr.filter(f=>!isPdf(f)&&isImg(f));
+  const add=fs=>{ for(const f of fs) if(!S.files.some(x=>x.name===f.name&&x.size===f.size)) S.files.push(f); };
+  if(pdfs.length){
+    // several PDFs = several reports, processed in one run; images cannot be mixed with PDFs
+    if(S.files.length && !isPdf(S.files[0])) S.files=[];
+    add(pdfs);
+    if(imgs.length) note('PDFs and images cannot be mixed – the images were skipped.');
+  } else if(imgs.length){
+    if(S.files.length && isPdf(S.files[0])) S.files=[];
+    add(imgs);
+    S.files.sort((a,b)=>collator.compare(a.name,b.name));
+  } else { note('Unsupported file type. Please choose a PDF or image files.', true); }
+  renderFiles();
+}
+function renderFiles(){
+  const ul=$('#files'); ul.innerHTML='';
+  S.files.forEach((f,i)=>{
+    const li=document.createElement('li');
+    li.innerHTML='<span class="ic">'+(isPdf(f)?'PDF':'IMG')+'</span><span class="nm"></span><span class="sz">'+fmtSize(f.size)+'</span><button title="Remove">×</button>';
+    li.querySelector('.nm').textContent=(S.files.length>1?(i+1)+'. ':'')+f.name;
+    li.querySelector('button').onclick=()=>{S.files.splice(i,1);renderFiles();};
+    ul.appendChild(li);
+  });
+  $('#btn-start').disabled=!S.files.length;
+  $('#startrow').classList.toggle('on',S.files.length>0);
+}
+fetch('/api/config').then(r=>r.json()).then(c=>{ if(c.llm_available) $('#llmrow').style.display=''; }).catch(()=>{});
+
+$('#btn-start').onclick=async()=>{
+  const fd=new FormData();
+  S.files.forEach(f=>fd.append('files',f,f.name));
+  fd.append('llm',$('#llm').checked?'1':'0');
+  $('#btn-start').disabled=true; note('Uploading…');
+  try{
+    const r=await fetch('/api/upload',{method:'POST',body:fd}); const j=await r.json();
+    if(!r.ok) throw new Error(j.error||'Upload failed');
+    startJob(j.job_id);
+  }catch(e){ note(e.message,true); $('#btn-start').disabled=false; }
+};
+
+/* ---------- progress ---------- */
+function startJob(id){
+  S.job=id; location.hash='job='+id;
+  $('#barfill').style.width='0'; $('#pct').textContent='0%'; $('#eta').textContent='estimating…';
+  show('progress'); poll();
+  clearInterval(S.timer); S.timer=setInterval(poll,1000);
+}
+async function poll(){
+  if(!S.job) return;
+  let st;
+  try{ const r=await fetch('/api/status/'+S.job); if(r.status===404){ resetAll(); return; } st=await r.json(); }catch(e){ return; }
+  if(st.state==='done'){ clearInterval(S.timer); await loadResult(st); return; }
+  if(st.state==='error'){ clearInterval(S.timer); showError('Something went wrong', st.error); return; }
+  if(st.state==='cancelled'){ clearInterval(S.timer); resetAll(); return; }
+  const pct=Math.round(st.pct*100);
+  $('#pct').textContent=pct+'%'; $('#barfill').style.width=pct+'%';
+  $('#pg-file').textContent=st.filename+(st.pages?' · '+st.pages+(st.pages===1?' page':' pages'):'');
+  $('#eta').textContent=st.state==='queued' ? (st.queue_ahead? 'waiting for '+st.queue_ahead+' earlier file(s)…':'starting…') : fmtEta(st.eta);
+  $('#elapsed').textContent=fmtClock(st.elapsed);
+  $('#cur').innerHTML=esc(st.step_label)+(st.step_detail?' <small>· '+esc(st.step_detail)+'</small>':'');
+  const ul=$('#steps'); ul.innerHTML='';
+  (st.steps||[]).forEach(s=>{ const li=document.createElement('li'); li.className=s.status;
+    li.innerHTML='<span class="dot">'+(s.status==='done'?'✓':'')+'</span><span></span>'; li.lastChild.textContent=s.label; ul.appendChild(li); });
+}
+$('#btn-cancel').onclick=async()=>{ if(S.job) await fetch('/api/cancel/'+S.job,{method:'POST'}); clearInterval(S.timer); resetAll(); };
+function showError(title,msg){ $('#err-title').textContent=title; $('#err-msg').textContent=msg||''; show('error'); }
+$('#btn-retry').onclick=resetAll; $('#btn-new').onclick=resetAll;
+function resetAll(){ clearInterval(S.timer); S.job=null; S.files=[]; history.replaceState(null,'',location.pathname); renderFiles(); note(''); show('upload'); }
+
+/* ---------- lightweight markdown renderer (works offline) ---------- */
+function inline(s){ s=esc(s); s=s.replace(/\*\*(.+?)\*\*/g,'<b>$1</b>'); return s; }
+function splitRow(r){ return r.trim().replace(/^\|/,'').replace(/\|\s*$/,'').split(/(?<!\\)\|/).map(c=>c.replace(/\\\|/g,'|').trim()); }
+const NUM=/^\(?-?\d[\d.,\s]*\)?%?$/;
+function tableHtml(rows){
+  const cells=rows.map(splitRow);
+  const isSep=r=>r.length&&r.every(c=>/^:?-{2,}:?$/.test(c));
+  const blank=r=>r.every(c=>!c);
+  let head=null, body=[];
+  cells.forEach((r,i)=>{ if(isSep(r)) return; if(i===0 && cells[1] && isSep(cells[1])) head=r; else body.push(r); });
+  if(head && blank(head)) head=null;                 // empty header row -> drop it
+  body=body.filter(r=>!blank(r));
+  if(!head && body.length){ head=body.shift(); }     // always have a coloured header row
+  const isNum=c=>NUM.test(c)&&c.replace(/\D/g,'').length>=3;
+  const letters=c=>c.replace(/[^A-Za-zÀ-ỹ]/g,'');
+  const upper=c=>{ const l=letters(c); return l.length>=3 && l===l.toUpperCase(); };
+  const rowClass=r=>{
+    const txt=r.filter(c=>c && !NUM.test(c));
+    if(!txt.length) return '';
+    if(r.slice(0,3).some(c=>/^(tổng|cộng|total)\b/i.test(c))) return 'tot';
+    if(r.slice(2).some(isNum)) return '';          // has amounts -> normal row (first columns are code/label)
+    if(txt.some(c=>upper(c) || /^([IVX]+|[A-Z])[.)]\s/.test(c))) return 'sec';
+    return '';
+  };
+  const td=(c,t)=>'<'+t+(t==='td'&&NUM.test(c)?' class="num"':'')+'>'+inline(c)+'</'+t+'>';
+  let h='<div class="tw"><table>';
+  if(head) h+='<thead><tr>'+head.map(c=>td(c,'th')).join('')+'</tr></thead>';
+  h+='<tbody>'+body.map(r=>{ const k=rowClass(r); return '<tr'+(k?' class="'+k+'"':'')+'>'+r.map(c=>td(c,'td')).join('')+'</tr>'; }).join('')+'</tbody></table></div>';
+  return h;
+}
+function mdToHtml(md){
+  md=md.replace(/<!--[\s\S]*?-->/g,'').replace(/\r/g,'');
+  const L=md.split('\n'), out=[]; let i=0;
+  while(i<L.length){
+    if(/^\s*\|/.test(L[i])){ const rows=[]; while(i<L.length&&/^\s*\|/.test(L[i])) rows.push(L[i++]); out.push(tableHtml(rows)); continue; }
+    if(!L[i].trim()){ i++; continue; }
+    const blk=[]; while(i<L.length&&L[i].trim()&&!/^\s*\|/.test(L[i])) blk.push(L[i++]);
+    out.push('<div class="blk">'+blk.map(l=>{
+      l=l.replace(/\s+$/,'');
+      let m;
+      if((m=l.match(/^(#{1,3})\s+(.*)/))) return '<h'+m[1].length+'>'+inline(m[2])+'</h'+m[1].length+'>';
+      if((m=l.match(/^>\s?(.*)/))) return '<blockquote>'+inline(m[1])+'</blockquote>';
+      return '<p class="ln">'+inline(l)+'</p>';
+    }).join('')+'</div>');
+  }
+  return out.join('');
+}
+
+/* ---------- result ---------- */
+async function loadResult(st){
+  const r=await fetch('/api/result/'+S.job); const j=await r.json();
+  if(!r.ok){ showError('Could not load the result', j.error); return; }
+  S.pages=j.pages; S.total=j.total; S.docs=j.docs||[]; S.zoom=100; S.page=1;
+  $('#r-fn').textContent=j.filename;
+  const sel=$('#r-doc'); sel.innerHTML='';
+  S.docs.forEach((d,i)=>{ const o=document.createElement('option'); o.value=i; o.textContent=(i+1)+'. '+d.name+' ('+d.pages+(d.pages===1?' page)':' pages)'); sel.appendChild(o); });
+  sel.style.display=S.docs.length>1?'inline-block':'none';
+  $('#r-st').textContent=j.total+(j.total===1?' page':' pages')+' · processed in '+fmtClock(j.elapsed);
+  $('#r-dl').href='/api/download/'+S.job;
+  $('#pgtot').textContent=j.total;
+  show('result'); goto(1);
+}
+function goto(n){
+  n=Math.min(Math.max(parseInt(n,10)||S.page,1),S.total); S.page=n;
+  const img=$('#pageimg'); img.src='/jobs/'+S.job+'/preview/'+n+'.jpg'; applyZoom();
+  $('#pgin').value=n; $('#prev').disabled=n<=1; $('#next').disabled=n>=S.total;
+  const di=docOf(n), d=S.docs[di];
+  if(S.docs.length>1){ $('#r-doc').value=di; $('#r-title').textContent='Result · '+d.name+' · page '+(n-d.start+1)+' / '+d.pages; }
+  else $('#r-title').textContent='Result · page '+n;
+  renderOut(); $('#imgwrap').scrollTop=0; $('#out').scrollTop=0;
+  [n-1,n+1].forEach(p=>{ if(p>=1&&p<=S.total) new Image().src='/jobs/'+S.job+'/preview/'+p+'.jpg'; });
+}
+function docOf(n){ let k=0; S.docs.forEach((d,i)=>{ if(n>=d.start) k=i; }); return k; }
+$('#r-doc').onchange=e=>goto(S.docs[+e.target.value].start);
+function renderOut(){
+  const md=S.pages[S.page-1]||'', o=$('#out');
+  if(!md.trim()){ o.innerHTML='<div class="empty">No content was extracted from this page.</div>'; return; }
+  o.innerHTML = S.mode==='view' ? mdToHtml(md) : '<pre class="raw"></pre>';
+  if(S.mode!=='view') o.firstChild.textContent=md.replace(/<!--[\s\S]*?-->\n?/g,'');
+}
+function applyZoom(){ $('#pageimg').style.width=S.zoom+'%'; }
+$('#prev').onclick=()=>goto(S.page-1);
+$('#next').onclick=()=>goto(S.page+1);
+const pgin=$('#pgin');
+pgin.onfocus=()=>pgin.select();
+pgin.onkeydown=e=>{ if(e.key==='Enter'){ goto(pgin.value); pgin.blur(); } if(e.key==='Escape'){ pgin.value=S.page; pgin.blur(); } e.stopPropagation(); };
+pgin.oninput=()=>{ pgin.value=pgin.value.replace(/\D/g,''); };
+pgin.onblur=()=>goto(pgin.value);
+document.addEventListener('keydown',e=>{
+  if(!views.result.classList.contains('active')||['INPUT','SELECT'].includes(e.target.tagName)) return;
+  if(e.key==='ArrowLeft') goto(S.page-1); if(e.key==='ArrowRight') goto(S.page+1);
+});
+$('#z-in').onclick=()=>{S.zoom=Math.min(S.zoom+25,300);applyZoom();};
+$('#z-out').onclick=()=>{S.zoom=Math.max(S.zoom-25,50);applyZoom();};
+$('#z-fit').onclick=()=>{S.zoom=100;applyZoom();};
+let rfs=16; const setF=d=>{ rfs=Math.min(Math.max(rfs+d,12),26); document.documentElement.style.setProperty('--rfs',rfs+'px'); };
+$('#f-in').onclick=()=>setF(1); $('#f-out').onclick=()=>setF(-1);
+$('#m-view').onclick=()=>{S.mode='view';$('#m-view').classList.add('on');$('#m-raw').classList.remove('on');renderOut();};
+$('#m-raw').onclick=()=>{S.mode='raw';$('#m-raw').classList.add('on');$('#m-view').classList.remove('on');renderOut();};
+
+/* ---------- restore job on page reload ---------- */
+(async()=>{
+  const m=location.hash.match(/job=([0-9a-f]{12})/); if(!m) return;
+  const r=await fetch('/api/status/'+m[1]); if(!r.ok){ history.replaceState(null,'',location.pathname); return; }
+  S.job=m[1]; const st=await r.json();
+  if(st.state==='done') await loadResult(st);
+  else if(st.state==='error') showError('Something went wrong', st.error);
+  else if(st.state==='cancelled') resetAll();
+  else startJob(S.job);
+})();
+</script>
+</body>
+</html>

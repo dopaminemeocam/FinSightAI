@@ -1,0 +1,176 @@
+﻿code,name,statement
+100,A. TÀI SẢN NGẮN HẠN,BALANCE_SHEET
+110,I. Tiền và các khoản tương đương tiền,BALANCE_SHEET
+111,1. Tiền,BALANCE_SHEET
+112,2. Các khoản tương đương tiền,BALANCE_SHEET
+120,II. Đầu tư tài chính ngắn hạn,BALANCE_SHEET
+121,1. Chứng khoán kinh doanh,BALANCE_SHEET
+122,2. Dự phòng giảm giá chứng khoán kinh doanh,BALANCE_SHEET
+123,3. Đầu tư nắm giữ đến ngày đáo hạn,BALANCE_SHEET
+130,III. Các khoản phải thu ngắn hạn,BALANCE_SHEET
+131,1. Phải thu ngắn hạn của khách hàng,BALANCE_SHEET
+132,2. Trả trước cho người bán ngắn hạn,BALANCE_SHEET
+133,3. Phải thu nội bộ ngắn hạn,BALANCE_SHEET
+134,4. Phải thu theo tiến độ kế hoạch hợp đồng xây dựng,BALANCE_SHEET
+135,5. Phải thu về cho vay ngắn hạn,BALANCE_SHEET
+136,6. Phải thu ngắn hạn khác,BALANCE_SHEET
+137,7. Dự phòng phải thu ngắn hạn khó đòi,BALANCE_SHEET
+139,8. Tài sản thiếu chờ xử lý,BALANCE_SHEET
+140,IV. Hàng tồn kho,BALANCE_SHEET
+141,1. Hàng tồn kho,BALANCE_SHEET
+149,2. Dự phòng giảm giá hàng tồn kho,BALANCE_SHEET
+150,V. Tài sản ngắn hạn khác,BALANCE_SHEET
+151,1. Chi phí trả trước ngắn hạn,BALANCE_SHEET
+152,2. Thuế giá trị gia tăng được khấu trừ,BALANCE_SHEET
+153,3. Thuế và các khoản khác phải thu Nhà nước,BALANCE_SHEET
+154,4. Giao dịch mua bán lại trái phiếu Chính phủ,BALANCE_SHEET
+155,5. Tài sản ngắn hạn khác,BALANCE_SHEET
+200,B. TÀI SẢN DÀI HẠN,BALANCE_SHEET
+210,I. Các khoản phải thu dài hạn,BALANCE_SHEET
+211,1. Phải thu dài hạn của khách hàng,BALANCE_SHEET
+212,2. Trả trước cho người bán dài hạn,BALANCE_SHEET
+213,3. Vốn kinh doanh ở các đơn vị trực thuộc,BALANCE_SHEET
+214,4. Phải thu nội bộ dài hạn,BALANCE_SHEET
+215,5. Phải thu về cho vay dài hạn,BALANCE_SHEET
+216,6. Phải thu dài hạn khác,BALANCE_SHEET
+219,7. Dự phòng phải thu dài hạn khó đòi,BALANCE_SHEET
+220,II. Tài sản cố định,BALANCE_SHEET
+221,1. Tài sản cố định hữu hình,BALANCE_SHEET
+222,- Nguyên giá,BALANCE_SHEET
+223,- Giá trị hao mòn lũy kế,BALANCE_SHEET
+224,2. Tài sản cố định thuê tài chính,BALANCE_SHEET
+225,- Nguyên giá,BALANCE_SHEET
+226,- Giá trị hao mòn lũy kế,BALANCE_SHEET
+227,3. Tài sản cố định vô hình,BALANCE_SHEET
+228,- Nguyên giá,BALANCE_SHEET
+229,- Giá trị hao mòn lũy kế,BALANCE_SHEET
+230,III. Bất động sản đầu tư,BALANCE_SHEET
+231,- Nguyên giá,BALANCE_SHEET
+232,- Giá trị hao mòn lũy kế,BALANCE_SHEET
+240,IV. Tài sản dở dang dài hạn,BALANCE_SHEET
+241,"1. Chi phí sản xuất, kinh doanh dở dang dài hạn",BALANCE_SHEET
+242,2. Chi phí xây dựng cơ bản dở dang,BALANCE_SHEET
+250,V. Đầu tư tài chính dài hạn,BALANCE_SHEET
+251,1. Đầu tư vào công ty con,BALANCE_SHEET
+252,"2. Đầu tư vào công ty liên doanh, liên kết",BALANCE_SHEET
+253,3. Đầu tư góp vốn vào đơn vị khác,BALANCE_SHEET
+254,4. Dự phòng đầu tư tài chính dài hạn,BALANCE_SHEET
+255,5. Đầu tư nắm giữ đến ngày đáo hạn,BALANCE_SHEET
+260,VI. Tài sản dài hạn khác,BALANCE_SHEET
+261,1. Chi phí trả trước dài hạn,BALANCE_SHEET
+262,2. Tài sản thuế thu nhập hoãn lại,BALANCE_SHEET
+263,"3. Thiết bị, vật tư, phụ tùng thay thế dài hạn",BALANCE_SHEET
+268,4. Tài sản dài hạn khác,BALANCE_SHEET
+270,TỔNG CỘNG TÀI SẢN,BALANCE_SHEET
+300,C. NỢ PHẢI TRẢ,BALANCE_SHEET
+310,I. Nợ ngắn hạn,BALANCE_SHEET
+311,1. Phải trả người bán ngắn hạn,BALANCE_SHEET
+312,2. Người mua trả tiền trước ngắn hạn,BALANCE_SHEET
+313,3. Thuế và các khoản phải nộp Nhà nước,BALANCE_SHEET
+314,4. Phải trả người lao động,BALANCE_SHEET
+315,5. Chi phí phải trả ngắn hạn,BALANCE_SHEET
+316,6. Phải trả nội bộ ngắn hạn,BALANCE_SHEET
+317,7. Phải trả theo tiến độ kế hoạch hợp đồng xây dựng,BALANCE_SHEET
+318,8. Doanh thu chưa thực hiện ngắn hạn,BALANCE_SHEET
+319,9. Phải trả ngắn hạn khác,BALANCE_SHEET
+320,10. Vay và nợ thuê tài chính ngắn hạn,BALANCE_SHEET
+321,11. Dự phòng phải trả ngắn hạn,BALANCE_SHEET
+322,"12. Quỹ khen thưởng, phúc lợi",BALANCE_SHEET
+323,13. Quỹ bình ổn giá,BALANCE_SHEET
+324,14. Giao dịch mua bán lại trái phiếu Chính phủ,BALANCE_SHEET
+330,II. Nợ dài hạn,BALANCE_SHEET
+331,1. Phải trả người bán dài hạn,BALANCE_SHEET
+332,2. Người mua trả tiền trước dài hạn,BALANCE_SHEET
+333,3. Chi phí phải trả dài hạn,BALANCE_SHEET
+334,4. Phải trả nội bộ về vốn kinh doanh,BALANCE_SHEET
+335,5. Phải trả nội bộ dài hạn,BALANCE_SHEET
+336,6. Doanh thu chưa thực hiện dài hạn,BALANCE_SHEET
+337,7. Phải trả dài hạn khác,BALANCE_SHEET
+338,8. Vay và nợ thuê tài chính dài hạn,BALANCE_SHEET
+339,9. Trái phiếu chuyển đổi,BALANCE_SHEET
+340,10. Cổ phiếu ưu đãi,BALANCE_SHEET
+341,11. Thuế thu nhập hoãn lại phải trả,BALANCE_SHEET
+342,12. Dự phòng phải trả dài hạn,BALANCE_SHEET
+343,13. Quỹ phát triển khoa học và công nghệ,BALANCE_SHEET
+400,D. VỐN CHỦ SỞ HỮU,BALANCE_SHEET
+410,I. Vốn chủ sở hữu,BALANCE_SHEET
+411,1. Vốn góp của chủ sở hữu,BALANCE_SHEET
+411a,- Cổ phiếu phổ thông có quyền biểu quyết,BALANCE_SHEET
+411b,- Cổ phiếu ưu đãi,BALANCE_SHEET
+412,2. Thặng dư vốn cổ phần,BALANCE_SHEET
+413,3. Quyền chọn chuyển đổi trái phiếu,BALANCE_SHEET
+414,4. Vốn khác của chủ sở hữu,BALANCE_SHEET
+415,5. Cổ phiếu quỹ,BALANCE_SHEET
+416,6. Chênh lệch đánh giá lại tài sản,BALANCE_SHEET
+417,7. Chênh lệch tỷ giá hối đoái,BALANCE_SHEET
+418,8. Quỹ đầu tư phát triển,BALANCE_SHEET
+419,9. Quỹ hỗ trợ sắp xếp doanh nghiệp,BALANCE_SHEET
+420,10. Quỹ khác thuộc vốn chủ sở hữu,BALANCE_SHEET
+421,11. Lợi nhuận sau thuế chưa phân phối,BALANCE_SHEET
+421a,- Lợi nhuận sau thuế chưa phân phối lũy kế đến cuối kỳ trước,BALANCE_SHEET
+421b,- Lợi nhuận sau thuế chưa phân phối kỳ này,BALANCE_SHEET
+422,12. Nguồn vốn đầu tư xây dựng cơ bản,BALANCE_SHEET
+430,II. Nguồn kinh phí và quỹ khác,BALANCE_SHEET
+431,1. Nguồn kinh phí,BALANCE_SHEET
+432,2. Nguồn kinh phí đã hình thành tài sản cố định,BALANCE_SHEET
+440,TỔNG CỘNG NGUỒN VỐN,BALANCE_SHEET
+01,1. Doanh thu bán hàng và cung cấp dịch vụ,INCOME_STATEMENT
+02,2. Các khoản giảm trừ doanh thu,INCOME_STATEMENT
+10,3. Doanh thu thuần về bán hàng và cung cấp dịch vụ,INCOME_STATEMENT
+11,4. Giá vốn hàng bán,INCOME_STATEMENT
+20,5. Lợi nhuận gộp về bán hàng và cung cấp dịch vụ,INCOME_STATEMENT
+21,6. Doanh thu hoạt động tài chính,INCOME_STATEMENT
+22,7. Chi phí tài chính,INCOME_STATEMENT
+23,Trong đó: chi phí lãi vay,INCOME_STATEMENT
+24,"8. Phần lãi hoặc lỗ trong công ty liên doanh, liên kết",INCOME_STATEMENT
+25,9. Chi phí bán hàng,INCOME_STATEMENT
+26,10. Chi phí quản lý doanh nghiệp,INCOME_STATEMENT
+30,11. Lợi nhuận thuần từ hoạt động kinh doanh,INCOME_STATEMENT
+31,12. Thu nhập khác,INCOME_STATEMENT
+32,13. Chi phí khác,INCOME_STATEMENT
+40,14. Lợi nhuận khác,INCOME_STATEMENT
+50,15. Tổng lợi nhuận kế toán trước thuế,INCOME_STATEMENT
+51,16. Chi phí thuế thu nhập doanh nghiệp hiện hành,INCOME_STATEMENT
+52,17. Chi phí thuế thu nhập doanh nghiệp hoãn lại,INCOME_STATEMENT
+60,18. Lợi nhuận sau thuế thu nhập doanh nghiệp,INCOME_STATEMENT
+61,19. Lợi nhuận sau thuế của công ty mẹ,INCOME_STATEMENT
+62,20. Lợi nhuận sau thuế của cổ đông không kiểm soát,INCOME_STATEMENT
+70,21. Lãi cơ bản trên cổ phiếu,INCOME_STATEMENT
+71,22. Lãi suy giảm trên cổ phiếu,INCOME_STATEMENT
+01,1. Lợi nhuận trước thuế,CASH_FLOW
+02,2. Điều chỉnh cho các khoản: Khấu hao tài sản cố định và bất động sản đầu tư,CASH_FLOW
+03,Các khoản dự phòng,CASH_FLOW
+04,(Lãi)/lỗ chênh lệch tỷ giá hối đoái do đánh giá lại các khoản mục tiền tệ có gốc ngoại tệ,CASH_FLOW
+05,(Lãi)/lỗ từ hoạt động đầu tư,CASH_FLOW
+06,Chi phí lãi vay,CASH_FLOW
+07,Các khoản điều chỉnh khác,CASH_FLOW
+08,3. Lợi nhuận từ hoạt động kinh doanh trước thay đổi vốn lưu động,CASH_FLOW
+09,(Tăng)/giảm các khoản phải thu,CASH_FLOW
+10,(Tăng)/giảm hàng tồn kho,CASH_FLOW
+11,"Tăng/(giảm) các khoản phải trả (Không kể lãi vay phải trả, thuế thu nhập doanh nghiệp phải nộp)",CASH_FLOW
+12,(Tăng)/giảm chi phí trả trước,CASH_FLOW
+13,(Tăng)/giảm chứng khoán kinh doanh,CASH_FLOW
+14,Tiền lãi vay đã trả,CASH_FLOW
+15,Thuế thu nhập doanh nghiệp đã nộp,CASH_FLOW
+16,Tiền thu khác từ hoạt động kinh doanh,CASH_FLOW
+17,Tiền chi khác cho hoạt động kinh doanh,CASH_FLOW
+20,Lưu chuyển tiền thuần từ hoạt động kinh doanh,CASH_FLOW
+21,"1. Tiền chi để mua sắm, xây dựng tài sản cố định và các tài sản dài hạn khác",CASH_FLOW
+22,"2. Tiền thu từ thanh lý, nhượng bán tài sản cố định và các tài sản dài hạn khác",CASH_FLOW
+23,"3. Tiền chi cho vay, mua các công cụ nợ của đơn vị khác",CASH_FLOW
+24,"4. Tiền thu hồi cho vay, bán lại các công cụ nợ của đơn vị khác",CASH_FLOW
+25,5. Tiền chi đầu tư góp vốn vào đơn vị khác,CASH_FLOW
+26,6. Tiền thu hồi đầu tư góp vốn vào đơn vị khác,CASH_FLOW
+27,"7. Tiền thu lãi cho vay, cổ tức và lợi nhuận được chia",CASH_FLOW
+30,Lưu chuyển tiền thuần từ hoạt động đầu tư,CASH_FLOW
+31,"1. Tiền thu từ phát hành cổ phiếu, nhận vốn góp của chủ sở hữu",CASH_FLOW
+32,"2. Tiền trả lại vốn góp cho các chủ sở hữu, mua lại cổ phiếu của doanh nghiệp đã phát hành",CASH_FLOW
+33,3. Tiền thu từ đi vay,CASH_FLOW
+34,4. Tiền trả nợ gốc vay,CASH_FLOW
+35,5. Tiền trả nợ gốc thuê tài chính,CASH_FLOW
+36,"6. Cổ tức, lợi nhuận đã trả cho chủ sở hữu",CASH_FLOW
+40,Lưu chuyển tiền thuần từ hoạt động tài chính,CASH_FLOW
+50,Lưu chuyển tiền thuần trong kỳ (50 = 20 + 30 + 40),CASH_FLOW
+60,Tiền và tương đương tiền đầu kỳ,CASH_FLOW
+61,Ảnh hưởng của thay đổi tỷ giá hối đoái quy đổi ngoại tệ,CASH_FLOW
+70,Tiền và tương đương tiền cuối kỳ (70 = 50 + 60 + 61),CASH_FLOW

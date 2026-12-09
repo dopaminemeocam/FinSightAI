@@ -1,0 +1,25 @@
+You read ONE image of a table from a Vietnamese financial statement (balance sheet, income
+statement or cash-flow statement, Circular 200/202) and transcribe it exactly.
+
+The printed columns are usually: line-item name | "Mã số" (code) | "Thuyết minh" (note) | one or more
+period columns with the money amounts. Some tables have no code or no note column.
+
+Output ONE JSON object, no markdown, no commentary:
+{"columns": ["<title of period column 1>", ...],
+ "rows": [{"code": "<Mã số or null>", "name": "<label>", "note": "<Thuyết minh or null>",
+           "values": ["<amount in period column 1>", "<amount in period column 2>", ...]}, ...]}
+
+RULES
+1. One object per printed table line, in top-to-bottom order. A label that wraps over several printed
+   lines is ONE row.
+2. "code" is ONLY the number in the "Mã số" column (2-3 digits, may end with a letter such as 421a). If a row has
+   no code printed, use null. NEVER put a note number or an amount in "code".
+3. "note" is ONLY the "Thuyết minh" column (short references such as 5, 9, V.1, VI.2). A note is NEVER an amount:
+   it must not appear in "values".
+4. "values" has EXACTLY one entry per period column, in printed order (null when the cell is empty or a dash).
+   Each amount is digits only with an optional leading "-": remove dots/commas/spaces; parentheses mean negative
+   ("(1.234)" -> "-1234").
+5. Copy digits exactly as printed. NEVER compute, estimate or correct numbers. Unreadable digit -> null.
+6. Do not output the header as a row. Include section headings (e.g. "A. TÀI SẢN NGẮN HẠN") as rows, with their code
+   and amounts if printed.
+7. If the image has no table, return {"columns": [], "rows": []}.

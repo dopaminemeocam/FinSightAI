@@ -1,0 +1,1336 @@
+{
+  "ocr": [
+    {
+      "text": "STT",
+      "bbox": [
+        2,
+        13,
+        47,
+        40
+      ]
+    },
+    {
+      "text": "Tên công ty con",
+      "bbox": [
+        308,
+        4,
+        500,
+        47
+      ]
+    },
+    {
+      "text": "Nơi thành",
+      "bbox": [
+        776,
+        4,
+        924,
+        38
+      ]
+    },
+    {
+      "text": "Hoạt động chính",
+      "bbox": [
+        1852,
+        6,
+        2052,
+        49
+      ]
+    },
+    {
+      "text": "lập và hoạt",
+      "bbox": [
+        785,
+        42,
+        920,
+        73
+      ]
+    },
+    {
+      "text": "hữu (%) (*) quyết nắm giữ",
+      "bbox": [
+        954,
+        40,
+        1276,
+        77
+      ]
+    },
+    {
+      "text": "động",
+      "bbox": [
+        850,
+        70,
+        921,
+        109
+      ]
+    },
+    {
+      "text": "(%) (*)",
+      "bbox": [
+        1190,
+        75,
+        1271,
+        108
+      ]
+    },
+    {
+      "text": "39 Công ty Cổ phần Ray và Thép đặc biệt Hòa Phát Dung Quất (vi)",
+      "bbox": [
+        6,
+        115,
+        757,
+        146
+      ]
+    },
+    {
+      "text": "Quảng Ngãi",
+      "bbox": [
+        776,
+        110,
+        920,
+        146
+      ]
+    },
+    {
+      "text": "99,8988%",
+      "bbox": [
+        978,
+        115,
+        1093,
+        139
+      ]
+    },
+    {
+      "text": "99,9000%",
+      "bbox": [
+        1153,
+        112,
+        1271,
+        143
+      ]
+    },
+    {
+      "text": "Sản xuất sắt, thép, gang",
+      "bbox": [
+        1770,
+        108,
+        2054,
+        150
+      ]
+    },
+    {
+      "text": "40 Công ty TNHH Chế tạo thiết bị Hòa Phát Dung Quất (vi)",
+      "bbox": [
+        6,
+        146,
+        673,
+        183
+      ]
+    },
+    {
+      "text": "Quảng Ngãi",
+      "bbox": [
+        780,
+        146,
+        920,
+        176
+      ]
+    },
+    {
+      "text": "99,9988%",
+      "bbox": [
+        975,
+        146,
+        1095,
+        176
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1203,
+        146,
+        1273,
+        176
+      ]
+    },
+    {
+      "text": "Gia công cơ khí, xử lý và tráng phủ kim loại",
+      "bbox": [
+        1558,
+        141,
+        2052,
+        183
+      ]
+    },
+    {
+      "text": "41 Công ty Cổ phần Khoáng sản Hòa Phát Mitraco",
+      "bbox": [
+        4,
+        176,
+        579,
+        216
+      ]
+    },
+    {
+      "text": "Hà Tĩnh",
+      "bbox": [
+        825,
+        179,
+        922,
+        209
+      ]
+    },
+    {
+      "text": "98,3795%",
+      "bbox": [
+        975,
+        179,
+        1095,
+        209
+      ]
+    },
+    {
+      "text": "Khai thác và sản xuất quặng sắt, bô xít và các kim loại quý hiếm; bán",
+      "bbox": [
+        1265,
+        173,
+        2049,
+        210
+      ]
+    },
+    {
+      "text": "buôn kim loại và quặng kim loại.",
+      "bbox": [
+        1681,
+        216,
+        2047,
+        247
+      ]
+    },
+    {
+      "text": "42 Công ty TNHH Thép Cán nguội Hòa Phát",
+      "bbox": [
+        9,
+        249,
+        502,
+        280
+      ]
+    },
+    {
+      "text": "Hưng Yên",
+      "bbox": [
+        802,
+        247,
+        920,
+        278
+      ]
+    },
+    {
+      "text": "99,9760%",
+      "bbox": [
+        975,
+        247,
+        1095,
+        278
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1203,
+        247,
+        1273,
+        278
+      ]
+    },
+    {
+      "text": "Sản xuất sản phẩm thép cán nguội.",
+      "bbox": [
+        1648,
+        247,
+        2047,
+        282
+      ]
+    },
+    {
+      "text": "43 Công ty TNHH Ống thép Hòa Phát Đà Nẫng",
+      "bbox": [
+        2,
+        278,
+        534,
+        318
+      ]
+    },
+    {
+      "text": "Đà Nẫng",
+      "bbox": [
+        812,
+        275,
+        922,
+        314
+      ]
+    },
+    {
+      "text": "99,9535%",
+      "bbox": [
+        975,
+        280,
+        1095,
+        311
+      ]
+    },
+    {
+      "text": "99,9775%",
+      "bbox": [
+        1155,
+        284,
+        1269,
+        309
+      ]
+    },
+    {
+      "text": "44 Công ty TNHH MTV Ống Thép Hòa Phát Bình Dương",
+      "bbox": [
+        6,
+        313,
+        639,
+        351
+      ]
+    },
+    {
+      "text": "Hồ Chí Minh",
+      "bbox": [
+        774,
+        318,
+        918,
+        342
+      ]
+    },
+    {
+      "text": "99,9760%",
+      "bbox": [
+        978,
+        318,
+        1093,
+        342
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1203,
+        315,
+        1273,
+        346
+      ]
+    },
+    {
+      "text": "Sản xuất và kinh doanh thương mại ống thép.",
+      "bbox": [
+        1524,
+        311,
+        2050,
+        355
+      ]
+    },
+    {
+      "text": "45 Công ty TNHH MTV Ống Thép Hòa Phát Long An",
+      "bbox": [
+        2,
+        342,
+        598,
+        388
+      ]
+    },
+    {
+      "text": "Tây Ninh",
+      "bbox": [
+        812,
+        348,
+        920,
+        379
+      ]
+    },
+    {
+      "text": "99,9760%",
+      "bbox": [
+        975,
+        348,
+        1095,
+        379
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1203,
+        348,
+        1273,
+        379
+      ]
+    },
+    {
+      "text": "Sản xuất và kinh doanh thương mại ống thép.",
+      "bbox": [
+        1526,
+        346,
+        2047,
+        386
+      ]
+    },
+    {
+      "text": "46 Công ty Cổ phần Sản phẩm thép Hòa Phát Long An",
+      "bbox": [
+        4,
+        379,
+        624,
+        419
+      ]
+    },
+    {
+      "text": "Tây Ninh",
+      "bbox": [
+        815,
+        381,
+        920,
+        415
+      ]
+    },
+    {
+      "text": "99,9660%",
+      "bbox": [
+        975,
+        381,
+        1095,
+        412
+      ]
+    },
+    {
+      "text": "99,9900%",
+      "bbox": [
+        1155,
+        386,
+        1271,
+        410
+      ]
+    },
+    {
+      "text": "Sản xuất và kinh doanh thương mại ống thép.",
+      "bbox": [
+        1524,
+        379,
+        2050,
+        421
+      ]
+    },
+    {
+      "text": "47 Công ty TNHH Chế tạo cơ khí Hòa Phát Nhật",
+      "bbox": [
+        9,
+        419,
+        487,
+        450
+      ]
+    },
+    {
+      "text": "Hồ Chí Minh",
+      "bbox": [
+        767,
+        410,
+        922,
+        452
+      ]
+    },
+    {
+      "text": "99,8927%",
+      "bbox": [
+        975,
+        417,
+        1095,
+        448
+      ]
+    },
+    {
+      "text": "99,9167%",
+      "bbox": [
+        1153,
+        417,
+        1273,
+        448
+      ]
+    },
+    {
+      "text": "Sửa chữa và sản xuất các sản phẩm cơ khí; dịch vụ cho thuê máy",
+      "bbox": [
+        1308,
+        412,
+        2052,
+        454
+      ]
+    },
+    {
+      "text": "móc, thiết bị, phương tiện",
+      "bbox": [
+        1736,
+        447,
+        2050,
+        487
+      ]
+    },
+    {
+      "text": "48 Công ty TNHH Thép dây Hòa Phát",
+      "bbox": [
+        4,
+        481,
+        431,
+        520
+      ]
+    },
+    {
+      "text": "Hưng Yên",
+      "bbox": [
+        802,
+        485,
+        920,
+        516
+      ]
+    },
+    {
+      "text": "99,9294%",
+      "bbox": [
+        975,
+        483,
+        1095,
+        514
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1203,
+        483,
+        1273,
+        514
+      ]
+    },
+    {
+      "text": "Sản xuất, kinh doanh các loại máy xây dựng và khai thác mỏ; sản",
+      "bbox": [
+        1310,
+        481,
+        2052,
+        520
+      ]
+    },
+    {
+      "text": "xuất động cơ, tua bin.",
+      "bbox": [
+        1792,
+        516,
+        2050,
+        556
+      ]
+    },
+    {
+      "text": "49 Công ty TNHH MTV Thép dự ứng lực Hòa Phát",
+      "bbox": [
+        6,
+        544,
+        575,
+        589
+      ]
+    },
+    {
+      "text": "Quảng Ngãi",
+      "bbox": [
+        780,
+        547,
+        922,
+        584
+      ]
+    },
+    {
+      "text": "199,9294%",
+      "bbox": [
+        980,
+        553,
+        1093,
+        578
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1203,
+        551,
+        1273,
+        582
+      ]
+    },
+    {
+      "text": "Sản xuất sắt, thép, gang.",
+      "bbox": [
+        1762,
+        546,
+        2048,
+        591
+      ]
+    },
+    {
+      "text": "50 Công ty TNHH Phụ kiện cơ khí Hòa Phát",
+      "bbox": [
+        4,
+        582,
+        500,
+        622
+      ]
+    },
+    {
+      "text": "Hồ Chí Minh",
+      "bbox": [
+        772,
+        584,
+        922,
+        615
+      ]
+    },
+    {
+      "text": "99,8246%",
+      "bbox": [
+        975,
+        584,
+        1095,
+        615
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1200,
+        584,
+        1276,
+        615
+      ]
+    },
+    {
+      "text": "Sản xuất phụ kiện cơ khí.",
+      "bbox": [
+        1760,
+        582,
+        2045,
+        624
+      ]
+    },
+    {
+      "text": "51 Công ty TNHH Chăn nuôi Hòa Phát Quảng Bình",
+      "bbox": [
+        4,
+        615,
+        581,
+        655
+      ]
+    },
+    {
+      "text": "Quảng Trị",
+      "bbox": [
+        802,
+        620,
+        922,
+        650
+      ]
+    },
+    {
+      "text": "172,6740%",
+      "bbox": [
+        980,
+        622,
+        1093,
+        646
+      ]
+    },
+    {
+      "text": "72,7200%",
+      "bbox": [
+        1153,
+        620,
+        1273,
+        650
+      ]
+    },
+    {
+      "text": "Chăn nuôi gia súc, gia cầm; hoạt động dịch vụ trồng trọt.",
+      "bbox": [
+        1400,
+        615,
+        2047,
+        657
+      ]
+    },
+    {
+      "text": "52 Công ty TNHH Chăn nuôi Việt Hùng",
+      "bbox": [
+        4,
+        650,
+        450,
+        690
+      ]
+    },
+    {
+      "text": "Hưng Yên",
+      "bbox": [
+        800,
+        650,
+        922,
+        688
+      ]
+    },
+    {
+      "text": "99,9367%",
+      "bbox": [
+        975,
+        650,
+        1095,
+        681
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1203,
+        653,
+        1273,
+        684
+      ]
+    },
+    {
+      "text": "Chăn nuôi gia súc, gia cầm; hoạt động dịch vụ trồng trọt.",
+      "bbox": [
+        1400,
+        650,
+        2047,
+        690
+      ]
+    },
+    {
+      "text": "53 Công ty TNHH Chăn nuôi Đồng Phát Nam",
+      "bbox": [
+        9,
+        690,
+        454,
+        721
+      ]
+    },
+    {
+      "text": "Đồng Nai",
+      "bbox": [
+        808,
+        688,
+        920,
+        719
+      ]
+    },
+    {
+      "text": "99,9367%",
+      "bbox": [
+        978,
+        690,
+        1093,
+        714
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1205,
+        690,
+        1271,
+        714
+      ]
+    },
+    {
+      "text": "Chăn nuôi gia súc, gia cầm; hoạt động dịch vụ trồng trọt.",
+      "bbox": [
+        1402,
+        686,
+        2045,
+        721
+      ]
+    },
+    {
+      "text": "54 Công ty TNHH MTV Gia cầm Hòa Phát Đồng Nai",
+      "bbox": [
+        4,
+        716,
+        590,
+        759
+      ]
+    },
+    {
+      "text": "Đồng Nai",
+      "bbox": [
+        808,
+        721,
+        920,
+        752
+      ]
+    },
+    {
+      "text": "99,9367%",
+      "bbox": [
+        975,
+        721,
+        1095,
+        752
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1200,
+        721,
+        1271,
+        752
+      ]
+    },
+    {
+      "text": "Chăn nuôi gia cầm, chăn nuôi khác.",
+      "bbox": [
+        1644,
+        723,
+        2045,
+        754
+      ]
+    },
+    {
+      "text": "55 Công ty TNHH Chăn nuôi Sơn Động",
+      "bbox": [
+        6,
+        752,
+        448,
+        792
+      ]
+    },
+    {
+      "text": "Bắc Ninh",
+      "bbox": [
+        815,
+        754,
+        920,
+        785
+      ]
+    },
+    {
+      "text": "99,9742%",
+      "bbox": [
+        975,
+        754,
+        1095,
+        785
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1203,
+        754,
+        1273,
+        785
+      ]
+    },
+    {
+      "text": "Chăn nuôi lợn, chăn nuôi gia cầm, chăn nuôi khác.",
+      "bbox": [
+        1475,
+        752,
+        2047,
+        792
+      ]
+    },
+    {
+      "text": "56 Công ty TNHH Chăn nuôi Lạc Thủy",
+      "bbox": [
+        4,
+        785,
+        437,
+        825
+      ]
+    },
+    {
+      "text": "Phú Thọ",
+      "bbox": [
+        816,
+        782,
+        920,
+        821
+      ]
+    },
+    {
+      "text": "99,9742%",
+      "bbox": [
+        975,
+        787,
+        1095,
+        818
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1200,
+        787,
+        1273,
+        820
+      ]
+    },
+    {
+      "text": "Chăn nuôi gia cầm, chăn nuôi khác.",
+      "bbox": [
+        1646,
+        792,
+        2045,
+        822
+      ]
+    },
+    {
+      "text": "57 Công ty TNHH MTV Chăn nuôi Hòa Yên",
+      "bbox": [
+        9,
+        825,
+        491,
+        855
+      ]
+    },
+    {
+      "text": "Lào Cai",
+      "bbox": [
+        832,
+        822,
+        922,
+        853
+      ]
+    },
+    {
+      "text": "99,9992%",
+      "bbox": [
+        978,
+        825,
+        1093,
+        849
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1203,
+        820,
+        1273,
+        853
+      ]
+    },
+    {
+      "text": "Thu Chăn nuôi lọn, chăn nuôi khác.",
+      "bbox": [
+        1698,
+        825,
+        2043,
+        855
+      ]
+    },
+    {
+      "text": "58 Công ty TNHH Chăn nuôi Hòa Phước",
+      "bbox": [
+        6,
+        853,
+        463,
+        893
+      ]
+    },
+    {
+      "text": "Đồng Nai",
+      "bbox": [
+        806,
+        853,
+        922,
+        891
+      ]
+    },
+    {
+      "text": "99,9722%",
+      "bbox": [
+        975,
+        855,
+        1095,
+        886
+      ]
+    },
+    {
+      "text": "%0866'66",
+      "bbox": [
+        1153,
+        855,
+        1271,
+        886
+      ]
+    },
+    {
+      "text": "Chăn nuôi heo giống và heo thịt.",
+      "bbox": [
+        1672,
+        853,
+        2047,
+        893
+      ]
+    },
+    {
+      "text": "59 Công ty TNHH Chăn nuôi Thái Thụy",
+      "bbox": [
+        9,
+        893,
+        448,
+        924
+      ]
+    },
+    {
+      "text": "Hưng Yên",
+      "bbox": [
+        804,
+        891,
+        920,
+        922
+      ]
+    },
+    {
+      "text": "99,9742%",
+      "bbox": [
+        978,
+        893,
+        1093,
+        917
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1205,
+        893,
+        1271,
+        917
+      ]
+    },
+    {
+      "text": "Chăn nuôi lợn, chăn nuôi gia cầm, chăn nuôi khác.",
+      "bbox": [
+        1475,
+        886,
+        2045,
+        928
+      ]
+    },
+    {
+      "text": "60 Công ty TNHH Thức ăn Chăn nuôi Hòa Phát Đồng Nai",
+      "bbox": [
+        6,
+        919,
+        650,
+        959
+      ]
+    },
+    {
+      "text": "Đồng Nai",
+      "bbox": [
+        808,
+        924,
+        920,
+        955
+      ]
+    },
+    {
+      "text": "99,9992%",
+      "bbox": [
+        978,
+        926,
+        1093,
+        950
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1203,
+        924,
+        1273,
+        955
+      ]
+    },
+    {
+      "text": "Sản xuất và chế biến thức ăn gia súc, gia cầm và thủy sản.",
+      "bbox": [
+        1389,
+        919,
+        2045,
+        961
+      ]
+    },
+    {
+      "text": "61 Công ty TNHH Thức ăn Chăn nuôi Hòa Phát Phú Thọ",
+      "bbox": [
+        4,
+        955,
+        639,
+        994
+      ]
+    },
+    {
+      "text": "Phú Thọ",
+      "bbox": [
+        814,
+        952,
+        920,
+        990
+      ]
+    },
+    {
+      "text": "99,9992%",
+      "bbox": [
+        975,
+        957,
+        1095,
+        988
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1200,
+        957,
+        1273,
+        988
+      ]
+    },
+    {
+      "text": "Sản xuât thức ăn chăn nuôi.",
+      "bbox": [
+        1726,
+        957,
+        2043,
+        992
+      ]
+    },
+    {
+      "text": "62 Công ty TNHH Phát triển hạ tầng Khu Công nghiệp Hòa Phát",
+      "bbox": [
+        4,
+        988,
+        729,
+        1030
+      ]
+    },
+    {
+      "text": "Hưng Yên",
+      "bbox": [
+        802,
+        992,
+        922,
+        1023
+      ]
+    },
+    {
+      "text": "99,9504%",
+      "bbox": [
+        975,
+        992,
+        1095,
+        1023
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1200,
+        987,
+        1276,
+        1026
+      ]
+    },
+    {
+      "text": "Xây dựng công trình dân dụng, công nghiệp, kinh doanh bất động",
+      "bbox": [
+        1299,
+        988,
+        2050,
+        1030
+      ]
+    },
+    {
+      "text": "Hưng Yên",
+      "bbox": [
+        49,
+        1025,
+        166,
+        1063
+      ]
+    },
+    {
+      "text": "sản thuộc quyền sở hữu hoặc đi thuê, cho thuê nhà xưởng, văn",
+      "bbox": [
+        1320,
+        1021,
+        2050,
+        1063
+      ]
+    },
+    {
+      "text": "phòng, đầu tư và xây dựng đồng bộ",
+      "bbox": [
+        1640,
+        1063,
+        2045,
+        1094
+      ]
+    },
+    {
+      "text": "63 Công ty TNHH Quản lý Khai thác Khu Công nghiệp Hòa Mạc",
+      "bbox": [
+        11,
+        1096,
+        720,
+        1127
+      ]
+    },
+    {
+      "text": "Ninh Bình",
+      "bbox": [
+        806,
+        1096,
+        918,
+        1120
+      ]
+    },
+    {
+      "text": "99,9504%",
+      "bbox": [
+        975,
+        1094,
+        1095,
+        1124
+      ]
+    },
+    {
+      "text": "100%",
+      "bbox": [
+        1203,
+        1094,
+        1273,
+        1124
+      ]
+    },
+    {
+      "text": "Xây dựng công trình dân dụng, công nghiệp, kinh doanh bất động",
+      "bbox": [
+        1299,
+        1094,
+        2047,
+        1129
+      ]
+    },
+    {
+      "text": "sản thuộc quyền sở hữu hoặc đi thuê, cho thuê nhà xưởng, văn",
+      "bbox": [
+        1321,
+        1124,
+        2049,
+        1164
+      ]
+    },
+    {
+      "text": "phòng, đầu tư và xây dựng đồng bộ hạ tầng kỹ thuật, kinh doanh",
+      "bbox": [
+        1310,
+        1164,
+        2047,
+        1195
+      ]
+    },
+    {
+      "text": "nước sạch, thu gom rác thải, khai thác, xử lý và cung cấp nước.",
+      "bbox": [
+        1325,
+        1191,
+        2045,
+        1233
+      ]
+    },
+    {
+      "text": "64 Công ty Cổ phần Golden Gain Việt Nam",
+      "bbox": [
+        6,
+        1224,
+        497,
+        1263
+      ]
+    },
+    {
+      "text": "Hà Nội",
+      "bbox": [
+        836,
+        1229,
+        922,
+        1260
+      ]
+    },
+    {
+      "text": "199,9404%",
+      "bbox": [
+        978,
+        1228,
+        1095,
+        1259
+      ]
+    },
+    {
+      "text": "%0066'66",
+      "bbox": [
+        1151,
+        1228,
+        1269,
+        1259
+      ]
+    },
+    {
+      "text": "Kinh doanh bất động sản.",
+      "bbox": [
+        1751,
+        1228,
+        2043,
+        1263
+      ]
+    },
+    {
+      "text": "Tỷ lệ phần sở Tỷ lệ phần biểu",
+      "bbox": [
+        937,
+        7,
+        1301,
+        38
+      ]
+    },
+    {
+      "text": "98,4200%",
+      "bbox": [
+        1150,
+        178,
+        1271,
+        210
+      ]
+    },
+    {
+      "text": "Sản xuất và kinh doanh thương mại ống thép.",
+      "bbox": [
+        1524,
+        273,
+        2053,
+        309
+      ]
+    }
+  ]
+}

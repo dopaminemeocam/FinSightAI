@@ -1,0 +1,1165 @@
+{
+  "ocr": [
+    {
+      "text": "Tỷ lệ biểu",
+      "bbox": [
+        699,
+        3,
+        829,
+        43
+      ]
+    },
+    {
+      "text": "Tỷ lệ",
+      "bbox": [
+        868,
+        6,
+        938,
+        41
+      ]
+    },
+    {
+      "text": "quyết (%)",
+      "bbox": [
+        697,
+        35,
+        827,
+        76
+      ]
+    },
+    {
+      "text": "lợi ích",
+      "bbox": [
+        860,
+        41,
+        946,
+        70
+      ]
+    },
+    {
+      "text": "TT",
+      "bbox": [
+        1,
+        67,
+        51,
+        104
+      ]
+    },
+    {
+      "text": "Tên công ty",
+      "bbox": [
+        78,
+        70,
+        231,
+        105
+      ]
+    },
+    {
+      "text": "Tên viết tắt",
+      "bbox": [
+        436,
+        66,
+        582,
+        101
+      ]
+    },
+    {
+      "text": "(*)",
+      "bbox": [
+        745,
+        72,
+        783,
+        105
+      ]
+    },
+    {
+      "text": "(%)",
+      "bbox": [
+        874,
+        70,
+        932,
+        107
+      ]
+    },
+    {
+      "text": "Trụ sở chính",
+      "bbox": [
+        978,
+        70,
+        1139,
+        103
+      ]
+    },
+    {
+      "text": "Hoạt động chính",
+      "bbox": [
+        1488,
+        70,
+        1699,
+        103
+      ]
+    },
+    {
+      "text": "68",
+      "bbox": [
+        4,
+        115,
+        46,
+        146
+      ]
+    },
+    {
+      "text": "Công ty VinFast Auto",
+      "bbox": [
+        73,
+        109,
+        351,
+        152
+      ]
+    },
+    {
+      "text": "Công ty VinFast",
+      "bbox": [
+        432,
+        110,
+        642,
+        150
+      ]
+    },
+    {
+      "text": "100,00",
+      "bbox": [
+        721,
+        117,
+        811,
+        146
+      ]
+    },
+    {
+      "text": "50,94",
+      "bbox": [
+        862,
+        113,
+        946,
+        148
+      ]
+    },
+    {
+      "text": "Suite 2600, Three Bentall Centre 595",
+      "bbox": [
+        976,
+        113,
+        1442,
+        146
+      ]
+    },
+    {
+      "text": "Nhập khẩu và phân phối xe ô",
+      "bbox": [
+        1518,
+        115,
+        1892,
+        148
+      ]
+    },
+    {
+      "text": "Canada Inc.",
+      "bbox": [
+        75,
+        143,
+        232,
+        185
+      ]
+    },
+    {
+      "text": "Canada",
+      "bbox": [
+        432,
+        143,
+        540,
+        183
+      ]
+    },
+    {
+      "text": "Burrard Street, P.O. Box 49314",
+      "bbox": [
+        980,
+        150,
+        1372,
+        177
+      ]
+    },
+    {
+      "text": "tô",
+      "bbox": [
+        1520,
+        150,
+        1555,
+        183
+      ]
+    },
+    {
+      "text": "Vancouver Bc V7X 1L3, Canada",
+      "bbox": [
+        976,
+        177,
+        1382,
+        212
+      ]
+    },
+    {
+      "text": "69",
+      "bbox": [
+        4,
+        227,
+        44,
+        258
+      ]
+    },
+    {
+      "text": "Công ty VinFast France",
+      "bbox": [
+        80,
+        227,
+        376,
+        260
+      ]
+    },
+    {
+      "text": "Công ty VinFast",
+      "bbox": [
+        434,
+        225,
+        643,
+        264
+      ]
+    },
+    {
+      "text": "100,00",
+      "bbox": [
+        721,
+        229,
+        809,
+        258
+      ]
+    },
+    {
+      "text": "50,94",
+      "bbox": [
+        864,
+        229,
+        942,
+        258
+      ]
+    },
+    {
+      "text": "95, rue La Boétie 75008, Paris, Pháp",
+      "bbox": [
+        976,
+        225,
+        1438,
+        260
+      ]
+    },
+    {
+      "text": "Nhập khẩu và phân phối xe ô",
+      "bbox": [
+        1516,
+        227,
+        1904,
+        260
+      ]
+    },
+    {
+      "text": "France",
+      "bbox": [
+        429,
+        256,
+        533,
+        298
+      ]
+    },
+    {
+      "text": "tô",
+      "bbox": [
+        1522,
+        264,
+        1552,
+        293
+      ]
+    },
+    {
+      "text": "70",
+      "bbox": [
+        8,
+        315,
+        42,
+        342
+      ]
+    },
+    {
+      "text": "Công ty VinFast",
+      "bbox": [
+        76,
+        311,
+        287,
+        350
+      ]
+    },
+    {
+      "text": "Công ty VinFast",
+      "bbox": [
+        434,
+        311,
+        643,
+        350
+      ]
+    },
+    {
+      "text": "100,00",
+      "bbox": [
+        719,
+        315,
+        809,
+        344
+      ]
+    },
+    {
+      "text": "50,94",
+      "bbox": [
+        862,
+        315,
+        944,
+        344
+      ]
+    },
+    {
+      "text": "Vijzelstraat 68, 1017HL Amsterdam,",
+      "bbox": [
+        976,
+        313,
+        1426,
+        346
+      ]
+    },
+    {
+      "text": "Bán và sửa chữa xe, lăp đặt",
+      "bbox": [
+        1524,
+        317,
+        1878,
+        344
+      ]
+    },
+    {
+      "text": "Netherlands B.V",
+      "bbox": [
+        78,
+        344,
+        289,
+        377
+      ]
+    },
+    {
+      "text": "Netherlands",
+      "bbox": [
+        432,
+        342,
+        594,
+        381
+      ]
+    },
+    {
+      "text": "Hà Lan",
+      "bbox": [
+        971,
+        341,
+        1076,
+        381
+      ]
+    },
+    {
+      "text": "linh kiện xe hơi",
+      "bbox": [
+        1524,
+        346,
+        1719,
+        379
+      ]
+    },
+    {
+      "text": "71",
+      "bbox": [
+        6,
+        400,
+        42,
+        425
+      ]
+    },
+    {
+      "text": "Công ty VinFast",
+      "bbox": [
+        76,
+        394,
+        283,
+        431
+      ]
+    },
+    {
+      "text": "Công ty VinFast",
+      "bbox": [
+        434,
+        394,
+        643,
+        433
+      ]
+    },
+    {
+      "text": "100,00",
+      "bbox": [
+        721,
+        400,
+        811,
+        429
+      ]
+    },
+    {
+      "text": "50,67",
+      "bbox": [
+        864,
+        400,
+        944,
+        429
+      ]
+    },
+    {
+      "text": "160 Mine Lake Court, Suite 200",
+      "bbox": [
+        976,
+        396,
+        1376,
+        431
+      ]
+    },
+    {
+      "text": "Lắp ráp xe điện và Ebus",
+      "bbox": [
+        1518,
+        398,
+        1826,
+        431
+      ]
+    },
+    {
+      "text": "Manufacturing US, LLC",
+      "bbox": [
+        78,
+        429,
+        372,
+        462
+      ]
+    },
+    {
+      "text": "Manufacturing US",
+      "bbox": [
+        432,
+        427,
+        663,
+        466
+      ]
+    },
+    {
+      "text": "Raleigh city, State of North Carolina,",
+      "bbox": [
+        974,
+        427,
+        1430,
+        464
+      ]
+    },
+    {
+      "text": "Mỹ",
+      "bbox": [
+        976,
+        462,
+        1022,
+        493
+      ]
+    },
+    {
+      "text": "72",
+      "bbox": [
+        8,
+        513,
+        44,
+        538
+      ]
+    },
+    {
+      "text": "Công ty PT VinFast",
+      "bbox": [
+        78,
+        507,
+        331,
+        546
+      ]
+    },
+    {
+      "text": "Công ty VinFast",
+      "bbox": [
+        434,
+        507,
+        644,
+        546
+      ]
+    },
+    {
+      "text": "100,00",
+      "bbox": [
+        721,
+        511,
+        811,
+        540
+      ]
+    },
+    {
+      "text": "50,80",
+      "bbox": [
+        862,
+        509,
+        944,
+        544
+      ]
+    },
+    {
+      "text": "Tầng 45, Tòa nhà AXA, JI. Prof. Dr.",
+      "bbox": [
+        974,
+        505,
+        1422,
+        546
+      ]
+    },
+    {
+      "text": "Nghiên cứu và phát triển thị",
+      "bbox": [
+        1520,
+        507,
+        1906,
+        544
+      ]
+    },
+    {
+      "text": "Automobile Indonesia",
+      "bbox": [
+        78,
+        542,
+        355,
+        575
+      ]
+    },
+    {
+      "text": "Indonesia",
+      "bbox": [
+        434,
+        542,
+        564,
+        575
+      ]
+    },
+    {
+      "text": "Satrio Kav 18, Kuningan Setiabudi,",
+      "bbox": [
+        976,
+        540,
+        1412,
+        577
+      ]
+    },
+    {
+      "text": "trường",
+      "bbox": [
+        1517,
+        539,
+        1618,
+        581
+      ]
+    },
+    {
+      "text": "Jakarta 12940 indonesia",
+      "bbox": [
+        976,
+        573,
+        1289,
+        608
+      ]
+    },
+    {
+      "text": "73",
+      "bbox": [
+        6,
+        622,
+        46,
+        653
+      ]
+    },
+    {
+      "text": "Công ty VinFast Auto",
+      "bbox": [
+        78,
+        622,
+        347,
+        655
+      ]
+    },
+    {
+      "text": "Công ty VinFast",
+      "bbox": [
+        434,
+        620,
+        645,
+        658
+      ]
+    },
+    {
+      "text": "100,00",
+      "bbox": [
+        721,
+        623,
+        811,
+        653
+      ]
+    },
+    {
+      "text": "50,75",
+      "bbox": [
+        864,
+        623,
+        944,
+        653
+      ]
+    },
+    {
+      "text": "Flat No. 164 Ground Floor Suryodaya",
+      "bbox": [
+        974,
+        619,
+        1448,
+        657
+      ]
+    },
+    {
+      "text": "Kinh doanh ô tô",
+      "bbox": [
+        1524,
+        625,
+        1723,
+        653
+      ]
+    },
+    {
+      "text": "India Private Limited",
+      "bbox": [
+        76,
+        651,
+        339,
+        686
+      ]
+    },
+    {
+      "text": "India",
+      "bbox": [
+        432,
+        653,
+        506,
+        688
+      ]
+    },
+    {
+      "text": "Apartment Pocket-8 Sector 12",
+      "bbox": [
+        976,
+        655,
+        1358,
+        688
+      ]
+    },
+    {
+      "text": "DWarka India, Delhi, 110078, India",
+      "bbox": [
+        974,
+        684,
+        1414,
+        719
+      ]
+    },
+    {
+      "text": "74",
+      "bbox": [
+        8,
+        736,
+        44,
+        761
+      ]
+    },
+    {
+      "text": "Công ty VinFast UK Ltd",
+      "bbox": [
+        80,
+        734,
+        376,
+        767
+      ]
+    },
+    {
+      "text": "Công ty VinFast",
+      "bbox": [
+        436,
+        734,
+        641,
+        767
+      ]
+    },
+    {
+      "text": "100,00",
+      "bbox": [
+        719,
+        732,
+        813,
+        767
+      ]
+    },
+    {
+      "text": "50,67",
+      "bbox": [
+        864,
+        734,
+        944,
+        763
+      ]
+    },
+    {
+      "text": "21 Holborn Viaduct, London, United",
+      "bbox": [
+        976,
+        732,
+        1426,
+        767
+      ]
+    },
+    {
+      "text": "Kinh doanh ô tô",
+      "bbox": [
+        1520,
+        734,
+        1725,
+        771
+      ]
+    },
+    {
+      "text": "UK",
+      "bbox": [
+        434,
+        765,
+        482,
+        796
+      ]
+    },
+    {
+      "text": "Kingdom EC1A 2DY",
+      "bbox": [
+        980,
+        769,
+        1233,
+        796
+      ]
+    },
+    {
+      "text": "75",
+      "bbox": [
+        8,
+        816,
+        44,
+        841
+      ]
+    },
+    {
+      "text": "Công ty VinFast Auto",
+      "bbox": [
+        78,
+        814,
+        349,
+        847
+      ]
+    },
+    {
+      "text": "Công ty VinFast",
+      "bbox": [
+        436,
+        814,
+        641,
+        847
+      ]
+    },
+    {
+      "text": "100,00",
+      "bbox": [
+        719,
+        812,
+        813,
+        847
+      ]
+    },
+    {
+      "text": "50,67",
+      "bbox": [
+        864,
+        816,
+        942,
+        845
+      ]
+    },
+    {
+      "text": "Số 425/1, tầng 4, Tòa Enco Terminal",
+      "bbox": [
+        974,
+        808,
+        1440,
+        849
+      ]
+    },
+    {
+      "text": "Kinh doanh ô tô",
+      "bbox": [
+        1517,
+        814,
+        1725,
+        844
+      ]
+    },
+    {
+      "text": "(Thailand) Co., Ltd",
+      "bbox": [
+        80,
+        847,
+        317,
+        880
+      ]
+    },
+    {
+      "text": "Thailand",
+      "bbox": [
+        432,
+        842,
+        550,
+        880
+      ]
+    },
+    {
+      "text": "Building B, Đường Kamphaeng Phet",
+      "bbox": [
+        978,
+        847,
+        1438,
+        880
+      ]
+    },
+    {
+      "text": "6, Quận Don Mueang, Phân khu Don",
+      "bbox": [
+        974,
+        876,
+        1442,
+        913
+      ]
+    },
+    {
+      "text": "Mueang, Bangkok Metropolis",
+      "bbox": [
+        974,
+        907,
+        1346,
+        948
+      ]
+    },
+    {
+      "text": "76",
+      "bbox": [
+        6,
+        961,
+        44,
+        987
+      ]
+    },
+    {
+      "text": "Vinfast Middle East FZE",
+      "bbox": [
+        80,
+        959,
+        390,
+        987
+      ]
+    },
+    {
+      "text": "Công ty VinFast",
+      "bbox": [
+        434,
+        956,
+        645,
+        994
+      ]
+    },
+    {
+      "text": "100,00",
+      "bbox": [
+        721,
+        959,
+        811,
+        989
+      ]
+    },
+    {
+      "text": "50,67",
+      "bbox": [
+        862,
+        957,
+        944,
+        992
+      ]
+    },
+    {
+      "text": "Jebel Ali Freezone, Dubai United Arab",
+      "bbox": [
+        978,
+        957,
+        1458,
+        991
+      ]
+    },
+    {
+      "text": "Kinh doanh ô tô",
+      "bbox": [
+        1522,
+        961,
+        1723,
+        989
+      ]
+    },
+    {
+      "text": "UAE",
+      "bbox": [
+        432,
+        989,
+        502,
+        1024
+      ]
+    },
+    {
+      "text": "Emirates",
+      "bbox": [
+        978,
+        991,
+        1095,
+        1024
+      ]
+    },
+    {
+      "text": "Công ty VinFast",
+      "bbox": [
+        78,
+        1035,
+        287,
+        1074
+      ]
+    },
+    {
+      "text": "Công ty VinFast",
+      "bbox": [
+        434,
+        1035,
+        644,
+        1074
+      ]
+    },
+    {
+      "text": "100,00",
+      "bbox": [
+        719,
+        1037,
+        813,
+        1072
+      ]
+    },
+    {
+      "text": "50,67",
+      "bbox": [
+        862,
+        1037,
+        944,
+        1072
+      ]
+    },
+    {
+      "text": "Số 10, Đường Yelebekov, Quận",
+      "bbox": [
+        974,
+        1031,
+        1383,
+        1078
+      ]
+    },
+    {
+      "text": "77",
+      "bbox": [
+        8,
+        1041,
+        42,
+        1066
+      ]
+    },
+    {
+      "text": "Kinh doanh ô tô",
+      "bbox": [
+        1517,
+        1039,
+        1725,
+        1074
+      ]
+    },
+    {
+      "text": "Kazakhstan",
+      "bbox": [
+        75,
+        1066,
+        231,
+        1105
+      ]
+    },
+    {
+      "text": "Kazakhstan",
+      "bbox": [
+        436,
+        1068,
+        588,
+        1101
+      ]
+    },
+    {
+      "text": "Medeu, Thành phố Aimaty,",
+      "bbox": [
+        976,
+        1068,
+        1315,
+        1105
+      ]
+    },
+    {
+      "text": "Kazakhstan",
+      "bbox": [
+        978,
+        1103,
+        1129,
+        1136
+      ]
+    },
+    {
+      "text": "Công ty VinFast",
+      "bbox": [
+        434,
+        1148,
+        643,
+        1187
+      ]
+    },
+    {
+      "text": "01, 2nd Floor, Block B, Post Square",
+      "bbox": [
+        976,
+        1140,
+        1426,
+        1177
+      ]
+    },
+    {
+      "text": "78",
+      "bbox": [
+        8,
+        1152,
+        42,
+        1179
+      ]
+    },
+    {
+      "text": "Công ty VinFast Auto",
+      "bbox": [
+        78,
+        1152,
+        349,
+        1185
+      ]
+    },
+    {
+      "text": "100,00",
+      "bbox": [
+        721,
+        1154,
+        811,
+        1183
+      ]
+    },
+    {
+      "text": "50,67",
+      "bbox": [
+        864,
+        1152,
+        942,
+        1181
+      ]
+    },
+    {
+      "text": "Kinh doanh ô tô",
+      "bbox": [
+        1524,
+        1154,
+        1723,
+        1181
+      ]
+    },
+    {
+      "text": "Nigeria",
+      "bbox": [
+        432,
+        1180,
+        532,
+        1220
+      ]
+    },
+    {
+      "text": "Building, 1/3 Ologun Agbaje Street,",
+      "bbox": [
+        976,
+        1173,
+        1416,
+        1210
+      ]
+    },
+    {
+      "text": "Nigeria Ltd",
+      "bbox": [
+        78,
+        1183,
+        219,
+        1218
+      ]
+    },
+    {
+      "text": "Victoria Island, Lagos State, Nigeria",
+      "bbox": [
+        976,
+        1204,
+        1426,
+        1239
+      ]
+    }
+  ]
+}

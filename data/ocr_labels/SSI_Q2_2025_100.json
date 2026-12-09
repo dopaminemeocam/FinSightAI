@@ -1,0 +1,364 @@
+{
+  "ocr": [
+    {
+      "text": "Company name",
+      "bbox": [
+        9,
+        9,
+        198,
+        44
+      ]
+    },
+    {
+      "text": "Established under",
+      "bbox": [
+        233,
+        13,
+        445,
+        38
+      ]
+    },
+    {
+      "text": "Business sector",
+      "bbox": [
+        577,
+        10,
+        768,
+        41
+      ]
+    },
+    {
+      "text": "Charter capital",
+      "bbox": [
+        829,
+        10,
+        1006,
+        41
+      ]
+    },
+    {
+      "text": "% holding",
+      "bbox": [
+        1010,
+        7,
+        1135,
+        43
+      ]
+    },
+    {
+      "text": "SSI International",
+      "bbox": [
+        8,
+        60,
+        208,
+        89
+      ]
+    },
+    {
+      "text": "Established in the United",
+      "bbox": [
+        231,
+        63,
+        555,
+        87
+      ]
+    },
+    {
+      "text": "Real estate",
+      "bbox": [
+        577,
+        62,
+        767,
+        88
+      ]
+    },
+    {
+      "text": "18,499,870.31",
+      "bbox": [
+        831,
+        63,
+        997,
+        88
+      ]
+    },
+    {
+      "text": "76.15%",
+      "bbox": [
+        1043,
+        62,
+        1132,
+        88
+      ]
+    },
+    {
+      "text": "Corporation",
+      "bbox": [
+        7,
+        91,
+        148,
+        123
+      ]
+    },
+    {
+      "text": "States under Business",
+      "bbox": [
+        232,
+        93,
+        553,
+        121
+      ]
+    },
+    {
+      "text": "business",
+      "bbox": [
+        579,
+        93,
+        683,
+        119
+      ]
+    },
+    {
+      "text": "USD",
+      "bbox": [
+        941,
+        109,
+        1000,
+        136
+      ]
+    },
+    {
+      "text": "Registration No.",
+      "bbox": [
+        230,
+        122,
+        552,
+        153
+      ]
+    },
+    {
+      "text": "090813396 - 4724807",
+      "bbox": [
+        232,
+        155,
+        551,
+        180
+      ]
+    },
+    {
+      "text": "dated 27 August 2009.",
+      "bbox": [
+        232,
+        184,
+        494,
+        210
+      ]
+    },
+    {
+      "text": "SSI Digital",
+      "bbox": [
+        7,
+        228,
+        209,
+        257
+      ]
+    },
+    {
+      "text": "Certificate of Enterprise",
+      "bbox": [
+        233,
+        233,
+        553,
+        260
+      ]
+    },
+    {
+      "text": "Scientific",
+      "bbox": [
+        579,
+        230,
+        683,
+        256
+      ]
+    },
+    {
+      "text": "200,000,000,000",
+      "bbox": [
+        801,
+        230,
+        998,
+        256
+      ]
+    },
+    {
+      "text": "68.54%",
+      "bbox": [
+        1042,
+        230,
+        1132,
+        256
+      ]
+    },
+    {
+      "text": "Technology Joint",
+      "bbox": [
+        11,
+        262,
+        210,
+        287
+      ]
+    },
+    {
+      "text": "Registration of a Joint Stock",
+      "bbox": [
+        229,
+        260,
+        556,
+        288
+      ]
+    },
+    {
+      "text": "research and",
+      "bbox": [
+        577,
+        261,
+        766,
+        289
+      ]
+    },
+    {
+      "text": "VND",
+      "bbox": [
+        939,
+        275,
+        1000,
+        303
+      ]
+    },
+    {
+      "text": "Stock Company",
+      "bbox": [
+        9,
+        291,
+        195,
+        318
+      ]
+    },
+    {
+      "text": "Company issued by Hanoi",
+      "bbox": [
+        232,
+        293,
+        554,
+        317
+      ]
+    },
+    {
+      "text": "technological",
+      "bbox": [
+        579,
+        292,
+        732,
+        317
+      ]
+    },
+    {
+      "text": "Department of Planning and",
+      "bbox": [
+        231,
+        321,
+        555,
+        349
+      ]
+    },
+    {
+      "text": "development",
+      "bbox": [
+        579,
+        322,
+        731,
+        348
+      ]
+    },
+    {
+      "text": "Investment. Initially, the",
+      "bbox": [
+        232,
+        353,
+        553,
+        378
+      ]
+    },
+    {
+      "text": "Management",
+      "bbox": [
+        579,
+        353,
+        733,
+        378
+      ]
+    },
+    {
+      "text": "Company operated under",
+      "bbox": [
+        231,
+        381,
+        557,
+        409
+      ]
+    },
+    {
+      "text": "consulting,",
+      "bbox": [
+        576,
+        379,
+        704,
+        412
+      ]
+    },
+    {
+      "text": "the Business Registration",
+      "bbox": [
+        230,
+        411,
+        554,
+        439
+      ]
+    },
+    {
+      "text": "programming,",
+      "bbox": [
+        577,
+        413,
+        738,
+        441
+      ]
+    },
+    {
+      "text": "Certificate No. 0109944126",
+      "bbox": [
+        232,
+        441,
+        552,
+        465
+      ]
+    },
+    {
+      "text": "etc",
+      "bbox": [
+        577,
+        443,
+        616,
+        468
+      ]
+    },
+    {
+      "text": "dated 25 March 2022.",
+      "bbox": [
+        232,
+        472,
+        477,
+        497
+      ]
+    }
+  ]
+}

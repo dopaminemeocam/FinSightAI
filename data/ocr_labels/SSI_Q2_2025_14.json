@@ -1,0 +1,148 @@
+{
+  "ocr": [
+    {
+      "text": "Current period",
+      "bbox": [
+        700,
+        10,
+        876,
+        36
+      ]
+    },
+    {
+      "text": "Previous period",
+      "bbox": [
+        946,
+        10,
+        1136,
+        36
+      ]
+    },
+    {
+      "text": "Deferred CIT arising from non-deductible",
+      "bbox": [
+        10,
+        69,
+        597,
+        100
+      ]
+    },
+    {
+      "text": "provision for impairment of unlisted securities in",
+      "bbox": [
+        11,
+        102,
+        596,
+        131
+      ]
+    },
+    {
+      "text": "the year",
+      "bbox": [
+        11,
+        135,
+        110,
+        165
+      ]
+    },
+    {
+      "text": "255,728,240",
+      "bbox": [
+        719,
+        136,
+        872,
+        161
+      ]
+    },
+    {
+      "text": "117,601,117",
+      "bbox": [
+        985,
+        136,
+        1135,
+        161
+      ]
+    },
+    {
+      "text": "Deferred CIT relating to difference arising from",
+      "bbox": [
+        8,
+        164,
+        599,
+        196
+      ]
+    },
+    {
+      "text": "the increase in revaluation of financial assets at",
+      "bbox": [
+        10,
+        200,
+        599,
+        224
+      ]
+    },
+    {
+      "text": "FVTPL and the decrease in revaluation covered",
+      "bbox": [
+        10,
+        229,
+        597,
+        256
+      ]
+    },
+    {
+      "text": "warrant payables",
+      "bbox": [
+        11,
+        265,
+        220,
+        290
+      ]
+    },
+    {
+      "text": "6,641,389,054",
+      "bbox": [
+        695,
+        259,
+        873,
+        285
+      ]
+    },
+    {
+      "text": "(1,063,143,348)",
+      "bbox": [
+        941,
+        258,
+        1136,
+        287
+      ]
+    },
+    {
+      "text": "Deferred tax expenses/(income)",
+      "bbox": [
+        8,
+        314,
+        417,
+        346
+      ]
+    },
+    {
+      "text": "6,897,117,294",
+      "bbox": [
+        697,
+        312,
+        875,
+        338
+      ]
+    },
+    {
+      "text": "(945,542,231)",
+      "bbox": [
+        963,
+        307,
+        1136,
+        340
+      ]
+    }
+  ]
+}

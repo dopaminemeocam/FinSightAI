@@ -1,0 +1,382 @@
+{
+  "ocr": [
+    {
+      "text": "Hình thức",
+      "bbox": [
+        1664,
+        7,
+        1788,
+        38
+      ]
+    },
+    {
+      "text": "Tên công ty",
+      "bbox": [
+        13,
+        41,
+        157,
+        74
+      ]
+    },
+    {
+      "text": "Được thành lập theo",
+      "bbox": [
+        280,
+        43,
+        529,
+        69
+      ]
+    },
+    {
+      "text": "Ngành hoạt động",
+      "bbox": [
+        901,
+        38,
+        1113,
+        74
+      ]
+    },
+    {
+      "text": "Vốn điều lệ (VND)",
+      "bbox": [
+        1408,
+        34,
+        1636,
+        70
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần",
+      "bbox": [
+        5,
+        86,
+        221,
+        126
+      ]
+    },
+    {
+      "text": "Giấy Chứng nhận Đăng ký Doanh nghiệp Công ty",
+      "bbox": [
+        276,
+        88,
+        879,
+        124
+      ]
+    },
+    {
+      "text": "2.162.945.800.000",
+      "bbox": [
+        1400,
+        89,
+        1640,
+        124
+      ]
+    },
+    {
+      "text": "Tập đoàn PAN",
+      "bbox": [
+        11,
+        124,
+        193,
+        157
+      ]
+    },
+    {
+      "text": "cổ phần số 0301472704 ngày 19 tháng 10 năm",
+      "bbox": [
+        274,
+        126,
+        880,
+        154
+      ]
+    },
+    {
+      "text": "(PAN)",
+      "bbox": [
+        7,
+        157,
+        88,
+        189
+      ]
+    },
+    {
+      "text": "2022 do Sở Kế hoạch và Đấu tư tỉnh Long An cấp",
+      "bbox": [
+        284,
+        150,
+        882,
+        187
+      ]
+    },
+    {
+      "text": "(đăng ký thay đổi lần thứ 23), Ban đầu, Công ty",
+      "bbox": [
+        282,
+        186,
+        883,
+        220
+      ]
+    },
+    {
+      "text": "hoạt động theo Giấy Chứng nhận Đăng ký Kinh",
+      "bbox": [
+        281,
+        214,
+        884,
+        255
+      ]
+    },
+    {
+      "text": "doanh số 4103003790 ngày 31 tháng 08 năm",
+      "bbox": [
+        280,
+        251,
+        886,
+        282
+      ]
+    },
+    {
+      "text": "2005.",
+      "bbox": [
+        280,
+        285,
+        350,
+        312
+      ]
+    },
+    {
+      "text": "pháp luật); Dịch vụ nghiên cứu thị",
+      "bbox": [
+        899,
+        283,
+        1380,
+        316
+      ]
+    },
+    {
+      "text": "trường.",
+      "bbox": [
+        886,
+        319,
+        993,
+        352
+      ]
+    },
+    {
+      "text": "Là doanh nghiệp niêm yết trên Sở Giao dịch",
+      "bbox": [
+        279,
+        332,
+        905,
+        362
+      ]
+    },
+    {
+      "text": "Chứng khoán Thành phố Hồ Chí Minh.",
+      "bbox": [
+        282,
+        364,
+        754,
+        395
+      ]
+    },
+    {
+      "text": "Quỹ Đầu tư công",
+      "bbox": [
+        9,
+        407,
+        223,
+        444
+      ]
+    },
+    {
+      "text": "Giấy Chứng nhận Đăng ký lập quỹ thành viên số",
+      "bbox": [
+        279,
+        409,
+        891,
+        444
+      ]
+    },
+    {
+      "text": "Trực tiếp",
+      "bbox": [
+        1662,
+        409,
+        1780,
+        442
+      ]
+    },
+    {
+      "text": "nghệ số và Y tế Việt",
+      "bbox": [
+        11,
+        444,
+        256,
+        472
+      ]
+    },
+    {
+      "text": "Nam(tên cũ là Quỹ",
+      "bbox": [
+        9,
+        475,
+        243,
+        507
+      ]
+    },
+    {
+      "text": "Đầu tư công nghệ số",
+      "bbox": [
+        6,
+        503,
+        268,
+        539
+      ]
+    },
+    {
+      "text": "Việt Nam)",
+      "bbox": [
+        9,
+        539,
+        135,
+        570
+      ]
+    },
+    {
+      "text": "tháng 05 năm 2023.",
+      "bbox": [
+        279,
+        539,
+        524,
+        570
+      ]
+    },
+    {
+      "text": "sở hữu",
+      "bbox": [
+        1658,
+        38,
+        1757,
+        70
+      ]
+    },
+    {
+      "text": "Trồng trọt, chăn nuôi hỗn hợp; Hoạt",
+      "bbox": [
+        904,
+        87,
+        1381,
+        122
+      ]
+    },
+    {
+      "text": "Trực tiếp",
+      "bbox": [
+        1664,
+        91,
+        1781,
+        125
+      ]
+    },
+    {
+      "text": "động dịch vụ chăn nuôi; Dịch vụ sau thu",
+      "bbox": [
+        901,
+        123,
+        1381,
+        156
+      ]
+    },
+    {
+      "text": "Dịch vụ vệ sinh nhà cửa; Tư vấn đầu tư",
+      "bbox": [
+        899,
+        187,
+        1380,
+        220
+      ]
+    },
+    {
+      "text": "hoạch; và Hoạt động dịch vụ trồng trọt;",
+      "bbox": [
+        901,
+        153,
+        1381,
+        189
+      ]
+    },
+    {
+      "text": "(trừ tư vấn tài chính); Dịch vụ tư vấn",
+      "bbox": [
+        902,
+        218,
+        1383,
+        252
+      ]
+    },
+    {
+      "text": "quản lý (trừ tư vấn tài chính, kinh tế,",
+      "bbox": [
+        900,
+        252,
+        1381,
+        282
+      ]
+    },
+    {
+      "text": "Đầu tư vào chứng khoản hoặc các",
+      "bbox": [
+        901,
+        407,
+        1386,
+        444
+      ]
+    },
+    {
+      "text": "50.000.000.000",
+      "bbox": [
+        1401,
+        412,
+        1603,
+        440
+      ]
+    },
+    {
+      "text": "38/GCN-UBCK do Chủ tịch Ủy ban chứng khoán",
+      "bbox": [
+        278,
+        444,
+        889,
+        472
+      ]
+    },
+    {
+      "text": "dạng tài sản đầu tư khác.",
+      "bbox": [
+        900,
+        446,
+        1212,
+        473
+      ]
+    },
+    {
+      "text": "nhà nước cấp ngày 29 tháng 09 năm 2021 và giấy",
+      "bbox": [
+        279,
+        473,
+        887,
+        506
+      ]
+    },
+    {
+      "text": "chứng nhận điều chỉnh số 53/GCN-UBCK ngày 15",
+      "bbox": [
+        278,
+        504,
+        890,
+        542
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "ocr": [
+    {
+      "text": "Ending balance",
+      "bbox": [
+        549,
+        5,
+        1159,
+        48
+      ]
+    },
+    {
+      "text": "Unrestricted financial assets",
+      "bbox": [
+        0,
+        69,
+        375,
+        96
+      ]
+    },
+    {
+      "text": "Restricted financial assets",
+      "bbox": [
+        0,
+        101,
+        344,
+        128
+      ]
+    },
+    {
+      "text": "Mortgaged financial assets",
+      "bbox": [
+        0,
+        133,
+        351,
+        192
+      ]
+    },
+    {
+      "text": "Financial assets awaiting for settlement",
+      "bbox": [
+        0,
+        197,
+        512,
+        231
+      ]
+    },
+    {
+      "text": "Total",
+      "bbox": [
+        0,
+        253,
+        96,
+        280
+      ]
+    },
+    {
+      "text": "127,029,676,753,600",
+      "bbox": [
+        563,
+        252,
+        856,
+        280
+      ]
+    },
+    {
+      "text": "Contractionalized",
+      "bbox": [
+        574,
+        245,
+        738,
+        251
+      ]
+    },
+    {
+      "text": "CONTRACTIONS",
+      "bbox": [
+        19,
+        283,
+        85,
+        288
+      ]
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "ocr": [
+    {
+      "text": "Công ty",
+      "bbox": [
+        0,
+        11,
+        126,
+        48
+      ]
+    },
+    {
+      "text": "Địa điểm",
+      "bbox": [
+        562,
+        6,
+        703,
+        48
+      ]
+    },
+    {
+      "text": "Tỷ lê",
+      "bbox": [
+        796,
+        3,
+        913,
+        84
+      ]
+    },
+    {
+      "text": "Hoạt động chính",
+      "bbox": [
+        1018,
+        7,
+        1258,
+        46
+      ]
+    },
+    {
+      "text": "Singapore khai 23.00%",
+      "bbox": [
+        517,
+        87,
+        1293,
+        178
+      ]
+    },
+    {
+      "text": "CONTENDED",
+      "bbox": [
+        558,
+        87,
+        604,
+        92
+      ]
+    },
+    {
+      "text": "Contractionalized",
+      "bbox": [
+        955,
+        85,
+        1155,
+        92
+      ]
+    },
+    {
+      "text": "Rong Doi MV12 Private Limited",
+      "bbox": [
+        0,
+        117,
+        402,
+        161
+      ]
+    },
+    {
+      "text": "Singapore",
+      "bbox": [
+        572,
+        121,
+        722,
+        159
+      ]
+    },
+    {
+      "text": "33.00%",
+      "bbox": [
+        816,
+        125,
+        945,
+        162
+      ]
+    },
+    {
+      "text": "Malaysia VietNam Offshore Terminal",
+      "bbox": [
+        0,
+        194,
+        478,
+        271
+      ]
+    },
+    {
+      "text": "Construction",
+      "bbox": [
+        173,
+        193,
+        210,
+        198
+      ]
+    },
+    {
+      "text": "Dịch mỹ (khai, thác kho",
+      "bbox": [
+        970,
+        195,
+        1293,
+        277
+      ]
+    },
+    {
+      "text": "Malaysia",
+      "bbox": [
+        581,
+        210,
+        721,
+        258
+      ]
+    },
+    {
+      "text": "49,00%",
+      "bbox": [
+        814,
+        214,
+        955,
+        252
+      ]
+    },
+    {
+      "text": "Đến Thị Trường Chính Trường Chiến Chết Chế Triển Thế Triên Thế Thế Thế Chế Thiết Thiên Thiên Thành Thiên Thiên Thiên Thiên Than T",
+      "bbox": [
+        967,
+        295,
+        1293,
+        410
+      ]
+    },
+    {
+      "text": "Vietnam Offshore Floating Terminal",
+      "bbox": [
+        0,
+        311,
+        465,
+        393
+      ]
+    },
+    {
+      "text": "Malaysia",
+      "bbox": [
+        588,
+        333,
+        730,
+        370
+      ]
+    },
+    {
+      "text": "60,00%",
+      "bbox": [
+        812,
+        337,
+        953,
+        373
+      ]
+    },
+    {
+      "text": "Địch với khai, thác kho",
+      "bbox": [
+        977,
+        428,
+        1293,
+        512
+      ]
+    },
+    {
+      "text": "PTSC South East Asia Private Limited",
+      "bbox": [
+        0,
+        444,
+        472,
+        488
+      ]
+    },
+    {
+      "text": "Singapore",
+      "bbox": [
+        566,
+        454,
+        727,
+        491
+      ]
+    },
+    {
+      "text": "Conside",
+      "bbox": [
+        588,
+        444,
+        629,
+        452
+      ]
+    },
+    {
+      "text": "51,00%",
+      "bbox": [
+        821,
+        448,
+        950,
+        485
+      ]
+    },
+    {
+      "text": "Đến thị trấc hào nối",
+      "bbox": [
+        974,
+        518,
+        1293,
+        633
+      ]
+    },
+    {
+      "text": "PTSC Asia Pacific Private Limited",
+      "bbox": [
+        0,
+        551,
+        427,
+        595
+      ]
+    },
+    {
+      "text": "Singapore",
+      "bbox": [
+        565,
+        555,
+        726,
+        592
+      ]
+    },
+    {
+      "text": "03100000001",
+      "bbox": [
+        635,
+        556,
+        727,
+        566
+      ]
+    },
+    {
+      "text": "51,00%",
+      "bbox": [
+        819,
+        559,
+        948,
+        596
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Chế tạo Giàn khoan Dầu",
+      "bbox": [
+        0,
+        641,
+        524,
+        714
+      ]
+    },
+    {
+      "text": "Dịch vụ chế tao, lấp đặt",
+      "bbox": [
+        972,
+        642,
+        1293,
+        724
+      ]
+    },
+    {
+      "text": "Việt Nam",
+      "bbox": [
+        574,
+        666,
+        724,
+        703
+      ]
+    },
+    {
+      "text": "28,75%",
+      "bbox": [
+        817,
+        671,
+        950,
+        706
+      ]
+    },
+    {
+      "text": "Công ty cổ phần cảng tổng hợp Thị Vải",
+      "bbox": [
+        0,
+        736,
+        502,
+        787
+      ]
+    },
+    {
+      "text": "STONE",
+      "bbox": [
+        117,
+        736,
+        157,
+        744
+      ]
+    },
+    {
+      "text": "Việt Nam",
+      "bbox": [
+        583,
+        744,
+        723,
+        782
+      ]
+    },
+    {
+      "text": "21,46%",
+      "bbox": [
+        827,
+        748,
+        946,
+        785
+      ]
+    },
+    {
+      "text": "Dịch vụ căn cứ cảng",
+      "bbox": [
+        973,
+        740,
+        1243,
+        787
+      ]
+    }
+  ]
+}

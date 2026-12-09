@@ -1,0 +1,292 @@
+{
+  "ocr": [
+    {
+      "text": "Name",
+      "bbox": [
+        8,
+        6,
+        84,
+        36
+      ]
+    },
+    {
+      "text": "Place of",
+      "bbox": [
+        682,
+        6,
+        788,
+        38
+      ]
+    },
+    {
+      "text": "Ownership",
+      "bbox": [
+        945,
+        7,
+        1083,
+        43
+      ]
+    },
+    {
+      "text": "Voting right",
+      "bbox": [
+        1115,
+        3,
+        1271,
+        46
+      ]
+    },
+    {
+      "text": "incorporation",
+      "bbox": [
+        681,
+        41,
+        853,
+        79
+      ]
+    },
+    {
+      "text": "(%)",
+      "bbox": [
+        1029,
+        47,
+        1083,
+        85
+      ]
+    },
+    {
+      "text": "(%)",
+      "bbox": [
+        1215,
+        47,
+        1269,
+        85
+      ]
+    },
+    {
+      "text": "and operation",
+      "bbox": [
+        681,
+        74,
+        857,
+        114
+      ]
+    },
+    {
+      "text": "Rong Doi MVI2 Private Limited",
+      "bbox": [
+        5,
+        124,
+        377,
+        163
+      ]
+    },
+    {
+      "text": "Singapore",
+      "bbox": [
+        683,
+        127,
+        811,
+        165
+      ]
+    },
+    {
+      "text": "33.00",
+      "bbox": [
+        1006,
+        128,
+        1082,
+        158
+      ]
+    },
+    {
+      "text": "33.00",
+      "bbox": [
+        1192,
+        128,
+        1268,
+        158
+      ]
+    },
+    {
+      "text": "PTSC South East Asla Private Limited",
+      "bbox": [
+        8,
+        176,
+        452,
+        208
+      ]
+    },
+    {
+      "text": "Singapore",
+      "bbox": [
+        680,
+        176,
+        811,
+        216
+      ]
+    },
+    {
+      "text": "51.00",
+      "bbox": [
+        1012,
+        176,
+        1082,
+        208
+      ]
+    },
+    {
+      "text": "50,00",
+      "bbox": [
+        1190,
+        176,
+        1268,
+        208
+      ]
+    },
+    {
+      "text": "PTSC Asia Pacific Private Limited",
+      "bbox": [
+        7,
+        214,
+        401,
+        250
+      ]
+    },
+    {
+      "text": "Singapore",
+      "bbox": [
+        683,
+        217,
+        811,
+        255
+      ]
+    },
+    {
+      "text": "51.00",
+      "bbox": [
+        1012,
+        218,
+        1082,
+        248
+      ]
+    },
+    {
+      "text": "50.00",
+      "bbox": [
+        1190,
+        216,
+        1268,
+        248
+      ]
+    },
+    {
+      "text": "Malaysia Vietnam Offshore Terminal (Labuan) Limited",
+      "bbox": [
+        9,
+        255,
+        659,
+        293
+      ]
+    },
+    {
+      "text": "Malaysia",
+      "bbox": [
+        684,
+        256,
+        795,
+        296
+      ]
+    },
+    {
+      "text": "49,.00",
+      "bbox": [
+        1006,
+        258,
+        1082,
+        288
+      ]
+    },
+    {
+      "text": "50.00",
+      "bbox": [
+        1192,
+        258,
+        1268,
+        288
+      ]
+    },
+    {
+      "text": "Vietnam Offshore Floating Terminal (Ruby) Limited",
+      "bbox": [
+        7,
+        306,
+        623,
+        349
+      ]
+    },
+    {
+      "text": "Malaysia",
+      "bbox": [
+        682,
+        309,
+        795,
+        350
+      ]
+    },
+    {
+      "text": "60.00",
+      "bbox": [
+        1006,
+        312,
+        1082,
+        342
+      ]
+    },
+    {
+      "text": "50.00",
+      "bbox": [
+        1192,
+        312,
+        1268,
+        342
+      ]
+    },
+    {
+      "text": "PetroVietnam Marine Shipyard Joint Stock Company",
+      "bbox": [
+        6,
+        362,
+        634,
+        405
+      ]
+    },
+    {
+      "text": "Vietnam",
+      "bbox": [
+        683,
+        365,
+        789,
+        397
+      ]
+    },
+    {
+      "text": "28.75",
+      "bbox": [
+        1010,
+        366,
+        1084,
+        398
+      ]
+    },
+    {
+      "text": "28.75",
+      "bbox": [
+        1194,
+        366,
+        1268,
+        398
+      ]
+    }
+  ]
+}

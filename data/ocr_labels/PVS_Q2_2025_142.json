@@ -1,0 +1,382 @@
+{
+  "ocr": [
+    {
+      "text": "Closing balance",
+      "bbox": [
+        720,
+        9,
+        923,
+        34
+      ]
+    },
+    {
+      "text": "Opening balance",
+      "bbox": [
+        970,
+        9,
+        1181,
+        34
+      ]
+    },
+    {
+      "text": "VND",
+      "bbox": [
+        861,
+        45,
+        924,
+        74
+      ]
+    },
+    {
+      "text": "VND",
+      "bbox": [
+        1122,
+        47,
+        1182,
+        75
+      ]
+    },
+    {
+      "text": "Long-term advances from customers",
+      "bbox": [
+        10,
+        83,
+        474,
+        110
+      ]
+    },
+    {
+      "text": "PetroVietnam Long Phu 1 Power Project Managements",
+      "bbox": [
+        9,
+        116,
+        641,
+        145
+      ]
+    },
+    {
+      "text": "05,122,210,556",
+      "bbox": [
+        721,
+        135,
+        922,
+        161
+      ]
+    },
+    {
+      "text": "05,122,210,556",
+      "bbox": [
+        981,
+        136,
+        1182,
+        161
+      ]
+    },
+    {
+      "text": "Board",
+      "bbox": [
+        9,
+        152,
+        84,
+        178
+      ]
+    },
+    {
+      "text": "PetroVietnam Southwest Pipeline Operating Company",
+      "bbox": [
+        10,
+        185,
+        650,
+        213
+      ]
+    },
+    {
+      "text": "0470,287,534,182",
+      "bbox": [
+        721,
+        188,
+        922,
+        212
+      ]
+    },
+    {
+      "text": "1623,927,465,249",
+      "bbox": [
+        980,
+        186,
+        1182,
+        212
+      ]
+    },
+    {
+      "text": "Binh Son Refining and Petrochemical Joint Stock",
+      "bbox": [
+        9,
+        217,
+        586,
+        249
+      ]
+    },
+    {
+      "text": "12,273,317,978",
+      "bbox": [
+        749,
+        238,
+        923,
+        264
+      ]
+    },
+    {
+      "text": "Company",
+      "bbox": [
+        8,
+        251,
+        127,
+        285
+      ]
+    },
+    {
+      "text": "1,177,683,062,716",
+      "bbox": [
+        697,
+        289,
+        923,
+        316
+      ]
+    },
+    {
+      "text": "1,329,049,675,805",
+      "bbox": [
+        955,
+        290,
+        1182,
+        315
+      ]
+    },
+    {
+      "text": "Other payables",
+      "bbox": [
+        9,
+        359,
+        204,
+        391
+      ]
+    },
+    {
+      "text": "PetroVietnam Gas Joint Stock Corporation",
+      "bbox": [
+        9,
+        395,
+        510,
+        423
+      ]
+    },
+    {
+      "text": "69,473,052,000",
+      "bbox": [
+        734,
+        396,
+        922,
+        422
+      ]
+    },
+    {
+      "text": "69,473,052,000",
+      "bbox": [
+        996,
+        396,
+        1182,
+        422
+      ]
+    },
+    {
+      "text": "PetroVietnam Marine Shipyard Joint Stock Company",
+      "bbox": [
+        10,
+        428,
+        627,
+        458
+      ]
+    },
+    {
+      "text": "13,242,688,525",
+      "bbox": [
+        749,
+        431,
+        923,
+        457
+      ]
+    },
+    {
+      "text": "1,201,629,895",
+      "bbox": [
+        1011,
+        430,
+        1184,
+        456
+      ]
+    },
+    {
+      "text": "Malaysia Vietnam Offshore Terminal (Labuan) Limited",
+      "bbox": [
+        10,
+        463,
+        648,
+        490
+      ]
+    },
+    {
+      "text": "2,692,225,602",
+      "bbox": [
+        749,
+        465,
+        922,
+        490
+      ]
+    },
+    {
+      "text": "12,692,225,602",
+      "bbox": [
+        1010,
+        465,
+        1184,
+        490
+      ]
+    },
+    {
+      "text": "PetroVietnam Construction Joint Stock Corporation",
+      "bbox": [
+        10,
+        498,
+        619,
+        525
+      ]
+    },
+    {
+      "text": "1,669,212,234",
+      "bbox": [
+        751,
+        500,
+        923,
+        525
+      ]
+    },
+    {
+      "text": "01,669,212,234",
+      "bbox": [
+        1011,
+        500,
+        1185,
+        525
+      ]
+    },
+    {
+      "text": "PVI Insurance Corporation",
+      "bbox": [
+        10,
+        532,
+        324,
+        559
+      ]
+    },
+    {
+      "text": "1973,911,427",
+      "bbox": [
+        772,
+        533,
+        923,
+        559
+      ]
+    },
+    {
+      "text": "1971,726,427",
+      "bbox": [
+        1032,
+        533,
+        1184,
+        559
+      ]
+    },
+    {
+      "text": "Vietnam National Industry - Energy Group",
+      "bbox": [
+        10,
+        565,
+        505,
+        596
+      ]
+    },
+    {
+      "text": "773,423,862",
+      "bbox": [
+        773,
+        567,
+        923,
+        593
+      ]
+    },
+    {
+      "text": "773,423,862",
+      "bbox": [
+        1031,
+        564,
+        1185,
+        596
+      ]
+    },
+    {
+      "text": "Binh Son Refining and Petrochemical Joint Stock",
+      "bbox": [
+        12,
+        602,
+        586,
+        626
+      ]
+    },
+    {
+      "text": "178,048,283",
+      "bbox": [
+        773,
+        618,
+        923,
+        643
+      ]
+    },
+    {
+      "text": "178,048,283",
+      "bbox": [
+        1033,
+        616,
+        1184,
+        646
+      ]
+    },
+    {
+      "text": "Company",
+      "bbox": [
+        8,
+        633,
+        127,
+        666
+      ]
+    },
+    {
+      "text": "79,002,561,933",
+      "bbox": [
+        733,
+        670,
+        923,
+        696
+      ]
+    },
+    {
+      "text": "176,959,318,303",
+      "bbox": [
+        994,
+        668,
+        1184,
+        696
+      ]
+    }
+  ]
+}

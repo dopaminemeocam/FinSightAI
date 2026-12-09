@@ -1,0 +1,130 @@
+{
+  "ocr": [
+    {
+      "text": "Số cuối kỳ",
+      "bbox": [
+        687,
+        7,
+        1189,
+        45
+      ]
+    },
+    {
+      "text": "Triệu VND",
+      "bbox": [
+        802,
+        52,
+        948,
+        80
+      ]
+    },
+    {
+      "text": "Triệu VND",
+      "bbox": [
+        1047,
+        49,
+        1189,
+        80
+      ]
+    },
+    {
+      "text": "Dự phòng nợ phải thu khó đòi",
+      "bbox": [
+        0,
+        118,
+        363,
+        152
+      ]
+    },
+    {
+      "text": "45.973",
+      "bbox": [
+        843,
+        122,
+        948,
+        144
+      ]
+    },
+    {
+      "text": "45.699",
+      "bbox": [
+        1088,
+        122,
+        1189,
+        144
+      ]
+    },
+    {
+      "text": "Dự phòng giảm giá hàng tồn kho",
+      "bbox": [
+        0,
+        156,
+        391,
+        187
+      ]
+    },
+    {
+      "text": "15.499",
+      "bbox": [
+        845,
+        160,
+        948,
+        182
+      ]
+    },
+    {
+      "text": "15.927",
+      "bbox": [
+        1090,
+        160,
+        1189,
+        182
+      ]
+    },
+    {
+      "text": "States",
+      "bbox": [
+        269,
+        187,
+        303,
+        192
+      ]
+    },
+    {
+      "text": "MISTRONG THE CHANH THE THE MAT THE CHO THE THE MINH THE THEOLOGICAL THE MATICAL THE MATICAL THE MANISTICAL THE MANISTICATION",
+      "bbox": [
+        682,
+        189,
+        1189,
+        200
+      ]
+    },
+    {
+      "text": "031000000199",
+      "bbox": [
+        1157,
+        183,
+        1189,
+        188
+      ]
+    },
+    {
+      "text": "61.472",
+      "bbox": [
+        845,
+        200,
+        949,
+        222
+      ]
+    },
+    {
+      "text": "61.626",
+      "bbox": [
+        1089,
+        200,
+        1189,
+        222
+      ]
+    }
+  ]
+}

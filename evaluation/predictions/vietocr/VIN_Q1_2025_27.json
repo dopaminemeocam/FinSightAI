@@ -1,0 +1,994 @@
+{
+  "ocr": [
+    {
+      "text": "STT",
+      "bbox": [
+        0,
+        8,
+        80,
+        38
+      ]
+    },
+    {
+      "text": "Tên công ty",
+      "bbox": [
+        80,
+        10,
+        263,
+        38
+      ]
+    },
+    {
+      "text": "Tỷ lệ biểu tỷ lệ lơi trụ sở chính",
+      "bbox": [
+        536,
+        6,
+        1005,
+        38
+      ]
+    },
+    {
+      "text": "Hoạt đông chính",
+      "bbox": [
+        1464,
+        10,
+        1701,
+        38
+      ]
+    },
+    {
+      "text": "quyết",
+      "bbox": [
+        566,
+        40,
+        670,
+        73
+      ]
+    },
+    {
+      "text": "ich",
+      "bbox": [
+        723,
+        43,
+        798,
+        73
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Du lịch Cá Tầm",
+      "bbox": [
+        82,
+        77,
+        513,
+        113
+      ]
+    },
+    {
+      "text": "States",
+      "bbox": [
+        216,
+        71,
+        246,
+        76
+      ]
+    },
+    {
+      "text": "73,47% Đảo Hòn Tre, Phường Vĩnh Nguyên, Thành phố",
+      "bbox": [
+        699,
+        76,
+        1436,
+        110
+      ]
+    },
+    {
+      "text": "Đầu tư, xây dựng và kinh doanh bất động",
+      "bbox": [
+        1464,
+        76,
+        1995,
+        115
+      ]
+    },
+    {
+      "text": "24",
+      "bbox": [
+        10,
+        82,
+        68,
+        104
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        547,
+        80,
+        685,
+        108
+      ]
+    },
+    {
+      "text": "Nha Trang, Tỉnh Khánh Hòa, Việt Nam",
+      "bbox": [
+        821,
+        112,
+        1326,
+        146
+      ]
+    },
+    {
+      "text": "sầu tư: xây dựng và kinh doanh bắt động",
+      "bbox": [
+        1460,
+        112,
+        1995,
+        177
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        1715,
+        116,
+        1757,
+        121
+      ]
+    },
+    {
+      "text": "%",
+      "bbox": [
+        1719,
+        110,
+        1752,
+        115
+      ]
+    },
+    {
+      "text": "25",
+      "bbox": [
+        10,
+        150,
+        68,
+        172
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Đầu tư Hiệp",
+      "bbox": [
+        75,
+        144,
+        470,
+        177
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        550,
+        143,
+        687,
+        176
+      ]
+    },
+    {
+      "text": "73,47% Đào Hòn Tre, Phường Vĩnh Nguyên, Thành phố",
+      "bbox": [
+        699,
+        140,
+        1438,
+        177
+      ]
+    },
+    {
+      "text": "Thành Công",
+      "bbox": [
+        75,
+        183,
+        259,
+        211
+      ]
+    },
+    {
+      "text": "Nha Trang, Tỉnh Khánh Hòa, Việt Nam",
+      "bbox": [
+        821,
+        181,
+        1322,
+        210
+      ]
+    },
+    {
+      "text": "sản",
+      "bbox": [
+        1460,
+        181,
+        1543,
+        209
+      ]
+    },
+    {
+      "text": "26",
+      "bbox": [
+        11,
+        217,
+        68,
+        239
+      ]
+    },
+    {
+      "text": "Công ty CP Bất Động Sản Xavinco",
+      "bbox": [
+        82,
+        212,
+        534,
+        247
+      ]
+    },
+    {
+      "text": "96,44%",
+      "bbox": [
+        556,
+        215,
+        677,
+        243
+      ]
+    },
+    {
+      "text": "96,16% 191 phố Bà Triệu, Phường Lê Đại Hành, Quận Hai Đầu tư, xây dựng và kinh doanh bất động",
+      "bbox": [
+        699,
+        211,
+        1995,
+        244
+      ]
+    },
+    {
+      "text": "Bà Trưng, Thành phố hà nội, việt nam",
+      "bbox": [
+        821,
+        245,
+        1333,
+        280
+      ]
+    },
+    {
+      "text": "sản",
+      "bbox": [
+        1459,
+        248,
+        1542,
+        272
+      ]
+    },
+    {
+      "text": "76.36% Số 7 - Nguồn Trai, Phòng Thường Dinh, Quân",
+      "bbox": [
+        698,
+        278,
+        1463,
+        378
+      ]
+    },
+    {
+      "text": "Đầu tư, xây dựng và kinh doanh bất động",
+      "bbox": [
+        1464,
+        278,
+        1995,
+        313
+      ]
+    },
+    {
+      "text": "27",
+      "bbox": [
+        10,
+        284,
+        68,
+        306
+      ]
+    },
+    {
+      "text": "Công ty TNHH Xalivico",
+      "bbox": [
+        75,
+        280,
+        389,
+        313
+      ]
+    },
+    {
+      "text": "74,00%",
+      "bbox": [
+        556,
+        280,
+        678,
+        312
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        325,
+        308,
+        380,
+        313
+      ]
+    },
+    {
+      "text": "sản",
+      "bbox": [
+        1459,
+        315,
+        1537,
+        339
+      ]
+    },
+    {
+      "text": "28",
+      "bbox": [
+        10,
+        351,
+        68,
+        374
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Đầu tư Kinh",
+      "bbox": [
+        75,
+        344,
+        467,
+        380
+      ]
+    },
+    {
+      "text": "73,00%",
+      "bbox": [
+        555,
+        344,
+        679,
+        378
+      ]
+    },
+    {
+      "text": "Đầu tư, xây dựng và kinh doanh bất động",
+      "bbox": [
+        1459,
+        343,
+        1995,
+        378
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        1698,
+        343,
+        1740,
+        349
+      ]
+    },
+    {
+      "text": "031000000001",
+      "bbox": [
+        1743,
+        343,
+        1829,
+        348
+      ]
+    },
+    {
+      "text": "Doanh Bất Động Sản Thăng Long",
+      "bbox": [
+        82,
+        380,
+        524,
+        416
+      ]
+    },
+    {
+      "text": "Riverside, Phường Việt Hưng, Quận Long Biên,",
+      "bbox": [
+        819,
+        380,
+        1430,
+        449
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        1167,
+        383,
+        1201,
+        388
+      ]
+    },
+    {
+      "text": "sản",
+      "bbox": [
+        1460,
+        383,
+        1543,
+        408
+      ]
+    },
+    {
+      "text": "Construction",
+      "bbox": [
+        1954,
+        380,
+        1993,
+        385
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        1482,
+        439,
+        1526,
+        444
+      ]
+    },
+    {
+      "text": "29",
+      "bbox": [
+        10,
+        453,
+        68,
+        475
+      ]
+    },
+    {
+      "text": "Công ty cổ phần trung tâm hội",
+      "bbox": [
+        75,
+        448,
+        510,
+        485
+      ]
+    },
+    {
+      "text": "87,97%",
+      "bbox": [
+        555,
+        452,
+        678,
+        481
+      ]
+    },
+    {
+      "text": "85,61%",
+      "bbox": [
+        699,
+        447,
+        877,
+        482
+      ]
+    },
+    {
+      "text": "Thôn Lại Đà Xã Đông Hội, Huyện Đông Anh,",
+      "bbox": [
+        819,
+        445,
+        1399,
+        513
+      ]
+    },
+    {
+      "text": "Đầu tư, xây dựng và kinh doanh bất động",
+      "bbox": [
+        1458,
+        446,
+        1995,
+        481
+      ]
+    },
+    {
+      "text": "Chợ Triển Lãm Việt Nam",
+      "bbox": [
+        75,
+        482,
+        415,
+        513
+      ]
+    },
+    {
+      "text": "sản",
+      "bbox": [
+        1459,
+        484,
+        1542,
+        508
+      ]
+    },
+    {
+      "text": "1",
+      "bbox": [
+        1979,
+        504,
+        1995,
+        509
+      ]
+    },
+    {
+      "text": "30",
+      "bbox": [
+        11,
+        547,
+        68,
+        569
+      ]
+    },
+    {
+      "text": "Công ty CP Sách Việt Nam",
+      "bbox": [
+        75,
+        543,
+        439,
+        575
+      ]
+    },
+    {
+      "text": "65,33%",
+      "bbox": [
+        555,
+        546,
+        677,
+        573
+      ]
+    },
+    {
+      "text": "65,33% Số 44 phố Tràng Tiền, Phường Tràng Tiền, Quận",
+      "bbox": [
+        698,
+        541,
+        1454,
+        577
+      ]
+    },
+    {
+      "text": "Xuất bản sách",
+      "bbox": [
+        1459,
+        540,
+        1669,
+        568
+      ]
+    },
+    {
+      "text": "Hoàn Kiếm, Thành phố hà nội, việt nam",
+      "bbox": [
+        820,
+        575,
+        1356,
+        609
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Vinclub",
+      "bbox": [
+        81,
+        678,
+        417,
+        713
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        203,
+        671,
+        247,
+        676
+      ]
+    },
+    {
+      "text": "100,0c% Số 7, Đường Bằng Lăng 1, Khu đô thị Vinhomes",
+      "bbox": [
+        692,
+        676,
+        1439,
+        713
+      ]
+    },
+    {
+      "text": "Kinh doanh bất động sản",
+      "bbox": [
+        1466,
+        674,
+        1798,
+        712
+      ]
+    },
+    {
+      "text": "31",
+      "bbox": [
+        11,
+        680,
+        69,
+        705
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        546,
+        680,
+        684,
+        708
+      ]
+    },
+    {
+      "text": "Riverside, Phường Việt Hưng, Quận Long Biên",
+      "bbox": [
+        820,
+        711,
+        1430,
+        746
+      ]
+    },
+    {
+      "text": "Thành phố Hà Nội, Viết Nam Đường Hoa Lan, Khu",
+      "bbox": [
+        819,
+        745,
+        1455,
+        810
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Bát động sản SV",
+      "bbox": [
+        81,
+        778,
+        535,
+        812
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        654,
+        775,
+        687,
+        780
+      ]
+    },
+    {
+      "text": "Construction",
+      "bbox": [
+        770,
+        776,
+        808,
+        781
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        1256,
+        775,
+        1303,
+        780
+      ]
+    },
+    {
+      "text": "Đầu tư, xây dựng và kinh doanh bất động",
+      "bbox": [
+        1458,
+        775,
+        1995,
+        810
+      ]
+    },
+    {
+      "text": "030100000001",
+      "bbox": [
+        1701,
+        775,
+        1788,
+        780
+      ]
+    },
+    {
+      "text": "32",
+      "bbox": [
+        11,
+        784,
+        68,
+        806
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        549,
+        782,
+        684,
+        810
+      ]
+    },
+    {
+      "text": "65,66%",
+      "bbox": [
+        698,
+        782,
+        823,
+        809
+      ]
+    },
+    {
+      "text": "Tây Hà Nội 2",
+      "bbox": [
+        80,
+        813,
+        268,
+        849
+      ]
+    },
+    {
+      "text": "đô thị sinh thái Vinhomes Riverside, Phường Phúc",
+      "bbox": [
+        819,
+        815,
+        1541,
+        845
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        427,
+        841,
+        463,
+        848
+      ]
+    },
+    {
+      "text": "48,47% Số , Quân Long, Biên, Thành phố Hà Nội Việt Nam",
+      "bbox": [
+        698,
+        846,
+        1468,
+        916
+      ]
+    },
+    {
+      "text": "Kinh doanh bất động sản",
+      "bbox": [
+        1466,
+        878,
+        1798,
+        910
+      ]
+    },
+    {
+      "text": "33",
+      "bbox": [
+        11,
+        885,
+        68,
+        907
+      ]
+    },
+    {
+      "text": "Công ty TNHH Phát triển Bất động",
+      "bbox": [
+        75,
+        880,
+        529,
+        915
+      ]
+    },
+    {
+      "text": "65,99%",
+      "bbox": [
+        555,
+        883,
+        679,
+        911
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        11,
+        908,
+        70,
+        913
+      ]
+    },
+    {
+      "text": "sản TS Holding",
+      "bbox": [
+        81,
+        918,
+        303,
+        947
+      ]
+    },
+    {
+      "text": "0310000000199",
+      "bbox": [
+        374,
+        908,
+        458,
+        913
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        622,
+        908,
+        678,
+        913
+      ]
+    },
+    {
+      "text": "Riverside, Phường Việt Hưng, Quận Long Biên,",
+      "bbox": [
+        820,
+        913,
+        1430,
+        945
+      ]
+    },
+    {
+      "text": "Thành phố hà nội, việt nam",
+      "bbox": [
+        819,
+        947,
+        1206,
+        978
+      ]
+    },
+    {
+      "text": "72 Lê Thánh Tôn, Phường Bến Nghé, Quận 1,",
+      "bbox": [
+        819,
+        979,
+        1415,
+        1012
+      ]
+    },
+    {
+      "text": "Kinh doanh bát động sản",
+      "bbox": [
+        1466,
+        975,
+        1798,
+        1011
+      ]
+    },
+    {
+      "text": "34",
+      "bbox": [
+        11,
+        986,
+        68,
+        1008
+      ]
+    },
+    {
+      "text": "Công ty TNHH Phát triển Bất động",
+      "bbox": [
+        75,
+        980,
+        529,
+        1016
+      ]
+    },
+    {
+      "text": "64,99%",
+      "bbox": [
+        555,
+        984,
+        679,
+        1011
+      ]
+    },
+    {
+      "text": "47,73%",
+      "bbox": [
+        698,
+        984,
+        819,
+        1011
+      ]
+    },
+    {
+      "text": "Sản TPX Holding Tư Cam Ranh",
+      "bbox": [
+        74,
+        1016,
+        480,
+        1081
+      ]
+    },
+    {
+      "text": "Thành phố hồ chí minh, việt nam",
+      "bbox": [
+        818,
+        1013,
+        1268,
+        1046
+      ]
+    },
+    {
+      "text": "35",
+      "bbox": [
+        11,
+        1054,
+        68,
+        1076
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        549,
+        1048,
+        687,
+        1080
+      ]
+    },
+    {
+      "text": "CONTRACTION",
+      "bbox": [
+        562,
+        1047,
+        620,
+        1052
+      ]
+    },
+    {
+      "text": "73,48% Đảo Hòn Tre, Phường Vĩnh Nguyên, Thành phố",
+      "bbox": [
+        698,
+        1046,
+        1439,
+        1085
+      ]
+    },
+    {
+      "text": "Đầu tư, xây dựng và kinh doanh dịch vụ",
+      "bbox": [
+        1458,
+        1040,
+        1980,
+        1080
+      ]
+    },
+    {
+      "text": "031000000001",
+      "bbox": [
+        836,
+        1076,
+        952,
+        1083
+      ]
+    },
+    {
+      "text": "Nha Trang, Tỉnh Khánh Hòa, Việt Nam",
+      "bbox": [
+        820,
+        1080,
+        1327,
+        1113
+      ]
+    },
+    {
+      "text": "nhà hàng, khách sạn",
+      "bbox": [
+        1466,
+        1080,
+        1749,
+        1112
+      ]
+    }
+  ]
+}

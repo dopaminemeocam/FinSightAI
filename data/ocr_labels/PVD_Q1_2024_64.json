@@ -1,0 +1,229 @@
+{
+  "ocr": [
+    {
+      "text": "Cuối kỳ",
+      "bbox": [
+        949,
+        5,
+        1034,
+        38
+      ]
+    },
+    {
+      "text": "Đầu năm",
+      "bbox": [
+        1161,
+        7,
+        1258,
+        37
+      ]
+    },
+    {
+      "text": "Các khoản phải thu",
+      "bbox": [
+        11,
+        42,
+        212,
+        71
+      ]
+    },
+    {
+      "text": "Các công ty thành viên thuộc Tập đoàn dầu khí Việt Nam",
+      "bbox": [
+        9,
+        79,
+        568,
+        110
+      ]
+    },
+    {
+      "text": "3,369,328",
+      "bbox": [
+        1198,
+        80,
+        1300,
+        107
+      ]
+    },
+    {
+      "text": "Các công ty liên doanh/liên doanh điều hành/hợp đồng phân chia",
+      "bbox": [
+        10,
+        117,
+        641,
+        148
+      ]
+    },
+    {
+      "text": "10,102,695",
+      "bbox": [
+        1190,
+        137,
+        1299,
+        162
+      ]
+    },
+    {
+      "text": "sản phẩm dầu khí của Tập đoàn dầu khí Việt Nam",
+      "bbox": [
+        9,
+        147,
+        494,
+        179
+      ]
+    },
+    {
+      "text": "Các công ty liên doanh của Tổng Công ty",
+      "bbox": [
+        9,
+        185,
+        411,
+        216
+      ]
+    },
+    {
+      "text": "368,320",
+      "bbox": [
+        993,
+        186,
+        1074,
+        212
+      ]
+    },
+    {
+      "text": "1,146,592",
+      "bbox": [
+        1201,
+        188,
+        1299,
+        213
+      ]
+    },
+    {
+      "text": "Các khoản phải trả",
+      "bbox": [
+        9,
+        258,
+        208,
+        289
+      ]
+    },
+    {
+      "text": "Các công ty thành viên thuộc Tập đoàn dầu khí Việt Nam",
+      "bbox": [
+        10,
+        303,
+        568,
+        333
+      ]
+    },
+    {
+      "text": "428,100",
+      "bbox": [
+        1215,
+        302,
+        1302,
+        335
+      ]
+    },
+    {
+      "text": "Các công ty liên doanh/liên doanh điều hành/hợp đồng phân chia",
+      "bbox": [
+        10,
+        343,
+        640,
+        373
+      ]
+    },
+    {
+      "text": "125,163",
+      "bbox": [
+        1217,
+        360,
+        1300,
+        390
+      ]
+    },
+    {
+      "text": "sàn phẩm dầu khí của Tập đoàn dầu khí Việt Nam",
+      "bbox": [
+        8,
+        373,
+        494,
+        404
+      ]
+    },
+    {
+      "text": "Phải trả Tập đoàn dầu khí Việt Nam",
+      "bbox": [
+        10,
+        414,
+        362,
+        442
+      ]
+    },
+    {
+      "text": "4,801,946",
+      "bbox": [
+        972,
+        412,
+        1074,
+        442
+      ]
+    },
+    {
+      "text": "6,706,354",
+      "bbox": [
+        1199,
+        415,
+        1299,
+        440
+      ]
+    },
+    {
+      "text": "Vốn góp của Tập đoàn dầu khí Việt Nam trong BCC",
+      "bbox": [
+        12,
+        459,
+        519,
+        487
+      ]
+    },
+    {
+      "text": "11,294,109",
+      "bbox": [
+        963,
+        460,
+        1073,
+        486
+      ]
+    },
+    {
+      "text": "11,882,695",
+      "bbox": [
+        1187,
+        460,
+        1299,
+        486
+      ]
+    },
+    {
+      "text": "Các công ty liên doanh của Tổng Công ty",
+      "bbox": [
+        8,
+        502,
+        411,
+        535
+      ]
+    },
+    {
+      "text": "630,891",
+      "bbox": [
+        1216,
+        504,
+        1299,
+        534
+      ]
+    }
+  ]
+}

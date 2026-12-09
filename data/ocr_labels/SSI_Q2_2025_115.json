@@ -1,0 +1,319 @@
+{
+  "ocr": [
+    {
+      "text": "Ending balance",
+      "bbox": [
+        694,
+        9,
+        884,
+        34
+      ]
+    },
+    {
+      "text": "Beginning balance",
+      "bbox": [
+        902,
+        6,
+        1133,
+        37
+      ]
+    },
+    {
+      "text": "Deferred income tax assets",
+      "bbox": [
+        13,
+        74,
+        368,
+        101
+      ]
+    },
+    {
+      "text": "Temporary non-deductible taxable provision for",
+      "bbox": [
+        13,
+        107,
+        616,
+        134
+      ]
+    },
+    {
+      "text": "impairment of unlisted shares",
+      "bbox": [
+        11,
+        139,
+        369,
+        166
+      ]
+    },
+    {
+      "text": "8,800,089,572",
+      "bbox": [
+        705,
+        140,
+        881,
+        165
+      ]
+    },
+    {
+      "text": "9,055,817,812",
+      "bbox": [
+        956,
+        140,
+        1132,
+        165
+      ]
+    },
+    {
+      "text": "Temporary non-deductible taxable from the",
+      "bbox": [
+        8,
+        171,
+        619,
+        197
+      ]
+    },
+    {
+      "text": "decrease in revaluation of financial assets at",
+      "bbox": [
+        8,
+        201,
+        620,
+        229
+      ]
+    },
+    {
+      "text": "FVTPL and AFS",
+      "bbox": [
+        10,
+        234,
+        212,
+        259
+      ]
+    },
+    {
+      "text": "3,491,314,298",
+      "bbox": [
+        703,
+        232,
+        883,
+        262
+      ]
+    },
+    {
+      "text": "4,439,572,576",
+      "bbox": [
+        955,
+        233,
+        1134,
+        261
+      ]
+    },
+    {
+      "text": "Temporary non-deductible taxable provision for",
+      "bbox": [
+        10,
+        266,
+        617,
+        293
+      ]
+    },
+    {
+      "text": "impairment of loans",
+      "bbox": [
+        8,
+        295,
+        251,
+        326
+      ]
+    },
+    {
+      "text": "7,897,516",
+      "bbox": [
+        757,
+        292,
+        884,
+        320
+      ]
+    },
+    {
+      "text": "7,897,516",
+      "bbox": [
+        1008,
+        292,
+        1135,
+        320
+      ]
+    },
+    {
+      "text": "Total",
+      "bbox": [
+        7,
+        342,
+        80,
+        372
+      ]
+    },
+    {
+      "text": "12,299,301,386",
+      "bbox": [
+        691,
+        346,
+        881,
+        370
+      ]
+    },
+    {
+      "text": "13,503,287,904",
+      "bbox": [
+        940,
+        342,
+        1134,
+        373
+      ]
+    },
+    {
+      "text": "Deferred income tax payables",
+      "bbox": [
+        11,
+        408,
+        399,
+        436
+      ]
+    },
+    {
+      "text": "Deferred income tax arising from the increase in",
+      "bbox": [
+        10,
+        440,
+        617,
+        468
+      ]
+    },
+    {
+      "text": "revaluation of financial assets at FVTPL",
+      "bbox": [
+        10,
+        474,
+        491,
+        497
+      ]
+    },
+    {
+      "text": "11,944,820,192",
+      "bbox": [
+        690,
+        470,
+        881,
+        499
+      ]
+    },
+    {
+      "text": "8,088,474,299",
+      "bbox": [
+        955,
+        473,
+        1131,
+        497
+      ]
+    },
+    {
+      "text": "Deferred income tax arising from the increase in",
+      "bbox": [
+        9,
+        503,
+        615,
+        529
+      ]
+    },
+    {
+      "text": "revaluation of financial assets at AFS",
+      "bbox": [
+        8,
+        537,
+        460,
+        561
+      ]
+    },
+    {
+      "text": "1,511,535,000",
+      "bbox": [
+        704,
+        536,
+        879,
+        561
+      ]
+    },
+    {
+      "text": "Deferred income tax arising from the decrease in",
+      "bbox": [
+        8,
+        564,
+        615,
+        595
+      ]
+    },
+    {
+      "text": "revaluation of outstanding covered warrant",
+      "bbox": [
+        7,
+        597,
+        617,
+        624
+      ]
+    },
+    {
+      "text": "payables",
+      "bbox": [
+        6,
+        626,
+        120,
+        660
+      ]
+    },
+    {
+      "text": "10,222,614,251",
+      "bbox": [
+        691,
+        626,
+        880,
+        650
+      ]
+    },
+    {
+      "text": "17,437,571,090",
+      "bbox": [
+        955,
+        626,
+        1131,
+        650
+      ]
+    },
+    {
+      "text": "Total",
+      "bbox": [
+        6,
+        679,
+        79,
+        708
+      ]
+    },
+    {
+      "text": "23,678,969,443",
+      "bbox": [
+        690,
+        679,
+        881,
+        703
+      ]
+    },
+    {
+      "text": "15,526,045,389",
+      "bbox": [
+        942,
+        677,
+        1132,
+        702
+      ]
+    }
+  ]
+}

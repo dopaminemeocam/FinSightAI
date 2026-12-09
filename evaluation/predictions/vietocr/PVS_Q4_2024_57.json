@@ -1,0 +1,589 @@
+{
+  "ocr": [
+    {
+      "text": "31/12/2024",
+      "bbox": [
+        828,
+        10,
+        1001,
+        40
+      ]
+    },
+    {
+      "text": "31/12/2023",
+      "bbox": [
+        1147,
+        9,
+        1320,
+        36
+      ]
+    },
+    {
+      "text": "VND",
+      "bbox": [
+        916,
+        48,
+        1001,
+        71
+      ]
+    },
+    {
+      "text": "VND",
+      "bbox": [
+        1238,
+        47,
+        1320,
+        72
+      ]
+    },
+    {
+      "text": "a. Short-term Unearned revenue:",
+      "bbox": [
+        0,
+        93,
+        447,
+        118
+      ]
+    },
+    {
+      "text": "COMMUNICATIONALISTICALLY",
+      "bbox": [
+        724,
+        80,
+        1017,
+        85
+      ]
+    },
+    {
+      "text": "COMMUNICATIONALIZATIONS",
+      "bbox": [
+        1022,
+        80,
+        1320,
+        85
+      ]
+    },
+    {
+      "text": "States",
+      "bbox": [
+        0,
+        135,
+        31,
+        140
+      ]
+    },
+    {
+      "text": "Lac Da Vang Project",
+      "bbox": [
+        1,
+        142,
+        284,
+        173
+      ]
+    },
+    {
+      "text": "89,902,865,695",
+      "bbox": [
+        762,
+        143,
+        1006,
+        170
+      ]
+    },
+    {
+      "text": "03800000099",
+      "bbox": [
+        1285,
+        154,
+        1320,
+        159
+      ]
+    },
+    {
+      "text": "Turret Anchor System Fabrication Service",
+      "bbox": [
+        0,
+        183,
+        556,
+        219
+      ]
+    },
+    {
+      "text": "56,700,000,000",
+      "bbox": [
+        764,
+        191,
+        1006,
+        219
+      ]
+    },
+    {
+      "text": "03800000099",
+      "bbox": [
+        1285,
+        200,
+        1320,
+        205
+      ]
+    },
+    {
+      "text": "Infrastructure for rent at Sao Mai - Ben Dinh oil and gas",
+      "bbox": [
+        0,
+        231,
+        727,
+        265
+      ]
+    },
+    {
+      "text": "CONTRACTION",
+      "bbox": [
+        520,
+        259,
+        581,
+        264
+      ]
+    },
+    {
+      "text": "7,806,625,862",
+      "bbox": [
+        788,
+        256,
+        1001,
+        283
+      ]
+    },
+    {
+      "text": "5,203,799,784",
+      "bbox": [
+        1115,
+        253,
+        1320,
+        279
+      ]
+    },
+    {
+      "text": "Contractionalists",
+      "bbox": [
+        1191,
+        247,
+        1259,
+        252
+      ]
+    },
+    {
+      "text": "States",
+      "bbox": [
+        1275,
+        247,
+        1309,
+        252
+      ]
+    },
+    {
+      "text": "maritime service base",
+      "bbox": [
+        1,
+        270,
+        311,
+        295
+      ]
+    },
+    {
+      "text": "CRP0 125-126 Project",
+      "bbox": [
+        0,
+        313,
+        295,
+        352
+      ]
+    },
+    {
+      "text": "6,801,054.163",
+      "bbox": [
+        801,
+        319,
+        1000,
+        346
+      ]
+    },
+    {
+      "text": "03800000099",
+      "bbox": [
+        1286,
+        328,
+        1320,
+        333
+      ]
+    },
+    {
+      "text": "Office rental services",
+      "bbox": [
+        1,
+        364,
+        294,
+        389
+      ]
+    },
+    {
+      "text": "2,872,311,111",
+      "bbox": [
+        827,
+        368,
+        1007,
+        395
+      ]
+    },
+    {
+      "text": "2,752,200,000",
+      "bbox": [
+        1107,
+        363,
+        1320,
+        392
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        900,
+        396,
+        934,
+        401
+      ]
+    },
+    {
+      "text": "Other services",
+      "bbox": [
+        1,
+        417,
+        208,
+        442
+      ]
+    },
+    {
+      "text": "2,280,505,000",
+      "bbox": [
+        1106,
+        419,
+        1320,
+        449
+      ]
+    },
+    {
+      "text": "2,284,705,000",
+      "bbox": [
+        787,
+        422,
+        1001,
+        449
+      ]
+    },
+    {
+      "text": "Contractionalized",
+      "bbox": [
+        28,
+        444,
+        161,
+        449
+      ]
+    },
+    {
+      "text": "CONTERMONTIONALIZEMENTATIONS",
+      "bbox": [
+        725,
+        462,
+        1018,
+        467
+      ]
+    },
+    {
+      "text": "NAMERALIZATION",
+      "bbox": [
+        1023,
+        462,
+        1320,
+        468
+      ]
+    },
+    {
+      "text": "Total",
+      "bbox": [
+        0,
+        480,
+        95,
+        504
+      ]
+    },
+    {
+      "text": "166,367,561,831",
+      "bbox": [
+        771,
+        480,
+        1006,
+        511
+      ]
+    },
+    {
+      "text": "10,236,504,784",
+      "bbox": [
+        1100,
+        481,
+        1320,
+        507
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        1243,
+        508,
+        1279,
+        513
+      ]
+    },
+    {
+      "text": "b, Long-term Unearned revenue:",
+      "bbox": [
+        0,
+        534,
+        441,
+        564
+      ]
+    },
+    {
+      "text": "Stark",
+      "bbox": [
+        0,
+        527,
+        26,
+        532
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        171,
+        527,
+        207,
+        533
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        285,
+        527,
+        326,
+        532
+      ]
+    },
+    {
+      "text": "PROMONOMISSIONALIZED",
+      "bbox": [
+        725,
+        526,
+        1018,
+        531
+      ]
+    },
+    {
+      "text": "31/12/2024",
+      "bbox": [
+        819,
+        533,
+        1022,
+        561
+      ]
+    },
+    {
+      "text": "CONTRANSITIONALISTICATIONALISTICALLY",
+      "bbox": [
+        1023,
+        525,
+        1320,
+        531
+      ]
+    },
+    {
+      "text": "31/12/2023",
+      "bbox": [
+        1146,
+        534,
+        1320,
+        560
+      ]
+    },
+    {
+      "text": "VND",
+      "bbox": [
+        917,
+        572,
+        1002,
+        596
+      ]
+    },
+    {
+      "text": "VND",
+      "bbox": [
+        1240,
+        571,
+        1320,
+        595
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        1249,
+        596,
+        1314,
+        601
+      ]
+    },
+    {
+      "text": "Starter",
+      "bbox": [
+        22,
+        604,
+        53,
+        609
+      ]
+    },
+    {
+      "text": "CONTRANSITIONALIZATIONS",
+      "bbox": [
+        725,
+        608,
+        1320,
+        616
+      ]
+    },
+    {
+      "text": "Infrastructure leasing services at Sao Mai ? Ben Dinh",
+      "bbox": [
+        0,
+        624,
+        691,
+        657
+      ]
+    },
+    {
+      "text": "170,256,764.360",
+      "bbox": [
+        762,
+        635,
+        1007,
+        665
+      ]
+    },
+    {
+      "text": "175,460,564.144",
+      "bbox": [
+        1094,
+        632,
+        1320,
+        664
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        308,
+        652,
+        362,
+        657
+      ]
+    },
+    {
+      "text": "Office leasing at Petro Hotel",
+      "bbox": [
+        0,
+        695,
+        389,
+        728
+      ]
+    },
+    {
+      "text": "7.519,800,000",
+      "bbox": [
+        790,
+        696,
+        1006,
+        728
+      ]
+    },
+    {
+      "text": "8,671,800,000",
+      "bbox": [
+        1115,
+        697,
+        1320,
+        723
+      ]
+    },
+    {
+      "text": "CONTERMONTALIZED",
+      "bbox": [
+        725,
+        735,
+        1019,
+        740
+      ]
+    },
+    {
+      "text": "CONTERMONSTRIBUTIONALISTICALLY",
+      "bbox": [
+        1023,
+        735,
+        1320,
+        740
+      ]
+    },
+    {
+      "text": "Total",
+      "bbox": [
+        0,
+        752,
+        94,
+        775
+      ]
+    },
+    {
+      "text": "177,776,564,360",
+      "bbox": [
+        762,
+        753,
+        1005,
+        779
+      ]
+    },
+    {
+      "text": "184,132,364,144",
+      "bbox": [
+        1098,
+        752,
+        1320,
+        778
+      ]
+    },
+    {
+      "text": "COMMUNICATIONALISTICALLY",
+      "bbox": [
+        723,
+        790,
+        1018,
+        795
+      ]
+    },
+    {
+      "text": "COMMONITIONALIZATIONALISTIONALISM",
+      "bbox": [
+        1021,
+        789,
+        1320,
+        795
+      ]
+    }
+  ]
+}

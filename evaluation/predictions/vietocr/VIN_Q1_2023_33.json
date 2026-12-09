@@ -1,0 +1,1075 @@
+{
+  "ocr": [
+    {
+      "text": "STT",
+      "bbox": [
+        0,
+        13,
+        78,
+        41
+      ]
+    },
+    {
+      "text": "Tên công ty",
+      "bbox": [
+        75,
+        14,
+        254,
+        41
+      ]
+    },
+    {
+      "text": "Contract",
+      "bbox": [
+        202,
+        8,
+        234,
+        13
+      ]
+    },
+    {
+      "text": "Tỷ lê biểu tỷ lê lơi tru sở chính",
+      "bbox": [
+        555,
+        7,
+        1027,
+        41
+      ]
+    },
+    {
+      "text": "Ngành nghề",
+      "bbox": [
+        1487,
+        8,
+        1668,
+        41
+      ]
+    },
+    {
+      "text": "quyết (%)",
+      "bbox": [
+        562,
+        43,
+        769,
+        83
+      ]
+    },
+    {
+      "text": "Ích (%)",
+      "bbox": [
+        721,
+        48,
+        839,
+        76
+      ]
+    },
+    {
+      "text": "Concerting",
+      "bbox": [
+        1299,
+        49,
+        1334,
+        55
+      ]
+    },
+    {
+      "text": "Công ty VinES Netherlands BV.",
+      "bbox": [
+        79,
+        79,
+        492,
+        112
+      ]
+    },
+    {
+      "text": "51,00% Vijzelstraat 68, 1017HL Amsterdam",
+      "bbox": [
+        722,
+        79,
+        1304,
+        113
+      ]
+    },
+    {
+      "text": "Bán buôn thiết bị điện tử, viễn thông và",
+      "bbox": [
+        1490,
+        79,
+        1999,
+        113
+      ]
+    },
+    {
+      "text": "84",
+      "bbox": [
+        8,
+        84,
+        65,
+        111
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        572,
+        84,
+        711,
+        113
+      ]
+    },
+    {
+      "text": "CONTRACTION",
+      "bbox": [
+        413,
+        107,
+        493,
+        113
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        654,
+        108,
+        710,
+        113
+      ]
+    },
+    {
+      "text": "03010000000199",
+      "bbox": [
+        903,
+        108,
+        1007,
+        113
+      ]
+    },
+    {
+      "text": "linh kiện",
+      "bbox": [
+        1489,
+        118,
+        1623,
+        145
+      ]
+    },
+    {
+      "text": "85",
+      "bbox": [
+        2,
+        152,
+        71,
+        177
+      ]
+    },
+    {
+      "text": "Công ty CP Phát Triển Công Nghệ",
+      "bbox": [
+        75,
+        147,
+        535,
+        185
+      ]
+    },
+    {
+      "text": "86,67%",
+      "bbox": [
+        579,
+        151,
+        699,
+        178
+      ]
+    },
+    {
+      "text": "86,67% Số 7, Đường Bằng Lăng 1, Khu đô thị Vinhomes",
+      "bbox": [
+        722,
+        147,
+        1463,
+        184
+      ]
+    },
+    {
+      "text": "Nghiên cứu và phát triển thực nghiệm",
+      "bbox": [
+        1490,
+        148,
+        1979,
+        180
+      ]
+    },
+    {
+      "text": "Vin Tech",
+      "bbox": [
+        78,
+        186,
+        214,
+        208
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        587,
+        181,
+        646,
+        189
+      ]
+    },
+    {
+      "text": "Riverside, Phường Việt Hưng, Quận Long Biên",
+      "bbox": [
+        843,
+        185,
+        1453,
+        214
+      ]
+    },
+    {
+      "text": "khoa học tự nhiên và kỹ thuật",
+      "bbox": [
+        1482,
+        184,
+        1879,
+        214
+      ]
+    },
+    {
+      "text": "Thành phố hà nội, việt nam",
+      "bbox": [
+        842,
+        215,
+        1223,
+        249
+      ]
+    },
+    {
+      "text": "86",
+      "bbox": [
+        8,
+        252,
+        65,
+        275
+      ]
+    },
+    {
+      "text": "Công ty CP Giải Pháp Và Dịch Vụ",
+      "bbox": [
+        79,
+        247,
+        520,
+        281
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        572,
+        252,
+        710,
+        281
+      ]
+    },
+    {
+      "text": "100,00% Số 7, Đường Bằng Lăng 1, Khu đô thị Vinhomes",
+      "bbox": [
+        715,
+        247,
+        1463,
+        284
+      ]
+    },
+    {
+      "text": "Hoạt động dịch vụ công nghệ thông tin và",
+      "bbox": [
+        1482,
+        247,
+        2030,
+        281
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        570,
+        276,
+        615,
+        281
+      ]
+    },
+    {
+      "text": "Công Nghệ Vantix",
+      "bbox": [
+        75,
+        287,
+        331,
+        315
+      ]
+    },
+    {
+      "text": "Riverside, Phường Việt Hưng, Quận Long Biên,",
+      "bbox": [
+        843,
+        286,
+        1453,
+        314
+      ]
+    },
+    {
+      "text": "dịch vụ khác liên quan đến máy vi tính",
+      "bbox": [
+        1482,
+        282,
+        1982,
+        315
+      ]
+    },
+    {
+      "text": "States",
+      "bbox": [
+        143,
+        316,
+        175,
+        321
+      ]
+    },
+    {
+      "text": "Concerting",
+      "bbox": [
+        771,
+        312,
+        814,
+        321
+      ]
+    },
+    {
+      "text": "Thành phố hà nội, việt nam",
+      "bbox": [
+        835,
+        316,
+        1222,
+        348
+      ]
+    },
+    {
+      "text": "87",
+      "bbox": [
+        8,
+        354,
+        65,
+        376
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Dịch Vụ An Ninh",
+      "bbox": [
+        79,
+        349,
+        522,
+        383
+      ]
+    },
+    {
+      "text": "Contermine",
+      "bbox": [
+        216,
+        343,
+        247,
+        348
+      ]
+    },
+    {
+      "text": "65,00%",
+      "bbox": [
+        577,
+        353,
+        699,
+        380
+      ]
+    },
+    {
+      "text": "65,00% Số 7, Đường Bằng Lăng 1, Khu đô thị Vinhomes",
+      "bbox": [
+        715,
+        348,
+        1463,
+        381
+      ]
+    },
+    {
+      "text": "Nghiên cứu khoa học và phát triển công",
+      "bbox": [
+        1482,
+        349,
+        2005,
+        385
+      ]
+    },
+    {
+      "text": "Mạng VINCSS",
+      "bbox": [
+        79,
+        388,
+        286,
+        417
+      ]
+    },
+    {
+      "text": "Riverside, Phường Việt Hưng, Quận Long Biên,",
+      "bbox": [
+        835,
+        384,
+        1453,
+        449
+      ]
+    },
+    {
+      "text": "nghệ",
+      "bbox": [
+        1482,
+        384,
+        1581,
+        416
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        835,
+        412,
+        895,
+        420
+      ]
+    },
+    {
+      "text": "88",
+      "bbox": [
+        8,
+        455,
+        71,
+        481
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Sản Xuất Và Kinh",
+      "bbox": [
+        75,
+        447,
+        537,
+        483
+      ]
+    },
+    {
+      "text": "65,00%",
+      "bbox": [
+        578,
+        448,
+        702,
+        481
+      ]
+    },
+    {
+      "text": "65,00% Số 7, Đường Bằng Lăng 1, Khu đô thị Vinhomes",
+      "bbox": [
+        715,
+        446,
+        1463,
+        482
+      ]
+    },
+    {
+      "text": "0310000000199",
+      "bbox": [
+        1147,
+        445,
+        1237,
+        451
+      ]
+    },
+    {
+      "text": "Sản xuất phần mềm",
+      "bbox": [
+        1482,
+        448,
+        1763,
+        482
+      ]
+    },
+    {
+      "text": "Doanh Phần Mềm Vinhms",
+      "bbox": [
+        79,
+        483,
+        437,
+        512
+      ]
+    },
+    {
+      "text": "Riverside, Phường Việt Hưng, Quận Long Biên,",
+      "bbox": [
+        843,
+        488,
+        1453,
+        516
+      ]
+    },
+    {
+      "text": "Thành phố hà nội, việt nam",
+      "bbox": [
+        841,
+        518,
+        1222,
+        550
+      ]
+    },
+    {
+      "text": "89",
+      "bbox": [
+        6,
+        556,
+        63,
+        579
+      ]
+    },
+    {
+      "text": "Công Ty CP Giải Pháp Công Nghệ",
+      "bbox": [
+        78,
+        554,
+        534,
+        588
+      ]
+    },
+    {
+      "text": "80,00%",
+      "bbox": [
+        579,
+        555,
+        703,
+        584
+      ]
+    },
+    {
+      "text": "55,78% Số 7, Đường Bằng Lâng 1, Khu đô thị Vinhomes",
+      "bbox": [
+        722,
+        550,
+        1462,
+        617
+      ]
+    },
+    {
+      "text": "Xử lý dữ liệu, cho thuê và các hoạt động",
+      "bbox": [
+        1482,
+        551,
+        2010,
+        585
+      ]
+    },
+    {
+      "text": "CONTRACTION",
+      "bbox": [
+        1334,
+        579,
+        1390,
+        585
+      ]
+    },
+    {
+      "text": "Thông Tin Và Hạ Tảng Truyền Dẫn",
+      "bbox": [
+        74,
+        581,
+        542,
+        625
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        859,
+        580,
+        890,
+        586
+      ]
+    },
+    {
+      "text": "liên quan",
+      "bbox": [
+        1482,
+        589,
+        1627,
+        617
+      ]
+    },
+    {
+      "text": "Thành phố hà nội, việt nam",
+      "bbox": [
+        841,
+        619,
+        1222,
+        654
+      ]
+    },
+    {
+      "text": "VINITIS",
+      "bbox": [
+        77,
+        624,
+        202,
+        647
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        403,
+        620,
+        444,
+        625
+      ]
+    },
+    {
+      "text": "States",
+      "bbox": [
+        1346,
+        627,
+        1380,
+        633
+      ]
+    },
+    {
+      "text": "90",
+      "bbox": [
+        8,
+        655,
+        71,
+        680
+      ]
+    },
+    {
+      "text": "Công ty CP VIN3S",
+      "bbox": [
+        75,
+        655,
+        332,
+        685
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        571,
+        656,
+        707,
+        683
+      ]
+    },
+    {
+      "text": "85,43% Số 7, Đường Bằng Lăng 1, Khu đô thị Vinhomes",
+      "bbox": [
+        722,
+        648,
+        1462,
+        688
+      ]
+    },
+    {
+      "text": "Thiết lập trang thông tin thương mại điện tử",
+      "bbox": [
+        1487,
+        651,
+        2044,
+        689
+      ]
+    },
+    {
+      "text": "Riverside, Phường Việt Hưng, Quận Long Biên",
+      "bbox": [
+        843,
+        685,
+        1453,
+        720
+      ]
+    },
+    {
+      "text": "Thành phố hà nội, việt nam",
+      "bbox": [
+        836,
+        719,
+        1222,
+        753
+      ]
+    },
+    {
+      "text": "Công ty cổ phần nghiên cứu Và Ứng",
+      "bbox": [
+        78,
+        759,
+        566,
+        801
+      ]
+    },
+    {
+      "text": "States",
+      "bbox": [
+        1779,
+        759,
+        1811,
+        764
+      ]
+    },
+    {
+      "text": "91",
+      "bbox": [
+        2,
+        768,
+        62,
+        791
+      ]
+    },
+    {
+      "text": "65,00% - 65,00% Tòa nhà văn phòng Symphony, Đường Chu Huy",
+      "bbox": [
+        578,
+        766,
+        1462,
+        794
+      ]
+    },
+    {
+      "text": "Nghiên cứu khoa học và phát triển công",
+      "bbox": [
+        1483,
+        761,
+        2005,
+        794
+      ]
+    },
+    {
+      "text": "Stations",
+      "bbox": [
+        1827,
+        760,
+        1870,
+        765
+      ]
+    },
+    {
+      "text": "dụng tri tuệ nhân tạo vinal",
+      "bbox": [
+        78,
+        799,
+        470,
+        830
+      ]
+    },
+    {
+      "text": "Màn Nhiều Đó Lại Thần Trình Trong Nhiều Triền Phố Hà Tông Trong",
+      "bbox": [
+        842,
+        798,
+        1645,
+        899
+      ]
+    },
+    {
+      "text": "nghệ trong lĩnh vực khoa học kỹ thuật và",
+      "bbox": [
+        1482,
+        796,
+        2014,
+        829
+      ]
+    },
+    {
+      "text": "Công ty cổ phần vinbigdata",
+      "bbox": [
+        75,
+        895,
+        452,
+        930
+      ]
+    },
+    {
+      "text": "03100000001",
+      "bbox": [
+        306,
+        895,
+        382,
+        901
+      ]
+    },
+    {
+      "text": "Contractional",
+      "bbox": [
+        630,
+        895,
+        694,
+        900
+      ]
+    },
+    {
+      "text": "65,00% Tòa nhà văn phòng Symphony, Đường Chu Huy",
+      "bbox": [
+        715,
+        895,
+        1462,
+        929
+      ]
+    },
+    {
+      "text": "Nghiên cứu khoa học và phát triển công",
+      "bbox": [
+        1483,
+        896,
+        2005,
+        929
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        1559,
+        895,
+        1590,
+        900
+      ]
+    },
+    {
+      "text": "92",
+      "bbox": [
+        3,
+        903,
+        71,
+        928
+      ]
+    },
+    {
+      "text": "65,00%",
+      "bbox": [
+        578,
+        901,
+        700,
+        929
+      ]
+    },
+    {
+      "text": "Construction",
+      "bbox": [
+        143,
+        931,
+        198,
+        937
+      ]
+    },
+    {
+      "text": "Mân, Khu đô thị sinh thái Vinhomes Riverside,",
+      "bbox": [
+        842,
+        935,
+        1432,
+        962
+      ]
+    },
+    {
+      "text": "nghệ trong lĩnh vực khoa học kỹ thuật và",
+      "bbox": [
+        1482,
+        935,
+        2014,
+        963
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        1560,
+        924,
+        1610,
+        929
+      ]
+    },
+    {
+      "text": "Phường Phúc Lợi, Quận Long Biên, Thành phố Hà, công nghệ",
+      "bbox": [
+        843,
+        964,
+        1647,
+        999
+      ]
+    },
+    {
+      "text": "66,72% - 22. Nam Văn Đông, Phường Xuân Đình.",
+      "bbox": [
+        715,
+        1000,
+        1431,
+        1097
+      ]
+    },
+    {
+      "text": "Concerting",
+      "bbox": [
+        1195,
+        1001,
+        1238,
+        1008
+      ]
+    },
+    {
+      "text": "93",
+      "bbox": [
+        8,
+        1038,
+        65,
+        1060
+      ]
+    },
+    {
+      "text": "Công ty CP Đầu Tư Bảo Lai",
+      "bbox": [
+        78,
+        1031,
+        449,
+        1065
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        304,
+        1031,
+        356,
+        1036
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        392,
+        1031,
+        443,
+        1036
+      ]
+    },
+    {
+      "text": "96,48%",
+      "bbox": [
+        579,
+        1032,
+        700,
+        1064
+      ]
+    },
+    {
+      "text": "Khai thác khoáng sản",
+      "bbox": [
+        1482,
+        1032,
+        1781,
+        1064
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        365,
+        1060,
+        406,
+        1065
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        843,
+        1061,
+        902,
+        1068
+      ]
+    },
+    {
+      "text": "Contractionalized",
+      "bbox": [
+        1482,
+        1060,
+        1649,
+        1065
+      ]
+    },
+    {
+      "text": "66,73% Thôn Hợp Nhất, Xã Thịnh Hưng, Huyện Yên Bình,",
+      "bbox": [
+        717,
+        1099,
+        1483,
+        1136
+      ]
+    },
+    {
+      "text": "Sản xuất các sản phẩm từ đá trắng",
+      "bbox": [
+        1482,
+        1096,
+        1947,
+        1131
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        1507,
+        1095,
+        1550,
+        1100
+      ]
+    },
+    {
+      "text": "94",
+      "bbox": [
+        3,
+        1106,
+        70,
+        1128
+      ]
+    },
+    {
+      "text": "Công ty TNHH MTV Đá Trắng Bảo",
+      "bbox": [
+        74,
+        1100,
+        532,
+        1136
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        571,
+        1104,
+        707,
+        1131
+      ]
+    },
+    {
+      "text": "Lai",
+      "bbox": [
+        79,
+        1139,
+        158,
+        1163
+      ]
+    },
+    {
+      "text": "Yên Bái, Việt Nam",
+      "bbox": [
+        834,
+        1135,
+        1094,
+        1165
+      ]
+    }
+  ]
+}

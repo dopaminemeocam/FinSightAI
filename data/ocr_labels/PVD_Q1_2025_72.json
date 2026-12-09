@@ -1,0 +1,274 @@
+{
+  "ocr": [
+    {
+      "text": "Cuối kỳ",
+      "bbox": [
+        944,
+        4,
+        1029,
+        38
+      ]
+    },
+    {
+      "text": "Đầu năm",
+      "bbox": [
+        1158,
+        7,
+        1253,
+        37
+      ]
+    },
+    {
+      "text": "Các khoản phải thu",
+      "bbox": [
+        11,
+        44,
+        208,
+        68
+      ]
+    },
+    {
+      "text": "Các công ty thành viên thuộc Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam",
+      "bbox": [
+        12,
+        83,
+        842,
+        107
+      ]
+    },
+    {
+      "text": "1,553,677",
+      "bbox": [
+        970,
+        82,
+        1070,
+        107
+      ]
+    },
+    {
+      "text": "1,457,902",
+      "bbox": [
+        1197,
+        83,
+        1295,
+        107
+      ]
+    },
+    {
+      "text": "Các công ty liên doanh/liên doanh điều hành/hợp đồng phân chia",
+      "bbox": [
+        11,
+        119,
+        639,
+        147
+      ]
+    },
+    {
+      "text": "30,940,894",
+      "bbox": [
+        960,
+        137,
+        1071,
+        161
+      ]
+    },
+    {
+      "text": "33,388,850",
+      "bbox": [
+        1184,
+        137,
+        1295,
+        161
+      ]
+    },
+    {
+      "text": "sản phẩm dâu khí của Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam",
+      "bbox": [
+        10,
+        150,
+        771,
+        178
+      ]
+    },
+    {
+      "text": "Các công ty liên doanh của Tổng Công ty",
+      "bbox": [
+        8,
+        183,
+        409,
+        216
+      ]
+    },
+    {
+      "text": "1,674,200",
+      "bbox": [
+        970,
+        186,
+        1071,
+        212
+      ]
+    },
+    {
+      "text": "4,641,958",
+      "bbox": [
+        1196,
+        188,
+        1295,
+        212
+      ]
+    },
+    {
+      "text": "Các khoản phải trả",
+      "bbox": [
+        11,
+        261,
+        204,
+        285
+      ]
+    },
+    {
+      "text": "Các công ty thành viên thuộc Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam",
+      "bbox": [
+        8,
+        303,
+        842,
+        333
+      ]
+    },
+    {
+      "text": "5,815,366",
+      "bbox": [
+        969,
+        303,
+        1070,
+        330
+      ]
+    },
+    {
+      "text": "5,337,420",
+      "bbox": [
+        1194,
+        306,
+        1295,
+        330
+      ]
+    },
+    {
+      "text": "Các công ty liên doanh/liên doanh điều hành/hợp đồng phân chia",
+      "bbox": [
+        10,
+        344,
+        638,
+        373
+      ]
+    },
+    {
+      "text": "755,492",
+      "bbox": [
+        987,
+        361,
+        1070,
+        387
+      ]
+    },
+    {
+      "text": "122,541",
+      "bbox": [
+        1215,
+        361,
+        1293,
+        387
+      ]
+    },
+    {
+      "text": "sản phẩm dầu khí của Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam",
+      "bbox": [
+        8,
+        373,
+        770,
+        404
+      ]
+    },
+    {
+      "text": "Phải trả Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam",
+      "bbox": [
+        8,
+        412,
+        637,
+        442
+      ]
+    },
+    {
+      "text": "4,474,080",
+      "bbox": [
+        969,
+        415,
+        1070,
+        440
+      ]
+    },
+    {
+      "text": "6,706,354",
+      "bbox": [
+        1194,
+        415,
+        1295,
+        440
+      ]
+    },
+    {
+      "text": "Vốn góp của Tập đoàn Công nghiệp - Năng lượng Quốc gia Việt Nam trong BCC",
+      "bbox": [
+        9,
+        457,
+        794,
+        488
+      ]
+    },
+    {
+      "text": "10,960,358",
+      "bbox": [
+        960,
+        460,
+        1070,
+        486
+      ]
+    },
+    {
+      "text": "11,882,695",
+      "bbox": [
+        1184,
+        460,
+        1293,
+        486
+      ]
+    },
+    {
+      "text": "Các công ty liên doanh của Tổng Công ty",
+      "bbox": [
+        7,
+        504,
+        407,
+        534
+      ]
+    },
+    {
+      "text": "1,295,892",
+      "bbox": [
+        969,
+        504,
+        1068,
+        529
+      ]
+    },
+    {
+      "text": "1,081,123",
+      "bbox": [
+        1196,
+        507,
+        1293,
+        532
+      ]
+    }
+  ]
+}

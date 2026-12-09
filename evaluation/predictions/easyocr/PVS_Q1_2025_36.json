@@ -1,0 +1,895 @@
+{
+  "ocr": [
+    {
+      "text": "Name",
+      "bbox": [
+        31,
+        9,
+        112,
+        42
+      ]
+    },
+    {
+      "text": "Place of incorporation and",
+      "bbox": [
+        605,
+        8,
+        949,
+        50
+      ]
+    },
+    {
+      "text": "Ownership",
+      "bbox": [
+        1000,
+        8,
+        1147,
+        47
+      ]
+    },
+    {
+      "text": "Voting",
+      "bbox": [
+        1227,
+        3,
+        1326,
+        51
+      ]
+    },
+    {
+      "text": "operation",
+      "bbox": [
+        817,
+        44,
+        951,
+        86
+      ]
+    },
+    {
+      "text": "(%)",
+      "bbox": [
+        1091,
+        45,
+        1145,
+        81
+      ]
+    },
+    {
+      "text": "right (%)",
+      "bbox": [
+        1197,
+        45,
+        1321,
+        85
+      ]
+    },
+    {
+      "text": "PTSC Mechanical and Construction",
+      "bbox": [
+        9,
+        89,
+        453,
+        127
+      ]
+    },
+    {
+      "text": "No, 31, 30/4 St, Ward 9",
+      "bbox": [
+        580,
+        92,
+        876,
+        124
+      ]
+    },
+    {
+      "text": "100,00",
+      "bbox": [
+        1052,
+        112,
+        1146,
+        144
+      ]
+    },
+    {
+      "text": "100,00",
+      "bbox": [
+        1224,
+        112,
+        1318,
+        144
+      ]
+    },
+    {
+      "text": "Services Company Limited",
+      "bbox": [
+        9,
+        128,
+        349,
+        171
+      ]
+    },
+    {
+      "text": "Tau City",
+      "bbox": [
+        651,
+        131,
+        759,
+        169
+      ]
+    },
+    {
+      "text": "No; 9-11 Hoang Dieu St.,",
+      "bbox": [
+        579,
+        173,
+        875,
+        215
+      ]
+    },
+    {
+      "text": "Petro Hotel Company Limited",
+      "bbox": [
+        9,
+        192,
+        389,
+        237
+      ]
+    },
+    {
+      "text": "100,00",
+      "bbox": [
+        1051,
+        193,
+        1147,
+        229
+      ]
+    },
+    {
+      "text": "100.00",
+      "bbox": [
+        1224,
+        194,
+        1318,
+        226
+      ]
+    },
+    {
+      "text": "Ward 1",
+      "bbox": [
+        580,
+        214,
+        672,
+        246
+      ]
+    },
+    {
+      "text": "Tau City",
+      "bbox": [
+        751,
+        211,
+        861,
+        254
+      ]
+    },
+    {
+      "text": "PTSC Offshore Services Joint Stock",
+      "bbox": [
+        10,
+        260,
+        454,
+        292
+      ]
+    },
+    {
+      "text": "65A, 30-4 St, Thang Nhat",
+      "bbox": [
+        577,
+        255,
+        903,
+        298
+      ]
+    },
+    {
+      "text": "84.95",
+      "bbox": [
+        1066,
+        278,
+        1146,
+        310
+      ]
+    },
+    {
+      "text": "84.95",
+      "bbox": [
+        1240,
+        278,
+        1318,
+        310
+      ]
+    },
+    {
+      "text": "Company",
+      "bbox": [
+        7,
+        296,
+        136,
+        339
+      ]
+    },
+    {
+      "text": "Ward,",
+      "bbox": [
+        578,
+        298,
+        660,
+        330
+      ]
+    },
+    {
+      "text": "Tau City",
+      "bbox": [
+        733,
+        295,
+        843,
+        336
+      ]
+    },
+    {
+      "text": "Lot 4H - Ton Đuc",
+      "bbox": [
+        576,
+        342,
+        798,
+        374
+      ]
+    },
+    {
+      "text": "Thang",
+      "bbox": [
+        796,
+        338,
+        887,
+        382
+      ]
+    },
+    {
+      "text": "PTSC Quang Ngai Joint Stock Company",
+      "bbox": [
+        9,
+        379,
+        504,
+        424
+      ]
+    },
+    {
+      "text": "Street; Quang Ngai",
+      "bbox": [
+        575,
+        380,
+        821,
+        421
+      ]
+    },
+    {
+      "text": "95.19",
+      "bbox": [
+        1074,
+        382,
+        1146,
+        414
+      ]
+    },
+    {
+      "text": "95.19",
+      "bbox": [
+        1245,
+        379,
+        1319,
+        415
+      ]
+    },
+    {
+      "text": "Quang Ngai Province",
+      "bbox": [
+        576,
+        420,
+        845,
+        459
+      ]
+    },
+    {
+      "text": "No; 268 Tran Nhat Duat;",
+      "bbox": [
+        577,
+        463,
+        889,
+        499
+      ]
+    },
+    {
+      "text": "PTSC Thanh Hoa Technical Services",
+      "bbox": [
+        10,
+        486,
+        462,
+        518
+      ]
+    },
+    {
+      "text": "Truc Lam ward; Nghi Son",
+      "bbox": [
+        575,
+        503,
+        899,
+        543
+      ]
+    },
+    {
+      "text": "54,.69",
+      "bbox": [
+        1066,
+        504,
+        1146,
+        536
+      ]
+    },
+    {
+      "text": "54,69",
+      "bbox": [
+        1240,
+        504,
+        1318,
+        536
+      ]
+    },
+    {
+      "text": "Company",
+      "bbox": [
+        7,
+        522,
+        136,
+        565
+      ]
+    },
+    {
+      "text": "town; Thanh Hoa province",
+      "bbox": [
+        574,
+        539,
+        914,
+        583
+      ]
+    },
+    {
+      "text": "Dinh Vu Industrial Zone",
+      "bbox": [
+        576,
+        588,
+        878,
+        620
+      ]
+    },
+    {
+      "text": "Dinh Vu Petroleum Services Port Joint",
+      "bbox": [
+        10,
+        610,
+        496,
+        642
+      ]
+    },
+    {
+      "text": "Dong Hai 2 Ward; Hai Phong",
+      "bbox": [
+        573,
+        624,
+        940,
+        668
+      ]
+    },
+    {
+      "text": "51,00",
+      "bbox": [
+        1072,
+        628,
+        1146,
+        660
+      ]
+    },
+    {
+      "text": "51.00",
+      "bbox": [
+        1244,
+        626,
+        1318,
+        658
+      ]
+    },
+    {
+      "text": "Stock Company",
+      "bbox": [
+        7,
+        645,
+        212,
+        687
+      ]
+    },
+    {
+      "text": "16th Floor; Petro Hotel, No.",
+      "bbox": [
+        575,
+        709,
+        917,
+        746
+      ]
+    },
+    {
+      "text": "PTSC Production Services Joint Stock",
+      "bbox": [
+        8,
+        732,
+        480,
+        764
+      ]
+    },
+    {
+      "text": "09-11 Hoang Dieu St, Ward 1",
+      "bbox": [
+        575,
+        748,
+        933,
+        789
+      ]
+    },
+    {
+      "text": "51.00",
+      "bbox": [
+        1072,
+        750,
+        1144,
+        782
+      ]
+    },
+    {
+      "text": "51.00",
+      "bbox": [
+        1244,
+        750,
+        1318,
+        782
+      ]
+    },
+    {
+      "text": "Company",
+      "bbox": [
+        5,
+        768,
+        135,
+        811
+      ]
+    },
+    {
+      "text": "Vung Tau City",
+      "bbox": [
+        572,
+        787,
+        759,
+        830
+      ]
+    },
+    {
+      "text": "Phu My 1 Industrial Zone;",
+      "bbox": [
+        575,
+        832,
+        897,
+        871
+      ]
+    },
+    {
+      "text": "PTSC Phu My Port Joint Stock Company",
+      "bbox": [
+        7,
+        872,
+        513,
+        915
+      ]
+    },
+    {
+      "text": "Phu",
+      "bbox": [
+        576,
+        874,
+        630,
+        906
+      ]
+    },
+    {
+      "text": "Town; Ba Ria -Vung",
+      "bbox": [
+        677,
+        870,
+        928,
+        912
+      ]
+    },
+    {
+      "text": "59.61",
+      "bbox": [
+        1071,
+        871,
+        1147,
+        907
+      ]
+    },
+    {
+      "text": "59.61",
+      "bbox": [
+        1246,
+        872,
+        1320,
+        904
+      ]
+    },
+    {
+      "text": "Tau Province",
+      "bbox": [
+        576,
+        912,
+        746,
+        944
+      ]
+    },
+    {
+      "text": "Room 270, PetroVietnam",
+      "bbox": [
+        575,
+        955,
+        901,
+        991
+      ]
+    },
+    {
+      "text": "PTSC CGGV Geophysical Survey Company",
+      "bbox": [
+        7,
+        975,
+        538,
+        1019
+      ]
+    },
+    {
+      "text": "Towers, No; 08 Hoang Dieu",
+      "bbox": [
+        575,
+        993,
+        925,
+        1035
+      ]
+    },
+    {
+      "text": "51,00",
+      "bbox": [
+        1071,
+        993,
+        1145,
+        1029
+      ]
+    },
+    {
+      "text": "51.00",
+      "bbox": [
+        1244,
+        994,
+        1318,
+        1026
+      ]
+    },
+    {
+      "text": "Limited",
+      "bbox": [
+        7,
+        1013,
+        109,
+        1049
+      ]
+    },
+    {
+      "text": "St, Ward 1,",
+      "bbox": [
+        575,
+        1033,
+        709,
+        1069
+      ]
+    },
+    {
+      "text": "Tau City",
+      "bbox": [
+        787,
+        1031,
+        899,
+        1074
+      ]
+    },
+    {
+      "text": "G3 floors, B4 Kim Lien",
+      "bbox": [
+        575,
+        1077,
+        861,
+        1115
+      ]
+    },
+    {
+      "text": "Kim",
+      "bbox": [
+        876,
+        1080,
+        932,
+        1110
+      ]
+    },
+    {
+      "text": "PetroVietnam Security Joint Stock",
+      "bbox": [
+        7,
+        1098,
+        445,
+        1139
+      ]
+    },
+    {
+      "text": "Lien Ward",
+      "bbox": [
+        574,
+        1118,
+        712,
+        1150
+      ]
+    },
+    {
+      "text": "Dong Da District",
+      "bbox": [
+        725,
+        1117,
+        941,
+        1158
+      ]
+    },
+    {
+      "text": "51,00",
+      "bbox": [
+        1070,
+        1118,
+        1144,
+        1150
+      ]
+    },
+    {
+      "text": "51.00",
+      "bbox": [
+        1244,
+        1118,
+        1318,
+        1150
+      ]
+    },
+    {
+      "text": "Company",
+      "bbox": [
+        5,
+        1136,
+        134,
+        1180
+      ]
+    },
+    {
+      "text": "Hanoi",
+      "bbox": [
+        592,
+        1158,
+        672,
+        1190
+      ]
+    },
+    {
+      "text": "Sa0 Mai",
+      "bbox": [
+        6,
+        1206,
+        112,
+        1236
+      ]
+    },
+    {
+      "text": "Ben Dinh Petroleum Investment",
+      "bbox": [
+        128,
+        1204,
+        540,
+        1236
+      ]
+    },
+    {
+      "text": "65A3 30/4 St, Ward Thang",
+      "bbox": [
+        575,
+        1198,
+        925,
+        1242
+      ]
+    },
+    {
+      "text": "51.00",
+      "bbox": [
+        1070,
+        1222,
+        1144,
+        1254
+      ]
+    },
+    {
+      "text": "51.00",
+      "bbox": [
+        1244,
+        1222,
+        1318,
+        1254
+      ]
+    },
+    {
+      "text": "Joint Stock Company",
+      "bbox": [
+        5,
+        1240,
+        277,
+        1283
+      ]
+    },
+    {
+      "text": "Nhat; Vung Tau City",
+      "bbox": [
+        575,
+        1239,
+        831,
+        1282
+      ]
+    },
+    {
+      "text": "Unit 3A",
+      "bbox": [
+        574,
+        1286,
+        674,
+        1318
+      ]
+    },
+    {
+      "text": "25, U0350, 3rd",
+      "bbox": [
+        698,
+        1286,
+        894,
+        1318
+      ]
+    },
+    {
+      "text": "PTSC Labuan Company Limited (**)",
+      "bbox": [
+        5,
+        1323,
+        457,
+        1367
+      ]
+    },
+    {
+      "text": "Floor; Labuan Times Square;",
+      "bbox": [
+        573,
+        1322,
+        935,
+        1363
+      ]
+    },
+    {
+      "text": "100.00",
+      "bbox": [
+        1050,
+        1324,
+        1144,
+        1356
+      ]
+    },
+    {
+      "text": "100.00",
+      "bbox": [
+        1223,
+        1323,
+        1315,
+        1355
+      ]
+    },
+    {
+      "text": "87007 Labuan F.T, Malaysia",
+      "bbox": [
+        573,
+        1362,
+        933,
+        1402
+      ]
+    },
+    {
+      "text": "Vung",
+      "bbox": [
+        573,
+        126,
+        655,
+        170
+      ]
+    },
+    {
+      "text": "Vung",
+      "bbox": [
+        673,
+        209,
+        753,
+        254
+      ]
+    },
+    {
+      "text": "Vung",
+      "bbox": [
+        655,
+        293,
+        735,
+        338
+      ]
+    },
+    {
+      "text": "City",
+      "bbox": [
+        813,
+        378,
+        881,
+        421
+      ]
+    },
+    {
+      "text": "City",
+      "bbox": [
+        571,
+        662,
+        633,
+        706
+      ]
+    },
+    {
+      "text": "My",
+      "bbox": [
+        626,
+        869,
+        681,
+        913
+      ]
+    },
+    {
+      "text": "Vung",
+      "bbox": [
+        709,
+        1030,
+        791,
+        1074
+      ]
+    },
+    {
+      "text": "City",
+      "bbox": [
+        666,
+        1153,
+        729,
+        1196
+      ]
+    }
+  ]
+}

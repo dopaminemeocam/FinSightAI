@@ -1,0 +1,94 @@
+{
+  "ocr": [
+    {
+      "text": "Kỳ này",
+      "bbox": [
+        775,
+        6,
+        865,
+        38
+      ]
+    },
+    {
+      "text": "Kỳ trước",
+      "bbox": [
+        1006,
+        6,
+        1122,
+        37
+      ]
+    },
+    {
+      "text": "Triệu VND",
+      "bbox": [
+        736,
+        51,
+        863,
+        75
+      ]
+    },
+    {
+      "text": "Triệu VND",
+      "bbox": [
+        990,
+        48,
+        1122,
+        79
+      ]
+    },
+    {
+      "text": "Thu nhập lãi từ trái phiếu tại các bên liên quan",
+      "bbox": [
+        11,
+        90,
+        618,
+        118
+      ]
+    },
+    {
+      "text": "- Công ty Cổ phần Bánh Kẹo Hải Hà",
+      "bbox": [
+        11,
+        135,
+        391,
+        160
+      ]
+    },
+    {
+      "text": "2.439",
+      "bbox": [
+        1055,
+        136,
+        1124,
+        161
+      ]
+    },
+    {
+      "text": "Chi phí lãi tiền gửi từ các bên liên quan",
+      "bbox": [
+        9,
+        176,
+        523,
+        205
+      ]
+    },
+    {
+      "text": "- Công ty Cổ phần Quản Lý Quỹ Amber",
+      "bbox": [
+        11,
+        219,
+        427,
+        246
+      ]
+    },
+    {
+      "text": "3.051",
+      "bbox": [
+        798,
+        221,
+        866,
+        246
+      ]
+    }
+  ]
+}

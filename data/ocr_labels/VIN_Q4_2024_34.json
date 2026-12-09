@@ -1,0 +1,940 @@
+{
+  "ocr": [
+    {
+      "text": "SIT",
+      "bbox": [
+        2,
+        10,
+        62,
+        42
+      ]
+    },
+    {
+      "text": "Tên công ty",
+      "bbox": [
+        76,
+        8,
+        237,
+        44
+      ]
+    },
+    {
+      "text": "Tỷ lệ biểu",
+      "bbox": [
+        540,
+        6,
+        670,
+        42
+      ]
+    },
+    {
+      "text": "Tỷ lệ lợi",
+      "bbox": [
+        694,
+        8,
+        828,
+        38
+      ]
+    },
+    {
+      "text": "Tru sở chính",
+      "bbox": [
+        818,
+        8,
+        985,
+        44
+      ]
+    },
+    {
+      "text": "Ngành nghề",
+      "bbox": [
+        1469,
+        8,
+        1624,
+        44
+      ]
+    },
+    {
+      "text": "quyết (%)",
+      "bbox": [
+        542,
+        40,
+        670,
+        80
+      ]
+    },
+    {
+      "text": "ích (%)",
+      "bbox": [
+        703,
+        46,
+        797,
+        75
+      ]
+    },
+    {
+      "text": "94",
+      "bbox": [
+        14,
+        82,
+        49,
+        109
+      ]
+    },
+    {
+      "text": "Công ty CP VIN3S",
+      "bbox": [
+        84,
+        82,
+        313,
+        111
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        552,
+        82,
+        666,
+        111
+      ]
+    },
+    {
+      "text": "87,41%",
+      "bbox": [
+        703,
+        82,
+        802,
+        111
+      ]
+    },
+    {
+      "text": "Số 7, Đường Bằng Lăng 1, Khu đô thị Vinhomes",
+      "bbox": [
+        818,
+        75,
+        1420,
+        113
+      ]
+    },
+    {
+      "text": "Thiết lập trang thông tin thương mại điện",
+      "bbox": [
+        1469,
+        75,
+        1974,
+        117
+      ]
+    },
+    {
+      "text": "Riverside, Phường Việt Hưng, Quận Long Biên,",
+      "bbox": [
+        822,
+        111,
+        1411,
+        149
+      ]
+    },
+    {
+      "text": "tử",
+      "bbox": [
+        1471,
+        115,
+        1502,
+        144
+      ]
+    },
+    {
+      "text": "Thành phố Hà Nội, Việt Nam",
+      "bbox": [
+        826,
+        151,
+        1179,
+        180
+      ]
+    },
+    {
+      "text": "95",
+      "bbox": [
+        14,
+        184,
+        47,
+        209
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Nghiên cứu Và",
+      "bbox": [
+        82,
+        176,
+        486,
+        216
+      ]
+    },
+    {
+      "text": "65,00%",
+      "bbox": [
+        560,
+        182,
+        659,
+        211
+      ]
+    },
+    {
+      "text": "65,00%",
+      "bbox": [
+        703,
+        182,
+        802,
+        211
+      ]
+    },
+    {
+      "text": "Tòa nhà văn phòng Symphony, Đường Chu Huy",
+      "bbox": [
+        791,
+        184,
+        1416,
+        213
+      ]
+    },
+    {
+      "text": "Nghiện cứu khoa học và phát triển công",
+      "bbox": [
+        1471,
+        180,
+        1964,
+        215
+      ]
+    },
+    {
+      "text": "Ứng dụng Trí Tuệ Nhân Tạo Vinal",
+      "bbox": [
+        87,
+        215,
+        511,
+        251
+      ]
+    },
+    {
+      "text": "Mân, Khu đô thị sinh thái Vinhomes Riverside",
+      "bbox": [
+        826,
+        218,
+        1385,
+        247
+      ]
+    },
+    {
+      "text": "nghệ trong lĩnh vực khoa học kỹ thuật và",
+      "bbox": [
+        1469,
+        220,
+        1970,
+        249
+      ]
+    },
+    {
+      "text": "Phường Phúc Lợi, Quận Long Biên, Thành phố Hà",
+      "bbox": [
+        824,
+        251,
+        1455,
+        280
+      ]
+    },
+    {
+      "text": "công nghệ",
+      "bbox": [
+        1442,
+        253,
+        1601,
+        282
+      ]
+    },
+    {
+      "text": "Nội, Việt Nam",
+      "bbox": [
+        820,
+        280,
+        1000,
+        320
+      ]
+    },
+    {
+      "text": "96",
+      "bbox": [
+        19,
+        320,
+        49,
+        345
+      ]
+    },
+    {
+      "text": "Công ty Cổ Phần Vinbigdata",
+      "bbox": [
+        82,
+        314,
+        433,
+        349
+      ]
+    },
+    {
+      "text": "69,20%",
+      "bbox": [
+        558,
+        313,
+        658,
+        350
+      ]
+    },
+    {
+      "text": "69,20%",
+      "bbox": [
+        705,
+        320,
+        802,
+        343
+      ]
+    },
+    {
+      "text": "Tòa nhà văn phòng Symphony, Đường Chu Huy",
+      "bbox": [
+        791,
+        318,
+        1416,
+        347
+      ]
+    },
+    {
+      "text": "Nghiên cứu khoa học và phát triển công",
+      "bbox": [
+        1467,
+        314,
+        1962,
+        351
+      ]
+    },
+    {
+      "text": "Mân, Khu đô thị sinh thái Vinhomes Riverside,",
+      "bbox": [
+        824,
+        351,
+        1387,
+        381
+      ]
+    },
+    {
+      "text": "nghệ trong lĩnh vực khoa học kỹ thuật và",
+      "bbox": [
+        1469,
+        351,
+        1970,
+        381
+      ]
+    },
+    {
+      "text": "Phường Phúc Lợi, Quận Long Biên, Thành phố Hà",
+      "bbox": [
+        824,
+        387,
+        1455,
+        416
+      ]
+    },
+    {
+      "text": "và công nghệ",
+      "bbox": [
+        1436,
+        389,
+        1595,
+        418
+      ]
+    },
+    {
+      "text": "Nội, Việt Nam",
+      "bbox": [
+        824,
+        420,
+        997,
+        450
+      ]
+    },
+    {
+      "text": "97",
+      "bbox": [
+        16,
+        454,
+        45,
+        479
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Nghiên cứu Và",
+      "bbox": [
+        82,
+        448,
+        486,
+        485
+      ]
+    },
+    {
+      "text": "65,00%",
+      "bbox": [
+        560,
+        452,
+        657,
+        481
+      ]
+    },
+    {
+      "text": "65,00%",
+      "bbox": [
+        703,
+        452,
+        804,
+        481
+      ]
+    },
+    {
+      "text": "Tòa nhà văn phòng Symphony, Đường Chu Huy",
+      "bbox": [
+        791,
+        454,
+        1418,
+        483
+      ]
+    },
+    {
+      "text": "Nghiên cứu khoa học và phát triển công",
+      "bbox": [
+        1467,
+        448,
+        1962,
+        485
+      ]
+    },
+    {
+      "text": "Ứng dụng Trí Tuệ Nhân Tạo",
+      "bbox": [
+        80,
+        479,
+        439,
+        525
+      ]
+    },
+    {
+      "text": "Mân, Khu đô thị sinh thái Vinhomes Riverside,",
+      "bbox": [
+        824,
+        487,
+        1385,
+        517
+      ]
+    },
+    {
+      "text": "nghệ trong lĩnh vực khoa học kỹ thuật và",
+      "bbox": [
+        1469,
+        490,
+        1968,
+        519
+      ]
+    },
+    {
+      "text": "Movian Al",
+      "bbox": [
+        84,
+        521,
+        210,
+        550
+      ]
+    },
+    {
+      "text": "Phường Phúc Lợi, Quận Long Biên, Thành phố Hà",
+      "bbox": [
+        822,
+        519,
+        1457,
+        554
+      ]
+    },
+    {
+      "text": "và công nghệ",
+      "bbox": [
+        1440,
+        521,
+        1603,
+        556
+      ]
+    },
+    {
+      "text": "Nội, Việt Nam",
+      "bbox": [
+        824,
+        554,
+        997,
+        584
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Nghiên cứu Phát",
+      "bbox": [
+        84,
+        584,
+        511,
+        619
+      ]
+    },
+    {
+      "text": "51,00%",
+      "bbox": [
+        556,
+        583,
+        658,
+        620
+      ]
+    },
+    {
+      "text": "51,00%",
+      "bbox": [
+        703,
+        590,
+        802,
+        613
+      ]
+    },
+    {
+      "text": "Tòa nhà văn phòng Symphony, Đường Chu Huy",
+      "bbox": [
+        791,
+        588,
+        1416,
+        617
+      ]
+    },
+    {
+      "text": "Sản xuất người máy công nghiệp, người",
+      "bbox": [
+        1467,
+        581,
+        1968,
+        621
+      ]
+    },
+    {
+      "text": "98",
+      "bbox": [
+        19,
+        592,
+        49,
+        613
+      ]
+    },
+    {
+      "text": "triển và Ứng dụng Người máy",
+      "bbox": [
+        81,
+        621,
+        452,
+        657
+      ]
+    },
+    {
+      "text": "Mân, Khu đô thị Vinhomes Riverside, Phường",
+      "bbox": [
+        820,
+        617,
+        1389,
+        655
+      ]
+    },
+    {
+      "text": "máy thông minh",
+      "bbox": [
+        1469,
+        623,
+        1669,
+        653
+      ]
+    },
+    {
+      "text": "VinRobotics",
+      "bbox": [
+        84,
+        657,
+        233,
+        686
+      ]
+    },
+    {
+      "text": "Phúc Lợi, Quận Long Biên, Thành phố Hà Nội, Việt",
+      "bbox": [
+        820,
+        651,
+        1453,
+        688
+      ]
+    },
+    {
+      "text": "Nam",
+      "bbox": [
+        822,
+        688,
+        886,
+        720
+      ]
+    },
+    {
+      "text": "99",
+      "bbox": [
+        16,
+        724,
+        49,
+        751
+      ]
+    },
+    {
+      "text": "Công ty CP Đầu Tư Bảo Lai",
+      "bbox": [
+        82,
+        717,
+        431,
+        755
+      ]
+    },
+    {
+      "text": "96,48%",
+      "bbox": [
+        560,
+        722,
+        659,
+        751
+      ]
+    },
+    {
+      "text": "47,54%",
+      "bbox": [
+        701,
+        722,
+        804,
+        751
+      ]
+    },
+    {
+      "text": "Số 166 Phạm Văn Đông, Phường Xuân Đỉnh,",
+      "bbox": [
+        818,
+        722,
+        1380,
+        751
+      ]
+    },
+    {
+      "text": "Khai thác khoáng sản",
+      "bbox": [
+        1469,
+        720,
+        1737,
+        755
+      ]
+    },
+    {
+      "text": "Quận Bắc Từ Liêm, Hà Nội, Việt Nam",
+      "bbox": [
+        822,
+        753,
+        1290,
+        789
+      ]
+    },
+    {
+      "text": "100",
+      "bbox": [
+        8,
+        793,
+        56,
+        818
+      ]
+    },
+    {
+      "text": "Công ty TNHH MTV Đá Trắng Bảo",
+      "bbox": [
+        80,
+        787,
+        513,
+        822
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        550,
+        787,
+        668,
+        822
+      ]
+    },
+    {
+      "text": "47,54%",
+      "bbox": [
+        701,
+        789,
+        806,
+        822
+      ]
+    },
+    {
+      "text": "Thôn Hợp Nhất, Xã Thịnh Hưng, Huyện Yên Bình,",
+      "bbox": [
+        822,
+        791,
+        1442,
+        820
+      ]
+    },
+    {
+      "text": "Sản xuất các sản phẩm từ đá trăng",
+      "bbox": [
+        1467,
+        787,
+        1900,
+        820
+      ]
+    },
+    {
+      "text": "Lai",
+      "bbox": [
+        82,
+        822,
+        128,
+        856
+      ]
+    },
+    {
+      "text": "Yên Bái, Việt Nam",
+      "bbox": [
+        824,
+        824,
+        1051,
+        854
+      ]
+    },
+    {
+      "text": "101",
+      "bbox": [
+        8,
+        860,
+        54,
+        885
+      ]
+    },
+    {
+      "text": "Công ty CP Đá Cẩm Thạch Dốc",
+      "bbox": [
+        78,
+        851,
+        478,
+        891
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        552,
+        854,
+        668,
+        889
+      ]
+    },
+    {
+      "text": "47,98%",
+      "bbox": [
+        698,
+        853,
+        804,
+        890
+      ]
+    },
+    {
+      "text": "Thôn Ngòi Kèn, Xã Liêu Đô, Huyện Lục Yên, Tỉnh",
+      "bbox": [
+        820,
+        858,
+        1434,
+        887
+      ]
+    },
+    {
+      "text": "Khai thác khoáng sản",
+      "bbox": [
+        1465,
+        858,
+        1735,
+        887
+      ]
+    },
+    {
+      "text": "Thẳng",
+      "bbox": [
+        85,
+        886,
+        171,
+        925
+      ]
+    },
+    {
+      "text": "Yên Bái, Việt Nam",
+      "bbox": [
+        824,
+        891,
+        1051,
+        920
+      ]
+    },
+    {
+      "text": "102",
+      "bbox": [
+        10,
+        1000,
+        58,
+        1025
+      ]
+    },
+    {
+      "text": "Công ty TNHH Đá Cẩm Thạch An",
+      "bbox": [
+        80,
+        996,
+        505,
+        1031
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        552,
+        998,
+        666,
+        1027
+      ]
+    },
+    {
+      "text": "Thôn Khau Ca, Xã An Phú, Huyện Lục Yên, Tỉnh",
+      "bbox": [
+        820,
+        996,
+        1427,
+        1023
+      ]
+    },
+    {
+      "text": "Sản xuất các sản phẩm từ đá trắng",
+      "bbox": [
+        1469,
+        998,
+        1900,
+        1027
+      ]
+    },
+    {
+      "text": "Phú",
+      "bbox": [
+        82,
+        1031,
+        140,
+        1063
+      ]
+    },
+    {
+      "text": "Yên Bái, Việt Nam",
+      "bbox": [
+        826,
+        1033,
+        1051,
+        1061
+      ]
+    },
+    {
+      "text": "103",
+      "bbox": [
+        10,
+        1069,
+        58,
+        1092
+      ]
+    },
+    {
+      "text": "Công ty TNHH MTV Khai Thác",
+      "bbox": [
+        60,
+        1065,
+        466,
+        1100
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        554,
+        1065,
+        666,
+        1094
+      ]
+    },
+    {
+      "text": "47,54%",
+      "bbox": [
+        701,
+        1065,
+        804,
+        1094
+      ]
+    },
+    {
+      "text": "Thôn Ngòi Kên, Xã Liễu Đô, Huyện Lục Yên, Tỉnh",
+      "bbox": [
+        799,
+        1063,
+        1446,
+        1088
+      ]
+    },
+    {
+      "text": "Khoáng Sàn Bảo Lai Lục Yên",
+      "bbox": [
+        84,
+        1100,
+        447,
+        1130
+      ]
+    },
+    {
+      "text": "Yên Bái, Việt Nam",
+      "bbox": [
+        822,
+        1094,
+        1051,
+        1132
+      ]
+    },
+    {
+      "text": "Khai thác khoáng sản",
+      "bbox": [
+        1474,
+        1069,
+        1744,
+        1098
+      ]
+    },
+    {
+      "text": "47,54%",
+      "bbox": [
+        707,
+        998,
+        810,
+        1027
+      ]
+    }
+  ]
+}

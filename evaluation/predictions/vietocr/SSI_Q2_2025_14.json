@@ -1,0 +1,130 @@
+{
+  "ocr": [
+    {
+      "text": "Current period 1990 Previous period",
+      "bbox": [
+        610,
+        3,
+        1147,
+        46
+      ]
+    },
+    {
+      "text": "Consection",
+      "bbox": [
+        858,
+        3,
+        894,
+        9
+      ]
+    },
+    {
+      "text": "Deferred oc 1 T arising from 1 non-deductible",
+      "bbox": [
+        0,
+        69,
+        615,
+        136
+      ]
+    },
+    {
+      "text": "the year",
+      "bbox": [
+        0,
+        135,
+        127,
+        165
+      ]
+    },
+    {
+      "text": "255,728,240",
+      "bbox": [
+        706,
+        131,
+        895,
+        169
+      ]
+    },
+    {
+      "text": "117,601,117",
+      "bbox": [
+        970,
+        130,
+        1147,
+        165
+      ]
+    },
+    {
+      "text": "Deferred CIT relating to difference arising from",
+      "bbox": [
+        0,
+        164,
+        615,
+        224
+      ]
+    },
+    {
+      "text": "FVTPL and the decrease in revaluation covered",
+      "bbox": [
+        0,
+        226,
+        616,
+        257
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        557,
+        258,
+        600,
+        263
+      ]
+    },
+    {
+      "text": "6,641,389,054",
+      "bbox": [
+        611,
+        259,
+        1147,
+        293
+      ]
+    },
+    {
+      "text": "warrant payables",
+      "bbox": [
+        0,
+        262,
+        239,
+        297
+      ]
+    },
+    {
+      "text": "Deferred tax expenses/(income)",
+      "bbox": [
+        0,
+        317,
+        432,
+        352
+      ]
+    },
+    {
+      "text": "6,897,117,294,231)",
+      "bbox": [
+        611,
+        306,
+        1147,
+        350
+      ]
+    },
+    {
+      "text": "6,897,117,294",
+      "bbox": [
+        683,
+        307,
+        893,
+        340
+      ]
+    }
+  ]
+}

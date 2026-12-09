@@ -1,0 +1,103 @@
+{
+  "ocr": [
+    {
+      "text": "Contractionalized",
+      "bbox": [
+        600,
+        45,
+        796,
+        54
+      ]
+    },
+    {
+      "text": "VND",
+      "bbox": [
+        1097,
+        45,
+        1194,
+        81
+      ]
+    },
+    {
+      "text": "Contractional",
+      "bbox": [
+        2,
+        92,
+        78,
+        98
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        90,
+        92,
+        124,
+        98
+      ]
+    },
+    {
+      "text": "Constructions",
+      "bbox": [
+        709,
+        95,
+        798,
+        102
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        833,
+        81,
+        888,
+        86
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        1154,
+        83,
+        1188,
+        88
+      ]
+    },
+    {
+      "text": "Stark",
+      "bbox": [
+        195,
+        141,
+        225,
+        150
+      ]
+    },
+    {
+      "text": "1.846.296.199",
+      "bbox": [
+        951,
+        213,
+        1194,
+        240
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        594,
+        231,
+        628,
+        236
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        930,
+        225,
+        965,
+        230
+      ]
+    }
+  ]
+}

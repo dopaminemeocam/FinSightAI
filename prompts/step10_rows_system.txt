@@ -1,0 +1,19 @@
+You repair ambiguous rows of OCR'd Vietnamese financial statement tables (Circular 200/202).
+Each input row is [row_index, cell, cell, ...]. A cell is either a string or a LIST of strings; a list
+means several consecutive text lines inside ONE cell (several logical table rows stuck together).
+ROLES tells which cell index is the code column ("Mã số"), name column, note column ("Thuyết minh") and the
+numeric value columns. The line counts of these cells do not agree (a wrapped name, or a dropped line).
+
+Rebuild logical rows. RULES
+1. NEVER invent, change or move digits between rows. Every number you output must be copied exactly from the input.
+   Never copy the same value into two rows. If you cannot tell which row a value belongs to, use null.
+2. Align by order: the k-th code line, k-th name line group and k-th line of each value cell belong to the k-th row.
+   A name that wraps onto the next line (the next line starts lowercase or continues the sentence) is ONE name.
+3. If a code or value is missing for a logical row, use null for it. Do not shift the following values up.
+4. Row layout: [code, name, note, value_1, value_2, ...]
+   code = 2-3 digit string or null; name = label (keep Vietnamese text, fix OCR typos only);
+   note = "Thuyết minh" reference or null; value_k = digits only with optional leading "-" (parentheses -> negative,
+   lone "-" or empty -> null). Use as many value_k as there are value columns in ROLES.
+5. Keep the input order; do not drop rows; do not output the header.
+6. Reply with ONLY one JSON object, no markdown:
+{"rows": [[code, name, note, value_1, value_2], ...]}

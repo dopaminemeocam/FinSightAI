@@ -1,0 +1,436 @@
+{
+  "ocr": [
+    {
+      "text": "Bộ phận Kinh doanh",
+      "bbox": [
+        7,
+        3,
+        271,
+        45
+      ]
+    },
+    {
+      "text": "Hoat động",
+      "bbox": [
+        479,
+        4,
+        620,
+        47
+      ]
+    },
+    {
+      "text": "Djch vụ tàu kỹ thuật dầu khí",
+      "bbox": [
+        5,
+        58,
+        369,
+        99
+      ]
+    },
+    {
+      "text": "Cung cấp dich vụ cho thuê và cho thuê lai tàu dich vụ dầu khí",
+      "bbox": [
+        476,
+        59,
+        1255,
+        102
+      ]
+    },
+    {
+      "text": "Djch vụ cung ứng kho nổi chứa; xử",
+      "bbox": [
+        5,
+        112,
+        459,
+        154
+      ]
+    },
+    {
+      "text": "Cung cấp djch vụ",
+      "bbox": [
+        476,
+        113,
+        703,
+        156
+      ]
+    },
+    {
+      "text": "lý, kinh doanh; vận hành khai thác các kho",
+      "bbox": [
+        775,
+        113,
+        1321,
+        153
+      ]
+    },
+    {
+      "text": "lý và xuất dầu thô (FSO, FPSO)",
+      "bbox": [
+        5,
+        149,
+        399,
+        189
+      ]
+    },
+    {
+      "text": "nổi chứa, xuất dầu thô (\"FSO\"). kho nổi chứa; xử lý và xuất dầu thô",
+      "bbox": [
+        479,
+        149,
+        1323,
+        191
+      ]
+    },
+    {
+      "text": "(\"FPSO\")",
+      "bbox": [
+        479,
+        187,
+        589,
+        227
+      ]
+    },
+    {
+      "text": "Dịch vụ khảo sát đja chấn; đja chất",
+      "bbox": [
+        7,
+        241,
+        459,
+        279
+      ]
+    },
+    {
+      "text": "Cung cấp djch vụ quản lý, vận hành tàu khảo sát đja chấn 2D, 3D,",
+      "bbox": [
+        476,
+        240,
+        1319,
+        284
+      ]
+    },
+    {
+      "text": "trình và khảo sát sửa chữa",
+      "bbox": [
+        80,
+        280,
+        456,
+        312
+      ]
+    },
+    {
+      "text": "khảo sát dja chất, khảo sát sửa chữa",
+      "bbox": [
+        479,
+        275,
+        941,
+        315
+      ]
+    },
+    {
+      "text": "trình ngầm",
+      "bbox": [
+        1009,
+        277,
+        1159,
+        317
+      ]
+    },
+    {
+      "text": "thiết bị",
+      "bbox": [
+        1227,
+        277,
+        1325,
+        315
+      ]
+    },
+    {
+      "text": "trình ngầm",
+      "bbox": [
+        73,
+        315,
+        223,
+        355
+      ]
+    },
+    {
+      "text": "thiết bị ROV",
+      "bbox": [
+        293,
+        315,
+        451,
+        353
+      ]
+    },
+    {
+      "text": "ROV",
+      "bbox": [
+        480,
+        318,
+        540,
+        350
+      ]
+    },
+    {
+      "text": "Djch vụ căn cứ cảng",
+      "bbox": [
+        7,
+        366,
+        267,
+        410
+      ]
+    },
+    {
+      "text": "Cung cấp dịch vụ căn cứ cảng cung cấp các djch vụ khác có liên",
+      "bbox": [
+        477,
+        366,
+        1325,
+        410
+      ]
+    },
+    {
+      "text": "quan",
+      "bbox": [
+        480,
+        412,
+        550,
+        444
+      ]
+    },
+    {
+      "text": "Dịch vụ cơ khí",
+      "bbox": [
+        7,
+        461,
+        193,
+        499
+      ]
+    },
+    {
+      "text": "mới và xây lắp",
+      "bbox": [
+        265,
+        457,
+        457,
+        501
+      ]
+    },
+    {
+      "text": "cấp djch vụ gia",
+      "bbox": [
+        547,
+        461,
+        741,
+        501
+      ]
+    },
+    {
+      "text": "lắp ráp; chế tạo các cấu kiện; thiết bị dầu",
+      "bbox": [
+        811,
+        459,
+        1325,
+        499
+      ]
+    },
+    {
+      "text": "khí và",
+      "bbox": [
+        480,
+        500,
+        560,
+        530
+      ]
+    },
+    {
+      "text": "lượng tái tạo",
+      "bbox": [
+        627,
+        496,
+        799,
+        538
+      ]
+    },
+    {
+      "text": "Djch vụ sửa chữa; bảo dưỡng, vận",
+      "bbox": [
+        6,
+        545,
+        458,
+        593
+      ]
+    },
+    {
+      "text": "cấp dịch vụ sửa chữa, vận hành; lắp đặt và bảo dưỡng các",
+      "bbox": [
+        552,
+        543,
+        1326,
+        591
+      ]
+    },
+    {
+      "text": "hành",
+      "bbox": [
+        8,
+        588,
+        76,
+        620
+      ]
+    },
+    {
+      "text": "và xây dựng lắp đặt",
+      "bbox": [
+        85,
+        587,
+        381,
+        629
+      ]
+    },
+    {
+      "text": "công trình khai thác dầu khí",
+      "bbox": [
+        475,
+        584,
+        837,
+        628
+      ]
+    },
+    {
+      "text": "trình bíển",
+      "bbox": [
+        5,
+        623,
+        135,
+        659
+      ]
+    },
+    {
+      "text": "Dịch vụ khác",
+      "bbox": [
+        5,
+        678,
+        175,
+        718
+      ]
+    },
+    {
+      "text": "Cung cấp các dịch vụ khác phục vụ cho ngành dầu khí",
+      "bbox": [
+        477,
+        677,
+        1165,
+        721
+      ]
+    },
+    {
+      "text": "quản",
+      "bbox": [
+        701,
+        110,
+        775,
+        156
+      ]
+    },
+    {
+      "text": "bằng",
+      "bbox": [
+        1153,
+        272,
+        1232,
+        320
+      ]
+    },
+    {
+      "text": "công",
+      "bbox": [
+        3,
+        274,
+        79,
+        320
+      ]
+    },
+    {
+      "text": "công",
+      "bbox": [
+        937,
+        274,
+        1015,
+        320
+      ]
+    },
+    {
+      "text": "công",
+      "bbox": [
+        3,
+        310,
+        80,
+        358
+      ]
+    },
+    {
+      "text": "bằng",
+      "bbox": [
+        218,
+        309,
+        298,
+        358
+      ]
+    },
+    {
+      "text": "đóng",
+      "bbox": [
+        188,
+        454,
+        268,
+        502
+      ]
+    },
+    {
+      "text": "Cung",
+      "bbox": [
+        475,
+        458,
+        553,
+        502
+      ]
+    },
+    {
+      "text": "công'",
+      "bbox": [
+        735,
+        456,
+        819,
+        503
+      ]
+    },
+    {
+      "text": "năng",
+      "bbox": [
+        555,
+        492,
+        634,
+        538
+      ]
+    },
+    {
+      "text": "Cung",
+      "bbox": [
+        475,
+        548,
+        553,
+        592
+      ]
+    },
+    {
+      "text": "công",
+      "bbox": [
+        383,
+        583,
+        461,
+        630
+      ]
+    }
+  ]
+}

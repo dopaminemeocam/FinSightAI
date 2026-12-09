@@ -1,0 +1,130 @@
+{
+  "ocr": [
+    {
+      "text": "Charter capital",
+      "bbox": [
+        947,
+        7,
+        1143,
+        37
+      ]
+    },
+    {
+      "text": "Company name Established under",
+      "bbox": [
+        0,
+        39,
+        1143,
+        73
+      ]
+    },
+    {
+      "text": "Business sector",
+      "bbox": [
+        563,
+        39,
+        784,
+        65
+      ]
+    },
+    {
+      "text": "The Pan Group",
+      "bbox": [
+        0,
+        79,
+        208,
+        145
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        211,
+        79,
+        253,
+        85
+      ]
+    },
+    {
+      "text": "2,162,945,800,000",
+      "bbox": [
+        899,
+        79,
+        1143,
+        113
+      ]
+    },
+    {
+      "text": "Consection",
+      "bbox": [
+        50,
+        80,
+        96,
+        85
+      ]
+    },
+    {
+      "text": "viginarizationary",
+      "bbox": [
+        0,
+        519,
+        208,
+        602
+      ]
+    },
+    {
+      "text": "TRONG THỊ THỊ THỊ THUẬN",
+      "bbox": [
+        211,
+        519,
+        879,
+        668
+      ]
+    },
+    {
+      "text": "50,000,000,000",
+      "bbox": [
+        931,
+        519,
+        1143,
+        546
+      ]
+    },
+    {
+      "text": "Fund",
+      "bbox": [
+        0,
+        605,
+        198,
+        633
+      ]
+    },
+    {
+      "text": "Commission",
+      "bbox": [
+        395,
+        639,
+        576,
+        665
+      ]
+    },
+    {
+      "text": "dated.20.5000/mber. 2005.",
+      "bbox": [
+        211,
+        667,
+        576,
+        754
+      ]
+    },
+    {
+      "text": "May 2023.",
+      "bbox": [
+        213,
+        759,
+        368,
+        793
+      ]
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "ocr": [
+    {
+      "text": "Công ty",
+      "bbox": [
+        0,
+        14,
+        123,
+        46
+      ]
+    },
+    {
+      "text": "Địa điểm",
+      "bbox": [
+        712,
+        12,
+        853,
+        46
+      ]
+    },
+    {
+      "text": "Tỷ lệ sở hữu",
+      "bbox": [
+        974,
+        16,
+        1157,
+        48
+      ]
+    },
+    {
+      "text": "Tỷ lê quyền",
+      "bbox": [
+        1179,
+        14,
+        1350,
+        86
+      ]
+    },
+    {
+      "text": "(%)",
+      "bbox": [
+        1083,
+        57,
+        1158,
+        96
+      ]
+    },
+    {
+      "text": "(%)",
+      "bbox": [
+        1274,
+        96,
+        1350,
+        130
+      ]
+    },
+    {
+      "text": "CONTRANSINCTIONALISTICATIONALISTICALLY",
+      "bbox": [
+        0,
+        135,
+        1350,
+        143
+      ]
+    },
+    {
+      "text": "Rong Doi MV12 Private Limited",
+      "bbox": [
+        0,
+        154,
+        407,
+        188
+      ]
+    },
+    {
+      "text": "Singapore",
+      "bbox": [
+        707,
+        158,
+        870,
+        189
+      ]
+    },
+    {
+      "text": "33,00",
+      "bbox": [
+        1056,
+        159,
+        1156,
+        186
+      ]
+    },
+    {
+      "text": "33,00",
+      "bbox": [
+        1250,
+        159,
+        1350,
+        186
+      ]
+    },
+    {
+      "text": "PTSC South East Asia Private Limited",
+      "bbox": [
+        0,
+        215,
+        486,
+        242
+      ]
+    },
+    {
+      "text": "Singapore",
+      "bbox": [
+        706,
+        216,
+        870,
+        248
+      ]
+    },
+    {
+      "text": "51,00",
+      "bbox": [
+        1062,
+        217,
+        1156,
+        244
+      ]
+    },
+    {
+      "text": "50,00",
+      "bbox": [
+        1253,
+        217,
+        1350,
+        247
+      ]
+    },
+    {
+      "text": "PTSC Asia Pacific Private Limited",
+      "bbox": [
+        0,
+        267,
+        438,
+        296
+      ]
+    },
+    {
+      "text": "States",
+      "bbox": [
+        0,
+        263,
+        30,
+        268
+      ]
+    },
+    {
+      "text": "Contractional",
+      "bbox": [
+        308,
+        263,
+        384,
+        269
+      ]
+    },
+    {
+      "text": "Singapore",
+      "bbox": [
+        706,
+        270,
+        871,
+        302
+      ]
+    },
+    {
+      "text": "51,00",
+      "bbox": [
+        1062,
+        271,
+        1157,
+        298
+      ]
+    },
+    {
+      "text": "50,00",
+      "bbox": [
+        1252,
+        271,
+        1350,
+        298
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        1084,
+        299,
+        1127,
+        305
+      ]
+    },
+    {
+      "text": "Malaysia Vietnam Offshore Terminal (Labuan) Limited",
+      "bbox": [
+        0,
+        320,
+        711,
+        354
+      ]
+    },
+    {
+      "text": "Malaysia",
+      "bbox": [
+        712,
+        320,
+        849,
+        359
+      ]
+    },
+    {
+      "text": "49,00",
+      "bbox": [
+        1055,
+        325,
+        1156,
+        352
+      ]
+    },
+    {
+      "text": "50,00",
+      "bbox": [
+        1253,
+        325,
+        1350,
+        352
+      ]
+    },
+    {
+      "text": "Construction",
+      "bbox": [
+        42,
+        357,
+        94,
+        367
+      ]
+    },
+    {
+      "text": "Vietnam Offshore Floating Terminal (Ruby) Limited",
+      "bbox": [
+        0,
+        382,
+        666,
+        417
+      ]
+    },
+    {
+      "text": "Malaysia",
+      "bbox": [
+        706,
+        386,
+        849,
+        418
+      ]
+    },
+    {
+      "text": "60,00",
+      "bbox": [
+        1050,
+        384,
+        1156,
+        416
+      ]
+    },
+    {
+      "text": "50,00",
+      "bbox": [
+        1253,
+        384,
+        1350,
+        417
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        621,
+        412,
+        662,
+        417
+      ]
+    },
+    {
+      "text": "Công ty CP Chế tạo Giàn khoan Dầu khí",
+      "bbox": [
+        0,
+        445,
+        508,
+        479
+      ]
+    },
+    {
+      "text": "Việt Nam",
+      "bbox": [
+        712,
+        448,
+        855,
+        479
+      ]
+    },
+    {
+      "text": "28,75",
+      "bbox": [
+        1058,
+        449,
+        1157,
+        476
+      ]
+    },
+    {
+      "text": "28,75",
+      "bbox": [
+        1257,
+        450,
+        1350,
+        480
+      ]
+    },
+    {
+      "text": "States",
+      "bbox": [
+        776,
+        475,
+        806,
+        481
+      ]
+    }
+  ]
+}

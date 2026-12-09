@@ -1,0 +1,967 @@
+{
+  "ocr": [
+    {
+      "text": "STT",
+      "bbox": [
+        0,
+        8,
+        60,
+        39
+      ]
+    },
+    {
+      "text": "Tên công ty",
+      "bbox": [
+        74,
+        8,
+        232,
+        43
+      ]
+    },
+    {
+      "text": "Tỷ lệ biểu",
+      "bbox": [
+        538,
+        6,
+        668,
+        41
+      ]
+    },
+    {
+      "text": "Tỷ lệ lợi",
+      "bbox": [
+        691,
+        6,
+        809,
+        41
+      ]
+    },
+    {
+      "text": "Trụ sở chính",
+      "bbox": [
+        813,
+        10,
+        981,
+        39
+      ]
+    },
+    {
+      "text": "Ngành nghề",
+      "bbox": [
+        1467,
+        8,
+        1622,
+        43
+      ]
+    },
+    {
+      "text": "quyết (%)",
+      "bbox": [
+        537,
+        34,
+        667,
+        82
+      ]
+    },
+    {
+      "text": "ích (%)",
+      "bbox": [
+        701,
+        45,
+        792,
+        75
+      ]
+    },
+    {
+      "text": "82",
+      "bbox": [
+        8,
+        83,
+        46,
+        110
+      ]
+    },
+    {
+      "text": "Công ty VinES USA",
+      "bbox": [
+        81,
+        79,
+        329,
+        114
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        548,
+        77,
+        662,
+        110
+      ]
+    },
+    {
+      "text": "51,00%",
+      "bbox": [
+        697,
+        77,
+        828,
+        112
+      ]
+    },
+    {
+      "text": "850 New Burton Road, Suite 201, Dover, Delaware",
+      "bbox": [
+        809,
+        75,
+        1450,
+        110
+      ]
+    },
+    {
+      "text": "19904, County of Kent",
+      "bbox": [
+        825,
+        116,
+        1101,
+        144
+      ]
+    },
+    {
+      "text": "sửa chữa",
+      "bbox": [
+        1469,
+        116,
+        1591,
+        144
+      ]
+    },
+    {
+      "text": "Công ty CP Nghiên Cứu Và Sản",
+      "bbox": [
+        81,
+        146,
+        482,
+        181
+      ]
+    },
+    {
+      "text": "82,65%",
+      "bbox": [
+        556,
+        148,
+        654,
+        177
+      ]
+    },
+    {
+      "text": "82,65%",
+      "bbox": [
+        698,
+        456,
+        804,
+        485
+      ]
+    },
+    {
+      "text": "Lô CN1-06B-182 Khu Công nghiệp Công nghệ cao",
+      "bbox": [
+        814,
+        139,
+        1455,
+        183
+      ]
+    },
+    {
+      "text": "83",
+      "bbox": [
+        8,
+        150,
+        46,
+        177
+      ]
+    },
+    {
+      "text": "Xuất Vinsmart",
+      "bbox": [
+        83,
+        183,
+        261,
+        211
+      ]
+    },
+    {
+      "text": "1, Khu Công nghệ cao hòa lạc, xã hạ bằng,",
+      "bbox": [
+        821,
+        181,
+        1380,
+        216
+      ]
+    },
+    {
+      "text": "Huyện Thạch Thât, Thành phố Hà Nội, Việt Nam",
+      "bbox": [
+        823,
+        218,
+        1417,
+        246
+      ]
+    },
+    {
+      "text": "84",
+      "bbox": [
+        6,
+        250,
+        46,
+        276
+      ]
+    },
+    {
+      "text": "Công ty Vinsmart Trading And",
+      "bbox": [
+        83,
+        250,
+        453,
+        279
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        548,
+        246,
+        664,
+        281
+      ]
+    },
+    {
+      "text": "38 Kim Tain Road, #03-07, Singapore",
+      "bbox": [
+        810,
+        246,
+        1289,
+        281
+      ]
+    },
+    {
+      "text": "Dịch vụ tư vấn công nghệ thông tin",
+      "bbox": [
+        1467,
+        246,
+        1897,
+        283
+      ]
+    },
+    {
+      "text": "investment",
+      "bbox": [
+        76,
+        278,
+        224,
+        318
+      ]
+    },
+    {
+      "text": "85",
+      "bbox": [
+        6,
+        317,
+        46,
+        344
+      ]
+    },
+    {
+      "text": "Công ty Vingroup Global",
+      "bbox": [
+        74,
+        309,
+        383,
+        348
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        548,
+        313,
+        664,
+        348
+      ]
+    },
+    {
+      "text": "120 Lower Delta Road, #02-00, Cendex Centre,",
+      "bbox": [
+        807,
+        313,
+        1407,
+        348
+      ]
+    },
+    {
+      "text": "Nhập khẩu phân phôi hàng hóa, hợp tác",
+      "bbox": [
+        1471,
+        317,
+        1969,
+        346
+      ]
+    },
+    {
+      "text": "Singapore",
+      "bbox": [
+        817,
+        347,
+        952,
+        387
+      ]
+    },
+    {
+      "text": "nghiên cứu công nghệ",
+      "bbox": [
+        1465,
+        348,
+        1748,
+        384
+      ]
+    },
+    {
+      "text": "86",
+      "bbox": [
+        6,
+        386,
+        43,
+        413
+      ]
+    },
+    {
+      "text": "Công ty Vingroup Investment",
+      "bbox": [
+        79,
+        380,
+        443,
+        417
+      ]
+    },
+    {
+      "text": "90,15%",
+      "bbox": [
+        550,
+        378,
+        658,
+        419
+      ]
+    },
+    {
+      "text": "120 Lower Delta Road, #02-05, Cendex Centre,",
+      "bbox": [
+        804,
+        382,
+        1407,
+        418
+      ]
+    },
+    {
+      "text": "Nghiên cứu và phát triển thị trường",
+      "bbox": [
+        1465,
+        380,
+        1901,
+        419
+      ]
+    },
+    {
+      "text": "Singapore",
+      "bbox": [
+        817,
+        414,
+        952,
+        454
+      ]
+    },
+    {
+      "text": "Công ty TNHH Sản Xuất Pin",
+      "bbox": [
+        76,
+        447,
+        432,
+        484
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        552,
+        451,
+        662,
+        480
+      ]
+    },
+    {
+      "text": "Nhà xưởng Bumper, thuộc Tổ hợp sản xuất ô tô",
+      "bbox": [
+        807,
+        445,
+        1415,
+        485
+      ]
+    },
+    {
+      "text": "Sản xuất pin và ác quy",
+      "bbox": [
+        1466,
+        443,
+        1748,
+        486
+      ]
+    },
+    {
+      "text": "87",
+      "bbox": [
+        6,
+        453,
+        43,
+        480
+      ]
+    },
+    {
+      "text": "Lithium Vinfast",
+      "bbox": [
+        81,
+        486,
+        265,
+        514
+      ]
+    },
+    {
+      "text": "Vinfast, Khu kinh tế Đình Vũ - Cát Hải, đảo Cát",
+      "bbox": [
+        821,
+        486,
+        1405,
+        514
+      ]
+    },
+    {
+      "text": "Xã Hải, Thị Trấn Cát Hải, Huyện Cát Hải, Thành phố",
+      "bbox": [
+        823,
+        518,
+        1421,
+        547
+      ]
+    },
+    {
+      "text": "Hải Phòng, Việt Nam",
+      "bbox": [
+        821,
+        555,
+        1082,
+        583
+      ]
+    },
+    {
+      "text": "88",
+      "bbox": [
+        6,
+        588,
+        46,
+        614
+      ]
+    },
+    {
+      "text": "Công ty CP Phát Triển Công Nghệ",
+      "bbox": [
+        76,
+        581,
+        509,
+        620
+      ]
+    },
+    {
+      "text": "86,67%",
+      "bbox": [
+        556,
+        586,
+        656,
+        616
+      ]
+    },
+    {
+      "text": "Số 7, Đường Bằng Lăng 1, Khu đô thị Vinhomes",
+      "bbox": [
+        815,
+        581,
+        1419,
+        620
+      ]
+    },
+    {
+      "text": "Nghiên cứu và phát triển thực nghiệm",
+      "bbox": [
+        1467,
+        583,
+        1934,
+        618
+      ]
+    },
+    {
+      "text": "VinTech",
+      "bbox": [
+        76,
+        618,
+        187,
+        653
+      ]
+    },
+    {
+      "text": "Riverside, Phường Việt Hưng, Quận Long Biên,",
+      "bbox": [
+        817,
+        616,
+        1411,
+        653
+      ]
+    },
+    {
+      "text": "khoa học tự nhiên và kỹ thuật",
+      "bbox": [
+        1469,
+        622,
+        1833,
+        651
+      ]
+    },
+    {
+      "text": "Thành phố hà nội, việt nam",
+      "bbox": [
+        823,
+        655,
+        1175,
+        683
+      ]
+    },
+    {
+      "text": "89",
+      "bbox": [
+        6,
+        689,
+        41,
+        716
+      ]
+    },
+    {
+      "text": "Công ty CP Giải Pháp Và Dịch Vụ",
+      "bbox": [
+        76,
+        683,
+        501,
+        720
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        552,
+        687,
+        664,
+        716
+      ]
+    },
+    {
+      "text": "Số 7, Đường Băng Lăng 1, Khu đô thị Vinhomes",
+      "bbox": [
+        807,
+        687,
+        1415,
+        708
+      ]
+    },
+    {
+      "text": "Hoạt động dịch vụ công nghệ thông tin và",
+      "bbox": [
+        1465,
+        683,
+        1980,
+        720
+      ]
+    },
+    {
+      "text": "Công Nghệ Vantix",
+      "bbox": [
+        81,
+        722,
+        310,
+        756
+      ]
+    },
+    {
+      "text": "Riverside, Phường Việt Hưng, Quận Long Biên,",
+      "bbox": [
+        817,
+        718,
+        1409,
+        754
+      ]
+    },
+    {
+      "text": "các dịch vụ khác liên quan đến máy vi tính",
+      "bbox": [
+        1469,
+        724,
+        1936,
+        752
+      ]
+    },
+    {
+      "text": "Thành phố hà nội, việt nam",
+      "bbox": [
+        819,
+        752,
+        1179,
+        787
+      ]
+    },
+    {
+      "text": "90",
+      "bbox": [
+        8,
+        791,
+        43,
+        817
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Dịch Vụ An Ninh",
+      "bbox": [
+        79,
+        787,
+        501,
+        821
+      ]
+    },
+    {
+      "text": "65,00%",
+      "bbox": [
+        693,
+        789,
+        793,
+        817
+      ]
+    },
+    {
+      "text": "Số 7, Đường Băng Lăng 1, Khu đô thị Vinhomes",
+      "bbox": [
+        812,
+        789,
+        1417,
+        815
+      ]
+    },
+    {
+      "text": "Nghiên cứu khoa học và phát triển công",
+      "bbox": [
+        1469,
+        789,
+        1957,
+        817
+      ]
+    },
+    {
+      "text": "Mạng VINCSS",
+      "bbox": [
+        78,
+        819,
+        263,
+        858
+      ]
+    },
+    {
+      "text": "Riverside, Phường Việt Hưng, Quận Long Biên,",
+      "bbox": [
+        817,
+        821,
+        1407,
+        856
+      ]
+    },
+    {
+      "text": "nghệ",
+      "bbox": [
+        1462,
+        821,
+        1534,
+        857
+      ]
+    },
+    {
+      "text": "Thành phố hà nội, việt nam",
+      "bbox": [
+        821,
+        858,
+        1175,
+        886
+      ]
+    },
+    {
+      "text": "91",
+      "bbox": [
+        8,
+        901,
+        41,
+        927
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Sản Xuất Và Kinh",
+      "bbox": [
+        79,
+        894,
+        517,
+        931
+      ]
+    },
+    {
+      "text": "65,00%",
+      "bbox": [
+        556,
+        904,
+        656,
+        932
+      ]
+    },
+    {
+      "text": "Số 7, Đường Băng Lăng 1, Khu đô thị Vinhomes",
+      "bbox": [
+        812,
+        899,
+        1415,
+        926
+      ]
+    },
+    {
+      "text": "Sản xuất phần mềm",
+      "bbox": [
+        1467,
+        895,
+        1717,
+        929
+      ]
+    },
+    {
+      "text": "Doanh Phân Mêm Vinhms",
+      "bbox": [
+        83,
+        935,
+        414,
+        964
+      ]
+    },
+    {
+      "text": "Riverside, Phường Việt Hưng, Quận Long Biên,",
+      "bbox": [
+        817,
+        929,
+        1407,
+        966
+      ]
+    },
+    {
+      "text": "Thành phố hà nội, việt nam",
+      "bbox": [
+        821,
+        968,
+        1175,
+        996
+      ]
+    },
+    {
+      "text": "92",
+      "bbox": [
+        8,
+        1002,
+        43,
+        1027
+      ]
+    },
+    {
+      "text": "Công Ty CP Giải Pháp Công Nghệ",
+      "bbox": [
+        81,
+        1002,
+        509,
+        1031
+      ]
+    },
+    {
+      "text": "80,00%",
+      "bbox": [
+        559,
+        1002,
+        654,
+        1025
+      ]
+    },
+    {
+      "text": "Số 7, Đường Băng Lăng 1, Khu đô thị Vinhomes",
+      "bbox": [
+        814,
+        1000,
+        1415,
+        1028
+      ]
+    },
+    {
+      "text": "Xử lý dữ liệu, cho thuê và các hoạt động",
+      "bbox": [
+        1465,
+        998,
+        1963,
+        1031
+      ]
+    },
+    {
+      "text": "Thông Tin Và Hạ Tầng Truyền Dẫn",
+      "bbox": [
+        79,
+        1033,
+        511,
+        1061
+      ]
+    },
+    {
+      "text": "Riverside, Phường Việt Hưng, Quận Long Biên,",
+      "bbox": [
+        821,
+        1035,
+        1405,
+        1063
+      ]
+    },
+    {
+      "text": "liên quan",
+      "bbox": [
+        1462,
+        1030,
+        1583,
+        1068
+      ]
+    },
+    {
+      "text": "VINITIS",
+      "bbox": [
+        76,
+        1065,
+        180,
+        1100
+      ]
+    },
+    {
+      "text": "Thành phố hà nội, việt nam",
+      "bbox": [
+        821,
+        1067,
+        1173,
+        1096
+      ]
+    },
+    {
+      "text": "82,65%",
+      "bbox": [
+        690,
+        247,
+        796,
+        276
+      ]
+    },
+    {
+      "text": "82,65%",
+      "bbox": [
+        693,
+        315,
+        799,
+        344
+      ]
+    },
+    {
+      "text": "65,00%",
+      "bbox": [
+        694,
+        898,
+        794,
+        926
+      ]
+    },
+    {
+      "text": "65,00%",
+      "bbox": [
+        551,
+        784,
+        651,
+        812
+      ]
+    },
+    {
+      "text": "100,00%",
+      "bbox": [
+        693,
+        684,
+        805,
+        713
+      ]
+    },
+    {
+      "text": "86,67%",
+      "bbox": [
+        695,
+        584,
+        795,
+        614
+      ]
+    },
+    {
+      "text": "82,65%",
+      "bbox": [
+        696,
+        149,
+        802,
+        178
+      ]
+    },
+    {
+      "text": "55,78%",
+      "bbox": [
+        697,
+        999,
+        797,
+        1027
+      ]
+    },
+    {
+      "text": "74,50%",
+      "bbox": [
+        699,
+        385,
+        799,
+        413
+      ]
+    },
+    {
+      "text": "Kinh doanh PIN bao gồm: bán, cho thuê,",
+      "bbox": [
+        1468,
+        82,
+        1977,
+        110
+      ]
+    },
+    {
+      "text": "Sản xuất thiết bị truyền thông",
+      "bbox": [
+        1469,
+        140,
+        1834,
+        182
+      ]
+    }
+  ]
+}

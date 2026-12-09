@@ -1,0 +1,220 @@
+{
+  "ocr": [
+    {
+      "text": "Kỳ trước",
+      "bbox": [
+        889,
+        8,
+        1018,
+        38
+      ]
+    },
+    {
+      "text": "Kỳ trước",
+      "bbox": [
+        1074,
+        8,
+        1197,
+        36
+      ]
+    },
+    {
+      "text": "Kỳ này (Trình bày lại) (Đã trình bày)",
+      "bbox": [
+        614,
+        37,
+        1197,
+        75
+      ]
+    },
+    {
+      "text": "Cổ phiếu",
+      "bbox": [
+        682,
+        76,
+        824,
+        106
+      ]
+    },
+    {
+      "text": "Cổ phiếu",
+      "bbox": [
+        883,
+        76,
+        1023,
+        106
+      ]
+    },
+    {
+      "text": "Cổ phiếu",
+      "bbox": [
+        1051,
+        76,
+        1197,
+        105
+      ]
+    },
+    {
+      "text": "Số cổ phiếu phổ thông đã phát hành đầu kỳ",
+      "bbox": [
+        0,
+        109,
+        519,
+        145
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        714,
+        108,
+        757,
+        113
+      ]
+    },
+    {
+      "text": "5.369.991.748",
+      "bbox": [
+        623,
+        128,
+        812,
+        153
+      ]
+    },
+    {
+      "text": "4.805.750.609 4.805.750.609",
+      "bbox": [
+        827,
+        127,
+        1197,
+        153
+      ]
+    },
+    {
+      "text": "mang sang",
+      "bbox": [
+        0,
+        153,
+        147,
+        175
+      ]
+    },
+    {
+      "text": "Ảnh hưởng của việc chia cổ tức bằng cổ phiếu",
+      "bbox": [
+        0,
+        175,
+        542,
+        209
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        947,
+        175,
+        998,
+        180
+      ]
+    },
+    {
+      "text": "03100000099",
+      "bbox": [
+        776,
+        192,
+        812,
+        197
+      ]
+    },
+    {
+      "text": "564.241.139",
+      "bbox": [
+        848,
+        183,
+        1021,
+        204
+      ]
+    },
+    {
+      "text": "03800000099",
+      "bbox": [
+        1166,
+        192,
+        1197,
+        197
+      ]
+    },
+    {
+      "text": "Số bình quân gia quyền của cổ phiếu phổ thông đế",
+      "bbox": [
+        0,
+        215,
+        614,
+        252
+      ]
+    },
+    {
+      "text": "WHICH THE CHO THE CHO THE THE CHO THE THE THE THE THE THE THE THE MINH THE THE THE MINH THE THE MINH THE THE THE MINH THE THE THE",
+      "bbox": [
+        614,
+        210,
+        1197,
+        215
+      ]
+    },
+    {
+      "text": "5.369.991.748",
+      "bbox": [
+        622,
+        238,
+        815,
+        265
+      ]
+    },
+    {
+      "text": "5.369.991.748 4.805.750.609",
+      "bbox": [
+        826,
+        236,
+        1197,
+        259
+      ]
+    },
+    {
+      "text": "tính lãi cơ bản trên cổ phiếu",
+      "bbox": [
+        0,
+        247,
+        350,
+        281
+      ]
+    },
+    {
+      "text": "03010000000199",
+      "bbox": [
+        647,
+        260,
+        750,
+        265
+      ]
+    },
+    {
+      "text": "CONTRACTIONALISTS",
+      "bbox": [
+        1022,
+        260,
+        1146,
+        265
+      ]
+    },
+    {
+      "text": "CONTRANSIGNATIONALIZATIONS",
+      "bbox": [
+        612,
+        280,
+        1197,
+        286
+      ]
+    }
+  ]
+}

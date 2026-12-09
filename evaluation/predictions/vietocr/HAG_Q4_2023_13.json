@@ -1,0 +1,904 @@
+{
+  "ocr": [
+    {
+      "text": "Các bên liên quan",
+      "bbox": [
+        0,
+        9,
+        256,
+        52
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        120,
+        8,
+        172,
+        13
+      ]
+    },
+    {
+      "text": "Quan hệ",
+      "bbox": [
+        587,
+        14,
+        724,
+        42
+      ]
+    },
+    {
+      "text": "Giao dịch",
+      "bbox": [
+        802,
+        9,
+        951,
+        46
+      ]
+    },
+    {
+      "text": "Consection",
+      "bbox": [
+        807,
+        4,
+        850,
+        12
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        914,
+        2,
+        947,
+        8
+      ]
+    },
+    {
+      "text": "Contransitionalists",
+      "bbox": [
+        981,
+        0,
+        1092,
+        6
+      ]
+    },
+    {
+      "text": "Số tiền",
+      "bbox": [
+        1010,
+        7,
+        1132,
+        38
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        1057,
+        39,
+        1116,
+        46
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Chế biến Thức",
+      "bbox": [
+        0,
+        47,
+        428,
+        120
+      ]
+    },
+    {
+      "text": "Công ty liên quan",
+      "bbox": [
+        475,
+        55,
+        730,
+        94
+      ]
+    },
+    {
+      "text": "B.Mua hàng hóa 1.123.452.743",
+      "bbox": [
+        706,
+        50,
+        1132,
+        121
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        838,
+        46,
+        871,
+        51
+      ]
+    },
+    {
+      "text": "CONTRACTIONAL",
+      "bbox": [
+        78,
+        114,
+        152,
+        119
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        907,
+        115,
+        948,
+        120
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        722,
+        121,
+        770,
+        126
+      ]
+    },
+    {
+      "text": "Lãi dịch vy",
+      "bbox": [
+        775,
+        120,
+        962,
+        182
+      ]
+    },
+    {
+      "text": "Contractional",
+      "bbox": [
+        979,
+        136,
+        1106,
+        148
+      ]
+    },
+    {
+      "text": "30.206.069",
+      "bbox": [
+        962,
+        145,
+        1132,
+        176
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        1085,
+        178,
+        1128,
+        183
+      ]
+    },
+    {
+      "text": "Công Ty Tin HH Dịch vụ Nông",
+      "bbox": [
+        0,
+        190,
+        383,
+        264
+      ]
+    },
+    {
+      "text": "Construction",
+      "bbox": [
+        3,
+        189,
+        57,
+        196
+      ]
+    },
+    {
+      "text": "Construction",
+      "bbox": [
+        114,
+        189,
+        147,
+        194
+      ]
+    },
+    {
+      "text": "Contermine",
+      "bbox": [
+        155,
+        190,
+        189,
+        197
+      ]
+    },
+    {
+      "text": "Công ty liên quan",
+      "bbox": [
+        481,
+        195,
+        723,
+        237
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        656,
+        195,
+        723,
+        202
+      ]
+    },
+    {
+      "text": "\"đàn, trăng học, 490 231:31,200,00 thời đồng thời thời thời thời thời thời thời thời thời thời thành thành thành th thành th thàn",
+      "bbox": [
+        739,
+        189,
+        1132,
+        292
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Lê Me",
+      "bbox": [
+        0,
+        296,
+        328,
+        344
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        906,
+        293,
+        939,
+        298
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        254,
+        302,
+        321,
+        308
+      ]
+    },
+    {
+      "text": "0360000000000",
+      "bbox": [
+        455,
+        302,
+        727,
+        408
+      ]
+    },
+    {
+      "text": "Lãi cho vay 163.254.180",
+      "bbox": [
+        775,
+        303,
+        1132,
+        339
+      ]
+    },
+    {
+      "text": "CONTRACTION",
+      "bbox": [
+        1051,
+        301,
+        1129,
+        308
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        861,
+        339,
+        943,
+        346
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        1020,
+        339,
+        1053,
+        344
+      ]
+    },
+    {
+      "text": "Công ty TNHH MTV Bao bì Linh",
+      "bbox": [
+        0,
+        414,
+        428,
+        484
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        7,
+        408,
+        55,
+        413
+      ]
+    },
+    {
+      "text": "030100000002",
+      "bbox": [
+        137,
+        414,
+        231,
+        420
+      ]
+    },
+    {
+      "text": "Contract",
+      "bbox": [
+        322,
+        408,
+        354,
+        413
+      ]
+    },
+    {
+      "text": "Công ty liên quan",
+      "bbox": [
+        474,
+        413,
+        723,
+        456
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        480,
+        414,
+        539,
+        420
+      ]
+    },
+    {
+      "text": "Mua hàng hóa 53.840.189",
+      "bbox": [
+        741,
+        414,
+        1132,
+        457
+      ]
+    },
+    {
+      "text": "Consection",
+      "bbox": [
+        876,
+        413,
+        910,
+        419
+      ]
+    },
+    {
+      "text": "CONTRACTION",
+      "bbox": [
+        977,
+        413,
+        1063,
+        420
+      ]
+    },
+    {
+      "text": "Contractional",
+      "bbox": [
+        252,
+        451,
+        321,
+        456
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        358,
+        451,
+        391,
+        456
+      ]
+    },
+    {
+      "text": "States",
+      "bbox": [
+        497,
+        456,
+        530,
+        462
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        785,
+        451,
+        840,
+        456
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần XNK Dược Thú y",
+      "bbox": [
+        0,
+        488,
+        460,
+        555
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        283,
+        487,
+        317,
+        492
+      ]
+    },
+    {
+      "text": "Công ty liên quan",
+      "bbox": [
+        471,
+        493,
+        733,
+        536
+      ]
+    },
+    {
+      "text": "Mua hàng hóa",
+      "bbox": [
+        740,
+        494,
+        960,
+        531
+      ]
+    },
+    {
+      "text": "States",
+      "bbox": [
+        743,
+        488,
+        775,
+        493
+      ]
+    },
+    {
+      "text": "26.156.666",
+      "bbox": [
+        956,
+        493,
+        1132,
+        531
+      ]
+    },
+    {
+      "text": "Constructions",
+      "bbox": [
+        1069,
+        488,
+        1132,
+        493
+      ]
+    },
+    {
+      "text": "Contract",
+      "bbox": [
+        125,
+        531,
+        157,
+        536
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        621,
+        531,
+        679,
+        541
+      ]
+    },
+    {
+      "text": "Ông Lê Văn Thạch",
+      "bbox": [
+        0,
+        568,
+        260,
+        613
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        216,
+        566,
+        256,
+        572
+      ]
+    },
+    {
+      "text": "Giám đốc",
+      "bbox": [
+        551,
+        569,
+        730,
+        604
+      ]
+    },
+    {
+      "text": "Lãi cho vay",
+      "bbox": [
+        774,
+        574,
+        962,
+        610
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        785,
+        568,
+        818,
+        573
+      ]
+    },
+    {
+      "text": "Construction",
+      "bbox": [
+        888,
+        573,
+        941,
+        578
+      ]
+    },
+    {
+      "text": "7.009.859",
+      "bbox": [
+        981,
+        569,
+        1132,
+        611
+      ]
+    },
+    {
+      "text": "STATES",
+      "bbox": [
+        1087,
+        572,
+        1131,
+        577
+      ]
+    },
+    {
+      "text": "Công ty con",
+      "bbox": [
+        548,
+        606,
+        727,
+        641
+      ]
+    },
+    {
+      "text": "CONTENDED",
+      "bbox": [
+        598,
+        604,
+        649,
+        609
+      ]
+    },
+    {
+      "text": "CONTENDED",
+      "bbox": [
+        672,
+        604,
+        718,
+        610
+      ]
+    },
+    {
+      "text": "Ông Nguyễn Ngọc Mai",
+      "bbox": [
+        0,
+        642,
+        304,
+        693
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        50,
+        647,
+        82,
+        653
+      ]
+    },
+    {
+      "text": "có Giám đốc",
+      "bbox": [
+        543,
+        648,
+        729,
+        724
+      ]
+    },
+    {
+      "text": "Lãi cho vay",
+      "bbox": [
+        776,
+        653,
+        956,
+        690
+      ]
+    },
+    {
+      "text": "States",
+      "bbox": [
+        839,
+        647,
+        871,
+        652
+      ]
+    },
+    {
+      "text": "6.609.719",
+      "bbox": [
+        973,
+        653,
+        1132,
+        690
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        1074,
+        647,
+        1119,
+        655
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        76,
+        689,
+        141,
+        697
+      ]
+    },
+    {
+      "text": "Ông Trần Quang Dũng",
+      "bbox": [
+        0,
+        728,
+        305,
+        775
+      ]
+    },
+    {
+      "text": "Phó Giám đốc",
+      "bbox": [
+        521,
+        731,
+        729,
+        765
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        539,
+        727,
+        594,
+        732
+      ]
+    },
+    {
+      "text": "Lãi cho vay",
+      "bbox": [
+        784,
+        734,
+        962,
+        773
+      ]
+    },
+    {
+      "text": "CONTRACTIONAL",
+      "bbox": [
+        784,
+        728,
+        877,
+        735
+      ]
+    },
+    {
+      "text": "1.101.620",
+      "bbox": [
+        983,
+        727,
+        1132,
+        770
+      ]
+    },
+    {
+      "text": "Công ty con",
+      "bbox": [
+        540,
+        764,
+        730,
+        799
+      ]
+    },
+    {
+      "text": "Bà Võ Thị Mỹ Hạnh",
+      "bbox": [
+        0,
+        809,
+        266,
+        850
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        84,
+        808,
+        133,
+        815
+      ]
+    },
+    {
+      "text": "Phó Tổng Giám đốc",
+      "bbox": [
+        441,
+        807,
+        730,
+        849
+      ]
+    },
+    {
+      "text": "Mua hàng hóa",
+      "bbox": [
+        738,
+        807,
+        962,
+        850
+      ]
+    },
+    {
+      "text": "103.305",
+      "bbox": [
+        1004,
+        808,
+        1132,
+        840
+      ]
+    },
+    {
+      "text": "Công ty Cổ phần Nông nghiệp",
+      "bbox": [
+        0,
+        858,
+        408,
+        930
+      ]
+    },
+    {
+      "text": "CONTENDED",
+      "bbox": [
+        450,
+        845,
+        514,
+        851
+      ]
+    },
+    {
+      "text": "Contractions",
+      "bbox": [
+        561,
+        855,
+        621,
+        860
+      ]
+    },
+    {
+      "text": "CONTRACTIONS",
+      "bbox": [
+        603,
+        844,
+        686,
+        850
+      ]
+    },
+    {
+      "text": "Contract",
+      "bbox": [
+        685,
+        851,
+        716,
+        856
+      ]
+    },
+    {
+      "text": "Contraction",
+      "bbox": [
+        689,
+        844,
+        722,
+        849
+      ]
+    },
+    {
+      "text": "Bán hàng hóa",
+      "bbox": [
+        749,
+        859,
+        959,
+        899
+      ]
+    },
+    {
+      "text": "Construction",
+      "bbox": [
+        764,
+        856,
+        809,
+        862
+      ]
+    },
+    {
+      "text": "1.091",
+      "bbox": [
+        1037,
+        855,
+        1132,
+        889
+      ]
+    },
+    {
+      "text": "Công ty liên quan",
+      "bbox": [
+        482,
+        862,
+        738,
+        899
+      ]
+    },
+    {
+      "text": "States",
+      "bbox": [
+        1083,
+        889,
+        1132,
+        898
+      ]
+    },
+    {
+      "text": "Contract",
+      "bbox": [
+        548,
+        900,
+        593,
+        909
+      ]
+    }
+  ]
+}

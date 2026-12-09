@@ -1,0 +1,166 @@
+{
+  "ocr": [
+    {
+      "text": "Previous year",
+      "bbox": [
+        968,
+        6,
+        1140,
+        38
+      ]
+    },
+    {
+      "text": "Current year",
+      "bbox": [
+        725,
+        38,
+        881,
+        70
+      ]
+    },
+    {
+      "text": "(restated)",
+      "bbox": [
+        1020,
+        40,
+        1138,
+        69
+      ]
+    },
+    {
+      "text": "Net profit after tax after deduction for setting up",
+      "bbox": [
+        9,
+        99,
+        587,
+        134
+      ]
+    },
+    {
+      "text": "non-shareholder reserves - VND",
+      "bbox": [
+        11,
+        135,
+        414,
+        162
+      ]
+    },
+    {
+      "text": "2,835,023,120,364",
+      "bbox": [
+        646,
+        133,
+        881,
+        163
+      ]
+    },
+    {
+      "text": "2,134,608,899,616",
+      "bbox": [
+        903,
+        135,
+        1134,
+        159
+      ]
+    },
+    {
+      "text": "Adjustment to profit for diluted EPS - VND",
+      "bbox": [
+        11,
+        167,
+        527,
+        200
+      ]
+    },
+    {
+      "text": "Profit after adjustment - VND",
+      "bbox": [
+        11,
+        218,
+        370,
+        245
+      ]
+    },
+    {
+      "text": "2,835,023,120,364",
+      "bbox": [
+        647,
+        218,
+        880,
+        245
+      ]
+    },
+    {
+      "text": "2,134,608,899,616",
+      "bbox": [
+        904,
+        219,
+        1135,
+        243
+      ]
+    },
+    {
+      "text": "Number of ordinary shares for calculation of",
+      "bbox": [
+        10,
+        249,
+        548,
+        278
+      ]
+    },
+    {
+      "text": "diluted EPS (*)",
+      "bbox": [
+        8,
+        275,
+        194,
+        313
+      ]
+    },
+    {
+      "text": "1,935,401,350",
+      "bbox": [
+        701,
+        274,
+        879,
+        307
+      ]
+    },
+    {
+      "text": "1,914,760,497",
+      "bbox": [
+        959,
+        275,
+        1137,
+        306
+      ]
+    },
+    {
+      "text": "Diluted EPS - VND",
+      "bbox": [
+        12,
+        334,
+        248,
+        358
+      ]
+    },
+    {
+      "text": "1,465",
+      "bbox": [
+        805,
+        327,
+        881,
+        360
+      ]
+    },
+    {
+      "text": "1,115",
+      "bbox": [
+        1064,
+        325,
+        1141,
+        358
+      ]
+    }
+  ]
+}

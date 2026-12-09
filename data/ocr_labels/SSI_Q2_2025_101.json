@@ -1,0 +1,463 @@
+{
+  "ocr": [
+    {
+      "text": "Charter capital",
+      "bbox": [
+        964,
+        8,
+        1132,
+        33
+      ]
+    },
+    {
+      "text": "Company name",
+      "bbox": [
+        12,
+        40,
+        198,
+        64
+      ]
+    },
+    {
+      "text": "Established under",
+      "bbox": [
+        226,
+        39,
+        438,
+        63
+      ]
+    },
+    {
+      "text": "Business sector",
+      "bbox": [
+        577,
+        38,
+        764,
+        63
+      ]
+    },
+    {
+      "text": "(VND)",
+      "bbox": [
+        1060,
+        38,
+        1133,
+        64
+      ]
+    },
+    {
+      "text": "The Pan Group",
+      "bbox": [
+        8,
+        79,
+        191,
+        113
+      ]
+    },
+    {
+      "text": "Business Registration No.",
+      "bbox": [
+        226,
+        84,
+        559,
+        111
+      ]
+    },
+    {
+      "text": "Cultivation, farming;",
+      "bbox": [
+        575,
+        81,
+        863,
+        112
+      ]
+    },
+    {
+      "text": "2,162,945,800,000",
+      "bbox": [
+        914,
+        84,
+        1131,
+        109
+      ]
+    },
+    {
+      "text": "(PAN)",
+      "bbox": [
+        10,
+        115,
+        81,
+        141
+      ]
+    },
+    {
+      "text": "0301472704 dated 19",
+      "bbox": [
+        226,
+        115,
+        560,
+        140
+      ]
+    },
+    {
+      "text": "Livestock services; Post-",
+      "bbox": [
+        576,
+        115,
+        864,
+        139
+      ]
+    },
+    {
+      "text": "October 2022 issued by",
+      "bbox": [
+        225,
+        143,
+        559,
+        171
+      ]
+    },
+    {
+      "text": "harvest services;",
+      "bbox": [
+        575,
+        145,
+        866,
+        172
+      ]
+    },
+    {
+      "text": "Long An Department of",
+      "bbox": [
+        226,
+        175,
+        561,
+        200
+      ]
+    },
+    {
+      "text": "Cultivation services",
+      "bbox": [
+        576,
+        176,
+        864,
+        202
+      ]
+    },
+    {
+      "text": "Planning and Investment",
+      "bbox": [
+        227,
+        208,
+        559,
+        232
+      ]
+    },
+    {
+      "text": "activities; House",
+      "bbox": [
+        574,
+        204,
+        867,
+        233
+      ]
+    },
+    {
+      "text": "and subsequent amended",
+      "bbox": [
+        226,
+        238,
+        561,
+        262
+      ]
+    },
+    {
+      "text": "cleaning services;",
+      "bbox": [
+        574,
+        234,
+        866,
+        261
+      ]
+    },
+    {
+      "text": "licenses. At the initial stage,",
+      "bbox": [
+        225,
+        265,
+        562,
+        292
+      ]
+    },
+    {
+      "text": "Investment advisory",
+      "bbox": [
+        570,
+        267,
+        864,
+        292
+      ]
+    },
+    {
+      "text": "the company operated under",
+      "bbox": [
+        224,
+        294,
+        563,
+        324
+      ]
+    },
+    {
+      "text": "services (except for",
+      "bbox": [
+        573,
+        299,
+        865,
+        321
+      ]
+    },
+    {
+      "text": "Business Registration No.",
+      "bbox": [
+        226,
+        325,
+        559,
+        355
+      ]
+    },
+    {
+      "text": "financial advisory);",
+      "bbox": [
+        574,
+        328,
+        864,
+        353
+      ]
+    },
+    {
+      "text": "4103003790 dated 31",
+      "bbox": [
+        225,
+        354,
+        558,
+        383
+      ]
+    },
+    {
+      "text": "Management advisory",
+      "bbox": [
+        575,
+        356,
+        865,
+        385
+      ]
+    },
+    {
+      "text": "August 2005, issued by Ho",
+      "bbox": [
+        226,
+        386,
+        559,
+        413
+      ]
+    },
+    {
+      "text": "services (except for",
+      "bbox": [
+        576,
+        388,
+        864,
+        414
+      ]
+    },
+    {
+      "text": "Chi Minh Department of",
+      "bbox": [
+        227,
+        418,
+        561,
+        440
+      ]
+    },
+    {
+      "text": "finance, economics and",
+      "bbox": [
+        573,
+        414,
+        866,
+        444
+      ]
+    },
+    {
+      "text": "Planning and Investment.",
+      "bbox": [
+        226,
+        448,
+        517,
+        473
+      ]
+    },
+    {
+      "text": "law); Market research",
+      "bbox": [
+        576,
+        446,
+        867,
+        474
+      ]
+    },
+    {
+      "text": "services.",
+      "bbox": [
+        577,
+        481,
+        676,
+        502
+      ]
+    },
+    {
+      "text": "Vietnam",
+      "bbox": [
+        7,
+        515,
+        107,
+        545
+      ]
+    },
+    {
+      "text": "Registration Certificate of",
+      "bbox": [
+        227,
+        518,
+        564,
+        543
+      ]
+    },
+    {
+      "text": "Invest in securities or",
+      "bbox": [
+        575,
+        519,
+        861,
+        544
+      ]
+    },
+    {
+      "text": "50,000,000,000",
+      "bbox": [
+        950,
+        519,
+        1131,
+        543
+      ]
+    },
+    {
+      "text": "Digitalization",
+      "bbox": [
+        10,
+        547,
+        160,
+        576
+      ]
+    },
+    {
+      "text": "Member Fund Foundation",
+      "bbox": [
+        226,
+        547,
+        559,
+        577
+      ]
+    },
+    {
+      "text": "other investment assets",
+      "bbox": [
+        578,
+        550,
+        854,
+        574
+      ]
+    },
+    {
+      "text": "and Healthcare",
+      "bbox": [
+        7,
+        575,
+        188,
+        606
+      ]
+    },
+    {
+      "text": "No. 38/GCN-UBCK issued",
+      "bbox": [
+        225,
+        580,
+        560,
+        603
+      ]
+    },
+    {
+      "text": "Fund",
+      "bbox": [
+        7,
+        608,
+        73,
+        634
+      ]
+    },
+    {
+      "text": "by the Chairman of the State",
+      "bbox": [
+        226,
+        610,
+        558,
+        634
+      ]
+    },
+    {
+      "text": "Securities Commission",
+      "bbox": [
+        225,
+        640,
+        560,
+        667
+      ]
+    },
+    {
+      "text": "dated 29 September 2021",
+      "bbox": [
+        225,
+        670,
+        556,
+        696
+      ]
+    },
+    {
+      "text": "and an amended license No.",
+      "bbox": [
+        225,
+        701,
+        555,
+        724
+      ]
+    },
+    {
+      "text": "53/GCN-UBCK dated 15",
+      "bbox": [
+        225,
+        729,
+        559,
+        758
+      ]
+    },
+    {
+      "text": "May 2023.",
+      "bbox": [
+        224,
+        759,
+        348,
+        787
+      ]
+    }
+  ]
+}
