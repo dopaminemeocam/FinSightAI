@@ -8,14 +8,14 @@ Status legend: **ready** = everything needed is in this repository (plus the dat
 
 | Report table | What | Status | Section |
 |---|---|---|---|
-| 3.1 | OCR quality: CER, WER, Number Accuracy (6 OCR models, 1,000 images) | partial | [1](#1-ocr-comparison-tables-31-32) |
-| 3.2 | OCR bounding boxes (precision, recall, IoU, Merge Error Rate) | ready | [1](#1-ocr-comparison-tables-31-32) |
-| 3.3 | OCR inference time | ready | [1](#1-ocr-comparison-tables-31-32) |
-| 2.4, 3.4, 3.5 | YOLOv10n training and detection results | partial (page images not included) | [2](#2-yolov10n-table-detection-tables-24-34-35) |
+| 3.3 | OCR quality: CER, WER, Number Accuracy (6 OCR models, 1,000 images) | partial | [1](#1-ocr-comparison-tables-33-35) |
+| 3.5 | OCR bounding boxes (precision, recall, IoU, Merge Error Rate) | ready | [1](#1-ocr-comparison-tables-33-35) |
+| 3.4 | OCR inference time | ready | [1](#1-ocr-comparison-tables-33-35) |
+| 2.4, 3.1, 3.2 | YOLOv10n training and detection results | partial (page images not included) | [2](#2-yolov10n-table-detection-tables-24-31-32) |
 | 2.5 | Table Transformer (TATR) structure model | not included | [3](#3-tatr-model-table-25) |
-| 3.6, 3.7 | Table structure + content vs ground truth (TEDS-Struct, TEDS) | partial (images and structure labels not included) | [4](#4-table-structure-teds-tables-36-37) |
-| 3.8 | LLM text correction: baseline vs 3 LLM configurations | ready | [5](#5-llm-text-correction-table-38) |
-| 3.9, demo | Example output and web demo | ready | [6](#6-full-pipeline-and-web-demo) |
+| 3.6-3.9 | Table structure + content vs ground truth (TEDS-Struct, TEDS) | partial (images and structure labels not included) | [4](#4-table-structure-and-content-teds-tables-36-39) |
+| 3.10 | LLM text correction: baseline vs 3 LLM configurations | ready | [5](#5-llm-text-correction-table-310) |
+| 3.11, demo | Example output and web demo | ready | [6](#6-full-pipeline-and-web-demo) |
 
 ## 0. Environment
 
@@ -35,15 +35,15 @@ Main library versions of the pipeline (from `requirements-lock.txt`):
 | Component | Version |
 |---|---|
 | Python (pipeline) | 3.10 |
-| surya-ocr / transformers / torch | 0.17.1 / 4.49.0 / 2.7.0 + CUDA 12.8 |
+| surya-ocr / transformers / torch | 0.17.1 / 4.56.1 / 2.7.0 + CUDA 12.8 |
 | paddlepaddle / paddleocr / paddlex | 3.0.0 / 3.4.1 / 3.4.3 |
 | ultralytics (inference) | 8.4.32 |
 | table-transformer | 1.0.6 |
 | easyocr / vietocr | 1.7.2 / 0.3.13 |
 | YOLO training (Colab) | Python 3.12, PyTorch 2.10 + CUDA 12.8, Ultralytics 8.1.34 (THU-MIG/yolov10 fork), Tesla T4 |
 
-The OCR model comparison (Tables 3.1-3.3) was run by three team members on their own machines, each running some of
-the models; the outputs were then scored with the same scripts and the same ground truth. Inference times in Table 3.3
+The OCR model comparison (Tables 3.3-3.5) was run by three team members on their own machines, each running some of
+the models; the outputs were then scored with the same scripts and the same ground truth. Inference times in Table 3.4
 therefore come from different machines. To run the comparison on one machine, install the extra packages in
 `requirements-eval.txt` (OCR engines used only by `evaluation/ocr/run_models/` and the scoring scripts) on top of the
 pipeline environment. The Tesseract engine itself is a separate program, not a pip package.
@@ -63,10 +63,10 @@ py -3.10 tools/download_data.py yolo_weights    # or one entry by name
 |---|---|---|
 | `models/best_model.pt` (YOLOv10n, ~5.7 MB) | step 4 | `data_sources.json` entry `yolo_weights` |
 | `data/yolo_labels/` (YOLO labels of 3,595 pages: 0 = company, 1 = report, 2 = table) | YOLO training (section 2) | in this repository |
-| `data/ocr_labels/` (OCR ground truth of the 1,000 evaluation images: text + bbox per line) | Tables 3.1-3.2 | in this repository |
+| `data/ocr_labels/` (OCR ground truth of the 1,000 evaluation images: text + bbox per line) | Tables 3.3, 3.5 | in this repository |
 
 Both datasets are released under CC BY 4.0 (`data/LICENSE.md`).
-| `models/tatr_structure.pth` (Table Transformer structure checkpoint) | step 5 | not included (section 3) |
+| `models/model_39_VietFinTab.pth` (Table Transformer structure checkpoint) | step 5 | not included (section 3) |
 
 For maintainers, when publishing a file:
 1. upload it (Hugging Face / Zenodo for data and weights, never into this git repository);
@@ -74,7 +74,7 @@ For maintainers, when publishing a file:
 3. fill `sha256` with `py -3.10 tools/download_data.py --hash <entry>` run on the uploaded file, and set `license`;
 4. never write access tokens or private share links into `data_sources.json`: the file is public.
 
-## 1. OCR comparison (Tables 3.1, 3.2)
+## 1. OCR comparison (Tables 3.3-3.5)
 
 `evaluation/ocr/evaluate_ocr.py` computes, for one OCR model, the averages over all images of:
 overall CER / WER (text + numbers), Number Accuracy, and CER / WER with the digits removed.
@@ -99,7 +99,7 @@ py -3.10 evaluation/ocr/run_models/paddleocr_vl_recognize.py  --input <images> -
 `paddleocr_recognize_gpu.py` uses the `PP-OCRv5_server_rec` recognition model on GPU. VietOCR only recognises
 cropped lines, so its script first finds text lines with OpenCV (adaptive threshold + horizontal dilation +
 contours). Every script except `paddleocr_recognize.py` prints the average / total / fastest / slowest time per image
-(Table 3.3). The VietOCR script needs `pip install vietocr`, which is not in
+(Table 3.4). The VietOCR script needs `pip install vietocr`, which is not in
 `requirements.txt`.
 
 The outputs used for the report are in `evaluation/predictions/` (Tesseract, EasyOCR, VietOCR). To check a
@@ -125,20 +125,20 @@ alignment of the worst files (`--show-alignment`). Both give the same values, ex
 truth has no text (`evaluate_ocr.py` counts CER = 1 there, jiwer counts every inserted character).
 The outputs of Tesseract, EasyOCR and VietOCR are in `evaluation/predictions/`.
 
-How the metrics are computed (needed to read Table 3.1 correctly):
+How the metrics are computed (needed to read Table 3.3 correctly):
 - boxes are sorted top-to-bottom, left-to-right (lines grouped within 10 px), their texts are joined with spaces,
   and CER/WER are computed on the joined page text, then averaged over pages;
 - Number Accuracy compares the n-th number of the ground truth with the n-th number of the prediction
   (thousand-separator dots removed), so one missed or extra number shifts every following comparison.
 
-Table 3.2 uses the same two folders:
+Table 3.5 uses the same two folders:
 
 ```bash
 py -3.10 evaluation/ocr/evaluate_bbox.py --gt data/ocr_labels --pred results/pred/surya --model Surya --out results/ocr
 ```
 
 It writes `results/ocr/<model>_bbox_evaluation.json` with micro averages (over all boxes) and macro averages
-(over images) of precision, recall and mean IoU, plus mAP and Merge Error Rate. Table 3.2 reports the **micro**
+(over images) of precision, recall and mean IoU, plus mAP and Merge Error Rate. Table 3.5 reports the **micro**
 averages (`micro_precision`, `micro_recall`, `micro_iou_mean`, `merge_error_rate`); the file of the reported Surya
 run is `evaluation/reported_results/surya_bbox_evaluation.json`. Notes:
 - a predicted box is a true positive when its IoU with a not-yet-matched ground-truth box is >= 0.5 (greedy);
@@ -148,7 +148,7 @@ run is `evaluation/reported_results/surya_bbox_evaluation.json`. Notes:
   function of recall, not a separate measure of quality, so the report shows precision instead;
 - Merge Error Rate = share of predicted boxes that overlap (IoU > 0.1) two or more ground-truth boxes.
 
-## 2. YOLOv10n table detection (Tables 2.4, 3.4, 3.5)
+## 2. YOLOv10n table detection (Tables 2.4, 3.1, 3.2)
 
 The labels are in `data/yolo_labels/` (one `.txt` per page, YOLO format); the page images are not included in this
 repository. Build `ALL.zip` (`ALL/images/` + `ALL/label/`) and put it in Google Drive as described in
@@ -159,18 +159,18 @@ Colab (GPU runtime). The notebook:
 3. keeps only classes 0, 1, 2 (`company`, `report`, `table`);
 4. installs the YOLOv10 fork (`pip install git+https://github.com/THU-MIG/yolov10.git`) and the `yolov10n.pt` weights;
 5. trains 50 epochs, batch 16, image size 640 (cell "train");
-6. evaluates on the validation set (Table 3.4, first row) and on the test set (Table 3.4 second row, Table 3.5).
+6. evaluates on the validation set (Table 3.1, first row) and on the test set (Table 3.1 second row, Table 3.2).
 
 The resulting `best_model.pt` is the file used by step 4 (`models/best_model.pt`). The notebook keeps the
 outputs of the run reported in the paper (training log, metrics, plots).
 
 ## 3. TATR model (Table 2.5)
 
-Step 5 uses a Table Transformer (TATR) structure checkpoint at `models/tatr_structure.pth` (or the path set in
+Step 5 uses a Table Transformer (TATR) structure checkpoint at `models/model_39_VietFinTab.pth` (or the path set in
 `TABLE_STRUCT_MODEL_PATH`). It is not included in this repository; any Table Transformer structure checkpoint
 loadable by the `table-transformer` package can be used.
 
-## 4. Table structure (TEDS, Tables 3.6, 3.7)
+## 4. Table structure and content (TEDS, Tables 3.6-3.9)
 
 The validation images are already cropped to one table each, so step 4 (YOLO) is skipped.
 
@@ -178,18 +178,19 @@ The validation images are already cropped to one table each, so step 4 (YOLO) is
 # 0) data: table images in validation\validation\images, structure labels in validation\validation\labels
 #    (not included in this repository)
 # 1) run OCR + structure + matching on the validation crops
-py -3.10 tools/run_pipeline_on_validation.py --val-images validation\validation\images --out validation_predictions
+#    --score-thresh 0.3 = TATR threshold of the reported runs (the pipeline itself uses 0.5)
+py -3.10 tools/run_pipeline_on_validation.py --val-images validation\validation\images --out validation_predictions --score-thresh 0.3
 # 2) compare with the ground-truth structure labels
 py -3.10 tools/teds_eval.py --pred validation_predictions --gt validation\validation\labels --out teds_report.json --worst 15
-# Surya-only configuration (Table 3.6), reusing the Surya OCR of step 1)
-py -3.10 tools/run_pipeline_on_validation.py --val-images validation\validation\images --out pred_surya --ocr surya ^
+# Surya-only configuration (Table 3.8), reusing the Surya OCR of step 1)
+py -3.10 tools/run_pipeline_on_validation.py --val-images validation\validation\images --out pred_surya --ocr surya --score-thresh 0.3 ^
     --surya-ocr-dir validation_predictions\_ocr
 py -3.10 tools/teds_eval.py --pred pred_surya --gt validation\validation\labels --out teds_surya.json
 ```
 
 `teds_report.json` contains `avg_teds_struct`, `avg_teds` and per-table values (cells in ground truth / prediction).
 The reported runs are in `evaluation/reported_results/`: `teds_hybrid.json` (default pipeline) and, for the comparison
-of OCR sources in Table 3.6, `teds_surya_only.json` and `teds_ppocrv5_only.json`. `run_pipeline_on_validation.py`
+of OCR sources in Table 3.8, `teds_surya_only.json` and `teds_ppocrv5_only.json`. `run_pipeline_on_validation.py`
 runs the Hybrid OCR configuration by default and the Surya-only configuration with `--ocr surya`.
 TEDS is computed with the project's own implementation on top of the `apted` package.
 
@@ -197,14 +198,36 @@ The three reported files were produced **before** the current version of steps 3
 - step 3 keeps short Surya numbers (fewer than 4 digits) that no PaddleOCR box overlaps, instead of always
   dropping them, and no longer rewrites the format of Surya fallback numbers;
 - step 6 keeps numbers as printed (negatives in parentheses, separators unchanged) instead of converting
-  `(1.234)` to `-1.234`, so cell text can match the ground truth.
+  `(1.234)` to `-1.234`, so cell text can match the ground truth;
+- the reported runs used a TATR confidence threshold of 0.3; `main.py` and the web demo use 0.5
+  (`TABLE_STRUCT_SCORE_THRESH` in `config/settings.py`, also the default of step 5). The commands above pass
+  `--score-thresh 0.3` to match the reported setting. Results at 0.5 have not been measured.
 
 Running the commands above with the current code therefore gives different values from the reported files.
+
+### Re-running the three OCR configurations at one or more TATR thresholds
+
+`tools/run_teds_ocr_comparison.py` runs the OCR once (Surya, PP-OCRv5 numbers, Hybrid merge, PP-OCRv5 full text),
+then, for each threshold, runs TATR once and matches the same structure with each OCR source, so TEDS-Struct is
+identical across the three configurations of one threshold and only TEDS changes.
+
+```bash
+py -3.10 tools/run_teds_ocr_comparison.py --val-images validation\validation\images ^
+    --gt validation\validation\labels --out teds_rerun --score-thresh 0.3 0.5
+```
+
+Output: `teds_rerun/thresh_0.3/` and `teds_rerun/thresh_0.5/`, each with `reports/teds_surya.json`,
+`teds_paddle.json`, `teds_hybrid.json`; a summary table is printed at the end and stored in
+`teds_rerun/run_summary.json`. Running both thresholds with the same code separates the effect of the threshold from
+the later changes to steps 3 and 6 listed above. `run_pipeline_on_validation.py` also accepts `--score-thresh`.
+
+The threshold is an inference setting of TATR (rows, columns and spanning cells below it are discarded before the
+cell grid is built). It is not a parameter of TEDS, and it is unrelated to the IoU 0.5 of the YOLO mAP@0.5.
 
 The same Surya-only configuration is available in the full pipeline: `py -3.10 main.py --ocr surya` (or
 `OCR_MODE = "surya"` in `config/settings.py`). The default stays `hybrid`.
 
-## 5. LLM text correction (Table 3.8)
+## 5. LLM text correction (Table 3.10)
 
 Needs a Groq API key: `set GROQ_API_KEY=...` (PowerShell: `$env:GROQ_API_KEY="..."`). The models are defined in
 `config/llm_models.json`; `qwen-text` and `qwen-vision` are the same model (`qwen/qwen3.8-27b`), the second one also
@@ -218,7 +241,7 @@ py -3.10 steps/step8_postprocess.py --cells pipeline_output\06_matched_cells ^
     --out pipeline_output\08_postprocess --models gpt-oss-120b qwen-text qwen-vision
 ```
 
-`pipeline_output/08_postprocess/report.md` is Table 3.8 (one column per model, plus "before LLM"); the reported run
+`pipeline_output/08_postprocess/report.md` is Table 3.10 (one column per model, plus "before LLM"); the reported run
 is `evaluation/reported_results/step8_llm_report.md`.
 LLM answers are cached in `_llm_cache/`; delete it to call the models again. With `temperature = 0` the answers
 are usually, but not always, identical between runs.
@@ -233,8 +256,10 @@ py -3.10 webapp/app.py                    # web demo at http://127.0.0.1:5000
 
 Steps 10-11 (number clean-up and accounting identity checks) are optional and off by default; see `README_FLOW.md`.
 
-## Missing (to be added by the team)
+## Files not in this repository and related notes
 
-- An option in `tools/run_pipeline_on_validation.py` for the PP-OCRv5-only configuration of Table 3.6 (how it was run
-  in the reported results is still to be confirmed).
-- Download URLs, checksums and licences in `tools/data_sources.json` for the files the team publishes (section 0).
+- YOLOv10n weights (`models/best_model.pt`) and the TATR checkpoint (`models/model_39_VietFinTab.pth`): shared inside
+  the team; `tools/data_sources.json` lists the YOLO weights with their SHA-256 but no public URL.
+- The 1,000 validation table images and their cell-level labels: `validation.rar` (Test Set) submitted with the reports.
+- The PP-OCRv5-only configuration of Table 3.8 (full PP-OCRv5 text, same TATR structure) is run by
+  `tools/run_teds_ocr_comparison.py`.

@@ -13,9 +13,10 @@ Raw outputs of the runs whose numbers are quoted in the report, kept so the tabl
 | `step8_llm_report.md` | `steps/step8_postprocess.py` (6 pages, 17 tables) | 3.8 |
 
 The three `teds_*.json` files come from the pipeline before the step 3 / step 6 changes described in
-`REPRODUCE.md`, section 4; they are kept as the record of the reported run.
+`REPRODUCE.md`, section 4; they are kept as the record of the reported run. Before the change described there, step 5
+defaulted to a TATR confidence threshold of 0.3 when the caller passed none (see `REPRODUCE.md`, section 4).
 
-Table 3.2 uses the **micro** averages of `evaluate_bbox.py` (computed over all boxes):
+Table 3.5 uses the **micro** averages of `evaluate_bbox.py` (computed over all boxes):
 `micro_precision`, `micro_recall`, `micro_iou_mean`, `merge_error_rate`.
 The `mAP_percent` field is not used: with no per-box confidence it is a step function of recall
 (see `REPRODUCE.md`, section 1).

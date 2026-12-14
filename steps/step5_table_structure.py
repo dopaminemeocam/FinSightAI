@@ -19,6 +19,11 @@ from utils.common import (
     print_step_banner, print_summary, setup_logger,
 )
 
+try:  # single source of truth for the confidence threshold (config/settings.py)
+    from config.settings import TABLE_STRUCT_SCORE_THRESH as DEFAULT_SCORE_THRESH
+except Exception:
+    DEFAULT_SCORE_THRESH = 0.5
+
 MAX_ROWS = 60          # more rows than this -> invalid structure
 MAX_COLS = 40          # more columns than this -> invalid structure
 MIN_ROWS = 1
@@ -211,7 +216,7 @@ def run(
     output_dir:   Path,
     model_path:   Path,
     device:       str   = "cpu",
-    score_thresh: float = 0.3,
+    score_thresh: float = DEFAULT_SCORE_THRESH,
     skip_existing: bool = True,
     log_path:     Path | None = None,
 ) -> dict:

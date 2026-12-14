@@ -1,6 +1,6 @@
 """
 evaluate_ocr.py - CER / WER / Number Accuracy of one OCR model against the 1,000-image OCR ground truth
-(Table 3.1 of the report). The metric code below is the original evaluation script, unchanged; only the
+(Table 3.3 of the report). The metric code below is the original evaluation script, unchanged; only the
 command-line arguments and the output folder were added.
 
     python evaluation/ocr/evaluate_ocr.py --gt <gt_json_folder> --pred <model_json_folder> --model Surya

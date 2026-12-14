@@ -1,6 +1,6 @@
 """
 evaluate_bbox.py - bounding-box quality of one OCR model against the 1,000-image OCR ground truth
-(Table 3.2 of the report): mAP, precision, recall, mean IoU, Merge Error Rate.
+(Table 3.5 of the report): mAP, precision, recall, mean IoU, Merge Error Rate.
 The metric code below is the original evaluation script, unchanged; only the command-line arguments and the
 output folder were added.
 

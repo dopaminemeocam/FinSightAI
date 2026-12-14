@@ -71,7 +71,7 @@ YOLO_DEVICE      = "cpu"    # "0" = GPU 0, "cpu" = CPU
 #  🏗️  TABLE STRUCTURE RECOGNITION
 # ─────────────────────────────────────────────────────────────
 
-TABLE_STRUCT_MODEL_PATH = ROOT / "models" / "tatr_structure.pth"
+TABLE_STRUCT_MODEL_PATH = ROOT / "models" / "model_39_VietFinTab.pth"
 TABLE_STRUCT_DEVICE     = "cpu"    # "cpu" or "cuda"
 TABLE_STRUCT_SCORE_THRESH = 0.5
 

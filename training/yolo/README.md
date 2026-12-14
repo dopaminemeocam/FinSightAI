@@ -1,7 +1,7 @@
 # YOLOv10n training (step 4 model)
 
 `YOLOv10_training.ipynb` is the Google Colab notebook that trained `models/best_model.pt`.
-Its saved outputs are those of the run reported in the paper (Tables 2.4, 3.4, 3.5).
+Its saved outputs are those of the run reported in the paper (Tables 2.4, 3.1, 3.2).
 
 1. The labels are in `data/yolo_labels/` (3,595 YOLO `.txt` files, classes 0 = company, 1 = report, 2 = table;
    `classes.txt` also lists two unused names, and the notebook keeps classes 0-2 only). The page images are not

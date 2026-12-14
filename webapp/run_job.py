@@ -51,7 +51,7 @@ def main() -> None:
     S.SKIP_EXISTING = False
     S.YOLO_MODEL_PATH = resolve_model(S.YOLO_MODEL_PATH, "YOLO_MODEL_PATH", "best_model.pt", "YOLO model")
     S.TABLE_STRUCT_MODEL_PATH = resolve_model(S.TABLE_STRUCT_MODEL_PATH, "TABLE_STRUCT_MODEL_PATH",
-                                              "tatr_structure.pth", "table structure model")
+                                              "model_39_VietFinTab.pth", "table structure model")
     S.OUTPUT_BASE_DIR.mkdir(parents=True, exist_ok=True)
 
     import main as pipeline_main  # import AFTER overriding the settings

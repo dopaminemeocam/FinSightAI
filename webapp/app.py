@@ -383,8 +383,8 @@ def _record_stats(timeline: dict[str, float], job: dict) -> None:
 
 def _friendly_error(tail: list[str], rc: int) -> str:
     text = "\n".join(tail[-12:])
-    if "tatr_structure" in text or "TABLE_STRUCT" in text:
-        hint = "Table structure model (models/tatr_structure.pth) not found. "
+    if "VietFinTab" in text or "TABLE_STRUCT" in text:
+        hint = "Table structure model (models/model_39_VietFinTab.pth) not found. "
     elif "No module named" in text:
         hint = "A Python package is missing (see the last log lines). "
     else:

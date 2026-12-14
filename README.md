@@ -43,11 +43,11 @@ pipeline_full/
 ├── data/ocr_labels/       ← OCR ground truth of the 1,000 evaluation images (text + bbox per line)
 ├── data/yolo_labels/      ← YOLO layout labels of 3,595 pages (0 = company, 1 = report, 2 = table)
 ├── data/LICENSE.md        ← data licence (CC BY 4.0)
-├── models/                 ← model weights (best_model.pt, tatr_structure.pth) - not in git
+├── models/                 ← model weights (best_model.pt, model_39_VietFinTab.pth) - not in git
 ├── training/yolo/          ← Colab notebook that trained best_model.pt
 ├── evaluation/
-│   ├── ocr/                ← evaluate_ocr.py / evaluate_ocr_jiwer.py (CER / WER / Number Accuracy, Table 3.1),
-│                             evaluate_bbox.py (precision / recall / IoU / Merge Error Rate, Table 3.2),
+│   ├── ocr/                ← evaluate_ocr.py / evaluate_ocr_jiwer.py (CER / WER / Number Accuracy, Table 3.3),
+│                             evaluate_bbox.py (precision / recall / IoU / Merge Error Rate, Table 3.5),
 │                             run_models/ (one script per OCR model -> JSON for the two scripts)
 │   ├── predictions/        ← OCR outputs of Tesseract, EasyOCR and VietOCR on the 1,000 images
 │   └── reported_results/   ← raw result files behind the numbers in the report
@@ -80,8 +80,8 @@ py -3.10 tools/download_data.py --all
 ```
 
 `tools/data_sources.json` says where each file goes and its checksum.
-The Table Transformer checkpoint for step 5 is not included: use any Table Transformer structure checkpoint and
-put it at `models/tatr_structure.pth`.
+The Table Transformer checkpoint for step 5 (`model_39_VietFinTab.pth`, fine-tuned on VietFinTab) is not included:
+it is shared separately; put it at `models/model_39_VietFinTab.pth`.
 
 The datasets (`data/ocr_labels/` and `data/yolo_labels/`) are released under **CC BY 4.0**
 (see `data/LICENSE.md`).
@@ -94,7 +94,7 @@ Edit `config/settings.py` (defaults are relative to the project folder `ROOT`; p
 INPUT_DIR               = ROOT / "pipeline_input"                     # input images
 OUTPUT_BASE_DIR         = ROOT / "pipeline_output"                    # outputs
 YOLO_MODEL_PATH         = ROOT / "models" / "best_model.pt"
-TABLE_STRUCT_MODEL_PATH = ROOT / "models" / "tatr_structure.pth"
+TABLE_STRUCT_MODEL_PATH = ROOT / "models" / "model_39_VietFinTab.pth"
 ```
 
 ## Run

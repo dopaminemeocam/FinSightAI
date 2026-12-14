@@ -12,7 +12,7 @@ Notes:
 - the images are already table crops -> step 4 (YOLO) is skipped; steps 1, 2, 3 (OCR) and step 5 (structure)
   run directly on them (they are the "crops_dir" step5.run() expects).
 - --ocr hybrid (default): steps 1, 2, 3 as in the pipeline. --ocr surya: only step 1, the Surya lines go straight to
-  step 6 (Surya-only configuration of Table 3.6).
+  step 6 (Surya-only configuration of Table 3.8).
 - --surya-ocr-dir: reuse the step 1 output of an earlier run (Surya takes ~2.5 h on the 1,000 images).
 - step 6 does NOT call step6_match.run() (it pairs "..._table_00" files with YOLO detections, which do not exist
   here); it calls _build_cells() + _match() directly with offset (0, 0).
@@ -32,6 +32,7 @@ from config.settings import (
     PADDLE_LANG,
     TABLE_STRUCT_MODEL_PATH,
     TABLE_STRUCT_DEVICE,
+    TABLE_STRUCT_SCORE_THRESH,
 )
 from utils.common import load_json, save_json
 
@@ -44,12 +45,17 @@ def main():
                     help="hybrid = Surya + PP-OCRv5 numbers (steps 1-3, default); surya = Surya only (step 1)")
     ap.add_argument("--surya-ocr-dir", type=Path, default=None,
                     help="existing step 1 output (<image>.json) to reuse instead of running Surya again")
+    ap.add_argument("--score-thresh", type=float, default=TABLE_STRUCT_SCORE_THRESH,
+                    help="TATR confidence threshold used at inference (default: TABLE_STRUCT_SCORE_THRESH "
+                         "in config/settings.py, the value main.py uses). The reported runs used 0.3.")
     args = ap.parse_args()
 
     ocr_dir = args.surya_ocr_dir or (args.out / "_ocr")
     paddle_dir = args.out / "_paddle"
     merged_dir = args.out / "_merged"
-    struct_dir = args.out / "_structure"
+    # one structure folder per threshold: step 5 skips files that already exist, so a shared folder would
+    # silently reuse the structure of another threshold
+    struct_dir = args.out / f"_structure_t{args.score_thresh:g}"
     final_dir = args.out
     for d in (args.out / "_ocr", paddle_dir, merged_dir, struct_dir, final_dir):
         d.mkdir(parents=True, exist_ok=True)
@@ -74,12 +80,13 @@ def main():
         print("Steps 2-3 skipped (--ocr surya): Surya lines go straight to step 6")
         text_dir = ocr_dir
 
-    print("Step 5: Table structure ...")
+    print(f"Step 5: Table structure (TATR threshold {args.score_thresh:g}) ...")
     step5_table_structure.run(
         crops_dir=args.val_images,
         output_dir=struct_dir,
         model_path=TABLE_STRUCT_MODEL_PATH,
         device=TABLE_STRUCT_DEVICE,
+        score_thresh=args.score_thresh,
     )
 
     print("Step 6: Match (_build_cells + _match directly, offset=0) ...")

@@ -1,6 +1,6 @@
 # OCR outputs on the 1,000 evaluation images
 
-One JSON per image, `{"ocr": [{"text": "...", "bbox": [x1, y1, x2, y2]}, ...]}`, as produced for Tables 3.1-3.3.
+One JSON per image, `{"ocr": [{"text": "...", "bbox": [x1, y1, x2, y2]}, ...]}`, as produced for Tables 3.3-3.5.
 Score them against the ground truth with `evaluation/ocr/evaluate_ocr.py` (or `evaluate_ocr_jiwer.py`) and
 `evaluation/ocr/evaluate_bbox.py`.
 
