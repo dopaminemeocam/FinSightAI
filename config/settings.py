@@ -32,7 +32,7 @@ USE_FLOAT16 = True     # float16 saves VRAM and is faster
 # "hybrid" (default): Surya for text + PP-OCRv5 for numbers (steps 1, 2, 3).
 #     Chosen because, in the OCR comparison, Surya was best on text and PP-OCRv5 best on numbers.
 # "surya": Surya only (step 1); steps 2-3 are skipped and step 6 reads the Surya lines directly.
-#     On the 1,000 table images of the evaluation set this mode scored a HIGHER table TEDS than hybrid (0.916 vs 0.872).
+#     On the 1,000 table images of the evaluation set this mode scored a HIGHER table TEDS than hybrid (0.926 vs 0.892).
 # Can be overridden per run with:  main.py --ocr surya
 OCR_MODE = "hybrid"
 

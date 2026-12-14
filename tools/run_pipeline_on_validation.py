@@ -47,7 +47,7 @@ def main():
                     help="existing step 1 output (<image>.json) to reuse instead of running Surya again")
     ap.add_argument("--score-thresh", type=float, default=TABLE_STRUCT_SCORE_THRESH,
                     help="TATR confidence threshold used at inference (default: TABLE_STRUCT_SCORE_THRESH "
-                         "in config/settings.py, the value main.py uses). The reported runs used 0.3.")
+                         "in config/settings.py, the value main.py uses).")
     args = ap.parse_args()
 
     ocr_dir = args.surya_ocr_dir or (args.out / "_ocr")

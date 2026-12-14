@@ -116,7 +116,7 @@ and PP-OCRv5 on numbers.
 
 `--ocr surya` (or `OCR_MODE = "surya"` in `config/settings.py`) runs **Surya only**: steps 2-3 are skipped and
 step 6 reads `01_surya_ocr/` directly. On the 1,000 table images of the evaluation set this mode scored a *higher* table TEDS than
-hybrid (0.916 vs 0.872), so it is kept as an option; see the report for the analysis. The web demo accepts the same
+hybrid (0.926 vs 0.892), so it is kept as an option; see the report for the analysis. The web demo accepts the same
 switch: `python webapp/run_job.py --job-dir <job> --ocr surya`.
 
 ## Output

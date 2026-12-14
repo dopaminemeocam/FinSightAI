@@ -172,57 +172,40 @@ loadable by the `table-transformer` package can be used.
 
 ## 4. Table structure and content (TEDS, Tables 3.6-3.9)
 
-The validation images are already cropped to one table each, so step 4 (YOLO) is skipped.
+The validation images are already cropped to one table each, so step 4 (YOLO) is skipped. The reported numbers come
+from `tools/run_teds_ocr_comparison.py`: it runs the OCR once (Surya, PP-OCRv5 numbers, Hybrid merge, PP-OCRv5 full
+text), runs TATR once at the pipeline threshold (`TABLE_STRUCT_SCORE_THRESH = 0.5`), matches the same structure
+with each OCR source and scores the three configurations against the ground truth.
 
 ```bash
-# 0) data: table images in validation\validation\images, structure labels in validation\validation\labels
-#    (not included in this repository)
-# 1) run OCR + structure + matching on the validation crops
-#    --score-thresh 0.3 = TATR threshold of the reported runs (the pipeline itself uses 0.5)
-py -3.10 tools/run_pipeline_on_validation.py --val-images validation\validation\images --out validation_predictions --score-thresh 0.3
-# 2) compare with the ground-truth structure labels
-py -3.10 tools/teds_eval.py --pred validation_predictions --gt validation\validation\labels --out teds_report.json --worst 15
-# Surya-only configuration (Table 3.8), reusing the Surya OCR of step 1)
-py -3.10 tools/run_pipeline_on_validation.py --val-images validation\validation\images --out pred_surya --ocr surya --score-thresh 0.3 ^
-    --surya-ocr-dir validation_predictions\_ocr
-py -3.10 tools/teds_eval.py --pred pred_surya --gt validation\validation\labels --out teds_surya.json
-```
-
-`teds_report.json` contains `avg_teds_struct`, `avg_teds` and per-table values (cells in ground truth / prediction).
-The reported runs are in `evaluation/reported_results/`: `teds_hybrid.json` (default pipeline) and, for the comparison
-of OCR sources in Table 3.8, `teds_surya_only.json` and `teds_ppocrv5_only.json`. `run_pipeline_on_validation.py`
-runs the Hybrid OCR configuration by default and the Surya-only configuration with `--ocr surya`.
-TEDS is computed with the project's own implementation on top of the `apted` package.
-
-The three reported files were produced **before** the current version of steps 3 and 6. Since then:
-- step 3 keeps short Surya numbers (fewer than 4 digits) that no PaddleOCR box overlaps, instead of always
-  dropping them, and no longer rewrites the format of Surya fallback numbers;
-- step 6 keeps numbers as printed (negatives in parentheses, separators unchanged) instead of converting
-  `(1.234)` to `-1.234`, so cell text can match the ground truth;
-- the reported runs used a TATR confidence threshold of 0.3; `main.py` and the web demo use 0.5
-  (`TABLE_STRUCT_SCORE_THRESH` in `config/settings.py`, also the default of step 5). The commands above pass
-  `--score-thresh 0.3` to match the reported setting. Results at 0.5 have not been measured.
-
-Running the commands above with the current code therefore gives different values from the reported files.
-
-### Re-running the three OCR configurations at one or more TATR thresholds
-
-`tools/run_teds_ocr_comparison.py` runs the OCR once (Surya, PP-OCRv5 numbers, Hybrid merge, PP-OCRv5 full text),
-then, for each threshold, runs TATR once and matches the same structure with each OCR source, so TEDS-Struct is
-identical across the three configurations of one threshold and only TEDS changes.
-
-```bash
+# data: table images in validation\validation\images, cell labels in validation\validation\labels
+#       (validation.rar, not included in this repository)
 py -3.10 tools/run_teds_ocr_comparison.py --val-images validation\validation\images ^
-    --gt validation\validation\labels --out teds_rerun --score-thresh 0.3 0.5
+    --gt validation\validation\labels --out teds_ocr_comparison
 ```
 
-Output: `teds_rerun/thresh_0.3/` and `teds_rerun/thresh_0.5/`, each with `reports/teds_surya.json`,
-`teds_paddle.json`, `teds_hybrid.json`; a summary table is printed at the end and stored in
-`teds_rerun/run_summary.json`. Running both thresholds with the same code separates the effect of the threshold from
-the later changes to steps 3 and 6 listed above. `run_pipeline_on_validation.py` also accepts `--score-thresh`.
+Output: `teds_ocr_comparison/thresh_0.5/reports/teds_surya.json`, `teds_paddle.json` and `teds_hybrid.json`
+(`avg_teds_struct`, `avg_teds` and per-table values, cells in ground truth / prediction), and a summary table printed
+at the end. Because the structure is shared, TEDS-Struct is identical in the three configurations.
+
+The reported runs are in `evaluation/reported_results/`: `teds_hybrid.json` (default pipeline),
+`teds_surya_only.json` and `teds_ppocrv5_only.json` (comparison of OCR sources in Table 3.8). They were produced with
+the code in this repository at threshold 0.5. TEDS is computed with the project's own implementation on top of the
+`apted` package.
+
+`tools/run_pipeline_on_validation.py` runs one configuration at a time (Hybrid OCR by default, Surya only with
+`--ocr surya`) and is scored with `tools/teds_eval.py`:
+
+```bash
+py -3.10 tools/run_pipeline_on_validation.py --val-images validation\validation\images --out validation_predictions
+py -3.10 tools/teds_eval.py --pred validation_predictions --gt validation\validation\labels --out teds_report.json --worst 15
+```
 
 The threshold is an inference setting of TATR (rows, columns and spanning cells below it are discarded before the
 cell grid is built). It is not a parameter of TEDS, and it is unrelated to the IoU 0.5 of the YOLO mAP@0.5.
+`run_teds_ocr_comparison.py --score-thresh 0.3 0.4 0.5` runs several thresholds in one go (OCR is shared; one
+`thresh_<t>/` folder per threshold), and `tools/check_structure_threshold.py <structure folder>` reads which
+threshold a finished run used from the scores stored by step 5.
 
 The same Surya-only configuration is available in the full pipeline: `py -3.10 main.py --ocr surya` (or
 `OCR_MODE = "surya"` in `config/settings.py`). The default stays `hybrid`.

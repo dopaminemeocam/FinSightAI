@@ -1,7 +1,7 @@
 {
   "summary": {
     "avg_teds_struct": 0.9646415000000002,
-    "avg_teds": 0.871713300000001,
+    "avg_teds": 0.8917418,
     "n_evaluated": 1000,
     "n_missing_pred": 0
   },
@@ -38,7 +38,7 @@
     {
       "file": "EVF_CN_2023_48.json",
       "teds_struct": 1.0,
-      "teds": 0.9048,
+      "teds": 0.9838,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
@@ -52,14 +52,14 @@
     {
       "file": "EVF_CN_2023_58.json",
       "teds_struct": 1.0,
-      "teds": 0.8792,
+      "teds": 0.8812,
       "n_cells_gt": 9,
       "n_cells_pred": 9
     },
     {
       "file": "EVF_CN_2023_72.json",
       "teds_struct": 0.75,
-      "teds": 0.6056,
+      "teds": 0.6293,
       "n_cells_gt": 132,
       "n_cells_pred": 99
     },
@@ -73,7 +73,7 @@
     {
       "file": "EVF_CN_2024_21.json",
       "teds_struct": 0.8294,
-      "teds": 0.7369,
+      "teds": 0.7499,
       "n_cells_gt": 54,
       "n_cells_pred": 61
     },
@@ -87,35 +87,35 @@
     {
       "file": "EVF_CN_2024_27.json",
       "teds_struct": 1.0,
-      "teds": 0.8148,
+      "teds": 0.9118,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "EVF_CN_2024_31.json",
       "teds_struct": 0.9634,
-      "teds": 0.9164,
+      "teds": 0.9158,
       "n_cells_gt": 30,
       "n_cells_pred": 29
     },
     {
       "file": "EVF_CN_2024_36.json",
       "teds_struct": 0.9537,
-      "teds": 0.8248,
+      "teds": 0.8724,
       "n_cells_gt": 39,
       "n_cells_pred": 39
     },
     {
       "file": "EVF_CN_2024_51.json",
       "teds_struct": 1.0,
-      "teds": 0.8132,
+      "teds": 0.9638,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "EVF_CN_2024_52.json",
       "teds_struct": 0.7986,
-      "teds": 0.6844,
+      "teds": 0.6899,
       "n_cells_gt": 51,
       "n_cells_pred": 50
     },
@@ -129,14 +129,14 @@
     {
       "file": "EVF_Q1_2023_2.json",
       "teds_struct": 1.0,
-      "teds": 0.95,
+      "teds": 1.0,
       "n_cells_gt": 14,
       "n_cells_pred": 14
     },
     {
       "file": "EVF_Q1_2023_3.json",
       "teds_struct": 1.0,
-      "teds": 0.9409,
+      "teds": 0.9694,
       "n_cells_gt": 14,
       "n_cells_pred": 14
     },
@@ -157,21 +157,21 @@
     {
       "file": "EVF_Q1_2024_1.json",
       "teds_struct": 0.9286,
-      "teds": 0.8515,
+      "teds": 0.8991,
       "n_cells_gt": 15,
       "n_cells_pred": 14
     },
     {
       "file": "EVF_Q1_2024_17.json",
       "teds_struct": 0.9516,
-      "teds": 0.7261,
+      "teds": 0.7778,
       "n_cells_gt": 25,
       "n_cells_pred": 24
     },
     {
       "file": "EVF_Q1_2024_26.json",
       "teds_struct": 1.0,
-      "teds": 0.9303,
+      "teds": 0.9844,
       "n_cells_gt": 14,
       "n_cells_pred": 14
     },
@@ -185,21 +185,21 @@
     {
       "file": "EVF_Q1_2024_38.json",
       "teds_struct": 1.0,
-      "teds": 0.9,
+      "teds": 0.9293,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "EVF_Q1_2024_41.json",
       "teds_struct": 1.0,
-      "teds": 0.7922,
+      "teds": 0.9613,
       "n_cells_gt": 35,
       "n_cells_pred": 35
     },
     {
       "file": "EVF_Q1_2024_54.json",
       "teds_struct": 1.0,
-      "teds": 0.9161,
+      "teds": 0.9106,
       "n_cells_gt": 17,
       "n_cells_pred": 17
     },
@@ -220,14 +220,14 @@
     {
       "file": "EVF_Q1_2025_19.json",
       "teds_struct": 1.0,
-      "teds": 0.751,
+      "teds": 0.8407,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "EVF_Q1_2025_36.json",
       "teds_struct": 0.9167,
-      "teds": 0.8665,
+      "teds": 0.8686,
       "n_cells_gt": 35,
       "n_cells_pred": 32
     },
@@ -241,7 +241,7 @@
     {
       "file": "EVF_Q1_2025_40.json",
       "teds_struct": 1.0,
-      "teds": 0.9168,
+      "teds": 0.9353,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
@@ -255,7 +255,7 @@
     {
       "file": "EVF_Q1_2025_68.json",
       "teds_struct": 0.802,
-      "teds": 0.6398,
+      "teds": 0.6459,
       "n_cells_gt": 221,
       "n_cells_pred": 177
     },
@@ -290,7 +290,7 @@
     {
       "file": "EVF_Q2_2023_48.json",
       "teds_struct": 1.0,
-      "teds": 0.8896,
+      "teds": 0.9309,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
@@ -325,35 +325,35 @@
     {
       "file": "EVF_Q2_2024_10.json",
       "teds_struct": 1.0,
-      "teds": 0.9025,
+      "teds": 0.9104,
       "n_cells_gt": 46,
       "n_cells_pred": 46
     },
     {
       "file": "EVF_Q2_2024_18.json",
       "teds_struct": 0.9224,
-      "teds": 0.8274,
+      "teds": 0.8553,
       "n_cells_gt": 42,
       "n_cells_pred": 42
     },
     {
       "file": "EVF_Q2_2024_46.json",
       "teds_struct": 1.0,
-      "teds": 0.8622,
+      "teds": 0.9167,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "EVF_Q2_2024_48.json",
       "teds_struct": 1.0,
-      "teds": 0.88,
+      "teds": 0.949,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "EVF_Q2_2024_51.json",
       "teds_struct": 1.0,
-      "teds": 0.8529,
+      "teds": 0.9545,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
@@ -367,14 +367,14 @@
     {
       "file": "EVF_Q2_2024_70.json",
       "teds_struct": 0.844,
-      "teds": 0.7518,
+      "teds": 0.7585,
       "n_cells_gt": 211,
       "n_cells_pred": 179
     },
     {
       "file": "EVF_Q2_2025_1.json",
       "teds_struct": 1.0,
-      "teds": 0.9034,
+      "teds": 0.9664,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
@@ -388,21 +388,21 @@
     {
       "file": "EVF_Q2_2025_37.json",
       "teds_struct": 0.8604,
-      "teds": 0.6365,
+      "teds": 0.6649,
       "n_cells_gt": 100,
       "n_cells_pred": 96
     },
     {
       "file": "EVF_Q2_2025_40.json",
       "teds_struct": 1.0,
-      "teds": 0.8569,
+      "teds": 0.9343,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "EVF_Q2_2025_49.json",
       "teds_struct": 1.0,
-      "teds": 0.9451,
+      "teds": 0.9945,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
@@ -416,49 +416,49 @@
     {
       "file": "EVF_Q2_2025_82.json",
       "teds_struct": 0.9313,
-      "teds": 0.6892,
+      "teds": 0.8029,
       "n_cells_gt": 104,
       "n_cells_pred": 98
     },
     {
       "file": "EVF_Q3_2023_17.json",
       "teds_struct": 1.0,
-      "teds": 0.9079,
+      "teds": 0.9679,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "EVF_Q3_2023_20.json",
       "teds_struct": 1.0,
-      "teds": 0.8137,
+      "teds": 0.9983,
       "n_cells_gt": 14,
       "n_cells_pred": 14
     },
     {
       "file": "EVF_Q3_2023_25.json",
       "teds_struct": 0.9712,
-      "teds": 0.906,
+      "teds": 0.9169,
       "n_cells_gt": 38,
       "n_cells_pred": 37
     },
     {
       "file": "EVF_Q3_2023_3.json",
       "teds_struct": 1.0,
-      "teds": 0.9285,
+      "teds": 0.9807,
       "n_cells_gt": 14,
       "n_cells_pred": 14
     },
     {
       "file": "EVF_Q3_2023_48.json",
       "teds_struct": 1.0,
-      "teds": 0.8604,
+      "teds": 0.9227,
       "n_cells_gt": 11,
       "n_cells_pred": 11
     },
     {
       "file": "EVF_Q3_2023_67.json",
       "teds_struct": 0.9061,
-      "teds": 0.8533,
+      "teds": 0.8602,
       "n_cells_gt": 190,
       "n_cells_pred": 175
     },
@@ -472,7 +472,7 @@
     {
       "file": "EVF_Q3_2024_20.json",
       "teds_struct": 1.0,
-      "teds": 0.9435,
+      "teds": 0.9651,
       "n_cells_gt": 14,
       "n_cells_pred": 14
     },
@@ -486,112 +486,112 @@
     {
       "file": "EVF_Q3_2024_32.json",
       "teds_struct": 0.9427,
-      "teds": 0.6866,
+      "teds": 0.7555,
       "n_cells_gt": 108,
       "n_cells_pred": 107
     },
     {
       "file": "EVF_Q3_2024_43.json",
       "teds_struct": 1.0,
-      "teds": 0.8732,
+      "teds": 0.9797,
       "n_cells_gt": 32,
       "n_cells_pred": 32
     },
     {
       "file": "EVF_Q4_2023_0.json",
       "teds_struct": 0.8011,
-      "teds": 0.5388,
+      "teds": 0.59,
       "n_cells_gt": 150,
       "n_cells_pred": 120
     },
     {
       "file": "EVF_Q4_2023_2.json",
       "teds_struct": 1.0,
-      "teds": 0.8678,
+      "teds": 0.9366,
       "n_cells_gt": 14,
       "n_cells_pred": 14
     },
     {
       "file": "EVF_Q4_2023_5.json",
       "teds_struct": 1.0,
-      "teds": 0.9262,
+      "teds": 0.9464,
       "n_cells_gt": 11,
       "n_cells_pred": 11
     },
     {
       "file": "EVF_Q4_2023_52.json",
       "teds_struct": 0.9615,
-      "teds": 0.8468,
+      "teds": 0.9135,
       "n_cells_gt": 31,
       "n_cells_pred": 30
     },
     {
       "file": "EVF_Q4_2023_58.json",
       "teds_struct": 1.0,
-      "teds": 0.9498,
+      "teds": 0.9684,
       "n_cells_gt": 17,
       "n_cells_pred": 17
     },
     {
       "file": "EVF_Q4_2023_68.json",
       "teds_struct": 0.8857,
-      "teds": 0.7653,
+      "teds": 0.7995,
       "n_cells_gt": 199,
       "n_cells_pred": 178
     },
     {
       "file": "EVF_Q4_2023_72.json",
       "teds_struct": 1.0,
-      "teds": 0.8898,
+      "teds": 0.9565,
       "n_cells_gt": 9,
       "n_cells_pred": 9
     },
     {
       "file": "EVF_Q4_2024_14.json",
       "teds_struct": 1.0,
-      "teds": 0.9102,
+      "teds": 0.9632,
       "n_cells_gt": 14,
       "n_cells_pred": 14
     },
     {
       "file": "EVF_Q4_2024_19.json",
       "teds_struct": 1.0,
-      "teds": 0.8138,
+      "teds": 0.9129,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "EVF_Q4_2024_43.json",
       "teds_struct": 0.8571,
-      "teds": 0.7947,
+      "teds": 0.7928,
       "n_cells_gt": 20,
       "n_cells_pred": 17
     },
     {
       "file": "EVF_Q4_2024_46.json",
       "teds_struct": 1.0,
-      "teds": 0.9385,
+      "teds": 0.95,
       "n_cells_gt": 14,
       "n_cells_pred": 14
     },
     {
       "file": "EVF_Q4_2024_47.json",
       "teds_struct": 1.0,
-      "teds": 0.9435,
+      "teds": 0.9872,
       "n_cells_gt": 17,
       "n_cells_pred": 17
     },
     {
       "file": "EVF_Q4_2024_64.json",
       "teds_struct": 0.9712,
-      "teds": 0.9262,
+      "teds": 0.907,
       "n_cells_gt": 38,
       "n_cells_pred": 37
     },
     {
       "file": "EVF_Q4_2024_72.json",
       "teds_struct": 0.9083,
-      "teds": 0.6973,
+      "teds": 0.7814,
       "n_cells_gt": 156,
       "n_cells_pred": 145
     },
@@ -605,14 +605,14 @@
     {
       "file": "FPT_CN_2023_11.json",
       "teds_struct": 0.8246,
-      "teds": 0.6206,
+      "teds": 0.7392,
       "n_cells_gt": 141,
       "n_cells_pred": 116
     },
     {
       "file": "FPT_CN_2023_16.json",
       "teds_struct": 1.0,
-      "teds": 0.9416,
+      "teds": 0.9459,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
@@ -626,42 +626,42 @@
     {
       "file": "FPT_CN_2023_26.json",
       "teds_struct": 1.0,
-      "teds": 0.9219,
+      "teds": 0.9203,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "FPT_CN_2023_37.json",
       "teds_struct": 1.0,
-      "teds": 0.9388,
+      "teds": 0.9502,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "FPT_CN_2023_5.json",
       "teds_struct": 1.0,
-      "teds": 0.9738,
+      "teds": 0.9761,
       "n_cells_gt": 22,
       "n_cells_pred": 22
     },
     {
       "file": "FPT_CN_2023_51.json",
       "teds_struct": 0.9866,
-      "teds": 0.941,
+      "teds": 0.9663,
       "n_cells_gt": 98,
       "n_cells_pred": 97
     },
     {
       "file": "FPT_CN_2023_69.json",
       "teds_struct": 0.8362,
-      "teds": 0.6504,
+      "teds": 0.7219,
       "n_cells_gt": 202,
       "n_cells_pred": 169
     },
     {
       "file": "FPT_CN_2023_73.json",
       "teds_struct": 0.8545,
-      "teds": 0.6863,
+      "teds": 0.7882,
       "n_cells_gt": 136,
       "n_cells_pred": 116
     },
@@ -682,21 +682,21 @@
     {
       "file": "FPT_CN_2024_37.json",
       "teds_struct": 0.9769,
-      "teds": 0.6944,
+      "teds": 0.8369,
       "n_cells_gt": 107,
       "n_cells_pred": 105
     },
     {
       "file": "FPT_CN_2024_42.json",
       "teds_struct": 1.0,
-      "teds": 0.9298,
+      "teds": 0.9362,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "FPT_CN_2024_43.json",
       "teds_struct": 1.0,
-      "teds": 0.8411,
+      "teds": 0.8433,
       "n_cells_gt": 26,
       "n_cells_pred": 26
     },
@@ -710,14 +710,14 @@
     {
       "file": "FPT_Q1_2023_9.json",
       "teds_struct": 1.0,
-      "teds": 0.9236,
+      "teds": 0.928,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "FPT_Q1_2024_16.json",
       "teds_struct": 0.9259,
-      "teds": 0.8139,
+      "teds": 0.8182,
       "n_cells_gt": 120,
       "n_cells_pred": 111
     },
@@ -731,21 +731,21 @@
     {
       "file": "FPT_Q1_2024_18.json",
       "teds_struct": 0.9028,
-      "teds": 0.7666,
+      "teds": 0.7641,
       "n_cells_gt": 24,
       "n_cells_pred": 26
     },
     {
       "file": "FPT_Q1_2024_2.json",
       "teds_struct": 0.8896,
-      "teds": 0.7768,
+      "teds": 0.7734,
       "n_cells_gt": 135,
       "n_cells_pred": 120
     },
     {
       "file": "FPT_Q1_2024_21.json",
       "teds_struct": 1.0,
-      "teds": 0.9533,
+      "teds": 0.958,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
@@ -759,21 +759,21 @@
     {
       "file": "FPT_Q1_2024_38.json",
       "teds_struct": 0.8242,
-      "teds": 0.7152,
+      "teds": 0.7284,
       "n_cells_gt": 226,
       "n_cells_pred": 186
     },
     {
       "file": "FPT_Q1_2024_42.json",
       "teds_struct": 0.8308,
-      "teds": 0.7073,
+      "teds": 0.7046,
       "n_cells_gt": 105,
       "n_cells_pred": 88
     },
     {
       "file": "FPT_Q1_2024_43.json",
       "teds_struct": 0.8629,
-      "teds": 0.8103,
+      "teds": 0.7773,
       "n_cells_gt": 45,
       "n_cells_pred": 47
     },
@@ -787,7 +787,7 @@
     {
       "file": "FPT_Q1_2025_12.json",
       "teds_struct": 1.0,
-      "teds": 0.9441,
+      "teds": 0.9434,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
@@ -808,63 +808,63 @@
     {
       "file": "FPT_Q1_2025_36.json",
       "teds_struct": 0.8866,
-      "teds": 0.7896,
+      "teds": 0.8196,
       "n_cells_gt": 210,
       "n_cells_pred": 186
     },
     {
       "file": "FPT_Q1_2025_4.json",
       "teds_struct": 1.0,
-      "teds": 0.8966,
+      "teds": 0.9078,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "FPT_Q1_2025_48.json",
       "teds_struct": 0.9345,
-      "teds": 0.8598,
+      "teds": 0.8686,
       "n_cells_gt": 126,
       "n_cells_pred": 118
     },
     {
       "file": "FPT_Q1_2025_8.json",
       "teds_struct": 0.858,
-      "teds": 0.7619,
+      "teds": 0.7546,
       "n_cells_gt": 140,
       "n_cells_pred": 120
     },
     {
       "file": "FPT_Q2_2023_15.json",
       "teds_struct": 0.9388,
-      "teds": 0.8593,
+      "teds": 0.8585,
       "n_cells_gt": 36,
       "n_cells_pred": 34
     },
     {
       "file": "FPT_Q2_2023_18.json",
       "teds_struct": 1.0,
-      "teds": 0.9423,
+      "teds": 0.9397,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
     {
       "file": "FPT_Q2_2023_3.json",
       "teds_struct": 1.0,
-      "teds": 0.9467,
+      "teds": 0.9524,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "FPT_Q2_2023_33.json",
       "teds_struct": 1.0,
-      "teds": 0.9414,
+      "teds": 0.9553,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "FPT_Q2_2023_49.json",
       "teds_struct": 0.8432,
-      "teds": 0.703,
+      "teds": 0.7538,
       "n_cells_gt": 194,
       "n_cells_pred": 165
     },
@@ -878,49 +878,49 @@
     {
       "file": "FPT_Q2_2024_36.json",
       "teds_struct": 0.807,
-      "teds": 0.6118,
+      "teds": 0.7139,
       "n_cells_gt": 141,
       "n_cells_pred": 114
     },
     {
       "file": "FPT_Q2_2024_51.json",
       "teds_struct": 1.0,
-      "teds": 0.9118,
+      "teds": 0.9197,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "FPT_Q2_2024_6.json",
       "teds_struct": 1.0,
-      "teds": 0.9406,
+      "teds": 0.9408,
       "n_cells_gt": 22,
       "n_cells_pred": 22
     },
     {
       "file": "FPT_Q2_2024_66.json",
       "teds_struct": 1.0,
-      "teds": 0.8165,
+      "teds": 0.9339,
       "n_cells_gt": 61,
       "n_cells_pred": 61
     },
     {
       "file": "FPT_Q2_2024_68.json",
       "teds_struct": 1.0,
-      "teds": 0.9391,
+      "teds": 0.9365,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "FPT_Q2_2025_1.json",
       "teds_struct": 1.0,
-      "teds": 0.7286,
+      "teds": 0.8736,
       "n_cells_gt": 106,
       "n_cells_pred": 106
     },
     {
       "file": "FPT_Q2_2025_31.json",
       "teds_struct": 1.0,
-      "teds": 0.8945,
+      "teds": 0.8988,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
@@ -934,14 +934,14 @@
     {
       "file": "FPT_Q2_2025_64.json",
       "teds_struct": 0.7786,
-      "teds": 0.6056,
+      "teds": 0.6757,
       "n_cells_gt": 239,
       "n_cells_pred": 186
     },
     {
       "file": "FPT_Q2_2025_66.json",
       "teds_struct": 0.8846,
-      "teds": 0.667,
+      "teds": 0.7507,
       "n_cells_gt": 114,
       "n_cells_pred": 104
     },
@@ -969,21 +969,21 @@
     {
       "file": "FPT_Q3_2023_20.json",
       "teds_struct": 1.0,
-      "teds": 0.9698,
+      "teds": 0.9812,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "FPT_Q3_2023_41.json",
       "teds_struct": 0.9583,
-      "teds": 0.6529,
+      "teds": 0.749,
       "n_cells_gt": 156,
       "n_cells_pred": 150
     },
     {
       "file": "FPT_Q3_2023_50.json",
       "teds_struct": 0.9764,
-      "teds": 0.9014,
+      "teds": 0.9085,
       "n_cells_gt": 108,
       "n_cells_pred": 106
     },
@@ -997,14 +997,14 @@
     {
       "file": "FPT_Q3_2024_42.json",
       "teds_struct": 0.8333,
-      "teds": 0.7409,
+      "teds": 0.7314,
       "n_cells_gt": 109,
       "n_cells_pred": 91
     },
     {
       "file": "FPT_Q4_2023_1.json",
       "teds_struct": 1.0,
-      "teds": 0.715,
+      "teds": 0.8353,
       "n_cells_gt": 105,
       "n_cells_pred": 105
     },
@@ -1018,35 +1018,35 @@
     {
       "file": "FPT_Q4_2023_45.json",
       "teds_struct": 0.9125,
-      "teds": 0.8498,
+      "teds": 0.8699,
       "n_cells_gt": 105,
       "n_cells_pred": 96
     },
     {
       "file": "FPT_Q4_2024_32.json",
       "teds_struct": 0.9035,
-      "teds": 0.8087,
+      "teds": 0.797,
       "n_cells_gt": 42,
       "n_cells_pred": 40
     },
     {
       "file": "FPT_Q4_2024_50.json",
       "teds_struct": 0.9142,
-      "teds": 0.8504,
+      "teds": 0.8584,
       "n_cells_gt": 114,
       "n_cells_pred": 105
     },
     {
       "file": "HAG_CN_2023_11.json",
       "teds_struct": 0.9667,
-      "teds": 0.915,
+      "teds": 0.9372,
       "n_cells_gt": 33,
       "n_cells_pred": 32
     },
     {
       "file": "HAG_CN_2023_13.json",
       "teds_struct": 0.7765,
-      "teds": 0.6943,
+      "teds": 0.706,
       "n_cells_gt": 200,
       "n_cells_pred": 153
     },
@@ -1067,21 +1067,21 @@
     {
       "file": "HAG_CN_2023_39.json",
       "teds_struct": 1.0,
-      "teds": 0.9469,
+      "teds": 0.9493,
       "n_cells_gt": 39,
       "n_cells_pred": 39
     },
     {
       "file": "HAG_CN_2024_43.json",
       "teds_struct": 1.0,
-      "teds": 0.972,
+      "teds": 0.9759,
       "n_cells_gt": 39,
       "n_cells_pred": 39
     },
     {
       "file": "HAG_Q1_2023_19.json",
       "teds_struct": 0.9077,
-      "teds": 0.7396,
+      "teds": 0.7457,
       "n_cells_gt": 53,
       "n_cells_pred": 49
     },
@@ -1102,7 +1102,7 @@
     {
       "file": "HAG_Q1_2024_23.json",
       "teds_struct": 0.8286,
-      "teds": 0.7277,
+      "teds": 0.7398,
       "n_cells_gt": 80,
       "n_cells_pred": 83
     },
@@ -1123,7 +1123,7 @@
     {
       "file": "HAG_Q2_2023_29.json",
       "teds_struct": 0.8709,
-      "teds": 0.8219,
+      "teds": 0.8284,
       "n_cells_gt": 125,
       "n_cells_pred": 109
     },
@@ -1137,7 +1137,7 @@
     {
       "file": "HAG_Q2_2024_14.json",
       "teds_struct": 1.0,
-      "teds": 0.895,
+      "teds": 0.9004,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
@@ -1151,77 +1151,77 @@
     {
       "file": "HAG_Q2_2025_13.json",
       "teds_struct": 0.871,
-      "teds": 0.7259,
+      "teds": 0.7368,
       "n_cells_gt": 69,
       "n_cells_pred": 64
     },
     {
       "file": "HAG_Q2_2025_2.json",
       "teds_struct": 1.0,
-      "teds": 0.8891,
+      "teds": 0.8902,
       "n_cells_gt": 50,
       "n_cells_pred": 50
     },
     {
       "file": "HAG_Q2_2025_22.json",
       "teds_struct": 0.9568,
-      "teds": 0.9198,
+      "teds": 0.9288,
       "n_cells_gt": 115,
       "n_cells_pred": 110
     },
     {
       "file": "HAG_Q2_2025_23.json",
       "teds_struct": 0.9568,
-      "teds": 0.9278,
+      "teds": 0.9359,
       "n_cells_gt": 115,
       "n_cells_pred": 110
     },
     {
       "file": "HAG_Q2_2025_27.json",
       "teds_struct": 1.0,
-      "teds": 0.7764,
+      "teds": 0.8406,
       "n_cells_gt": 45,
       "n_cells_pred": 45
     },
     {
       "file": "HAG_Q2_2025_30.json",
       "teds_struct": 1.0,
-      "teds": 0.9712,
+      "teds": 0.9754,
       "n_cells_gt": 39,
       "n_cells_pred": 39
     },
     {
       "file": "HAG_Q2_2025_33.json",
       "teds_struct": 1.0,
-      "teds": 0.9038,
+      "teds": 0.9125,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "HAG_Q3_2023_13.json",
       "teds_struct": 1.0,
-      "teds": 0.8802,
+      "teds": 0.8891,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "HAG_Q3_2023_26.json",
       "teds_struct": 0.8,
-      "teds": 0.7007,
+      "teds": 0.7142,
       "n_cells_gt": 168,
       "n_cells_pred": 134
     },
     {
       "file": "HAG_Q3_2024_23.json",
       "teds_struct": 1.0,
-      "teds": 0.9493,
+      "teds": 0.9736,
       "n_cells_gt": 119,
       "n_cells_pred": 119
     },
     {
       "file": "HAG_Q3_2025_1.json",
       "teds_struct": 0.6617,
-      "teds": 0.459,
+      "teds": 0.4655,
       "n_cells_gt": 195,
       "n_cells_pred": 129
     },
@@ -1235,42 +1235,42 @@
     {
       "file": "HAG_Q4_2023_3.json",
       "teds_struct": 1.0,
-      "teds": 0.9052,
+      "teds": 0.9565,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "HAG_Q4_2024_12.json",
       "teds_struct": 0.6617,
-      "teds": 0.4238,
+      "teds": 0.4528,
       "n_cells_gt": 195,
       "n_cells_pred": 129
     },
     {
       "file": "HAG_Q4_2024_21.json",
       "teds_struct": 1.0,
-      "teds": 0.8582,
+      "teds": 0.8971,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "HAG_Q4_2024_24.json",
       "teds_struct": 1.0,
-      "teds": 0.8484,
+      "teds": 0.9258,
       "n_cells_gt": 119,
       "n_cells_pred": 119
     },
     {
       "file": "HAG_Q4_2024_32.json",
       "teds_struct": 0.9379,
-      "teds": 0.8143,
+      "teds": 0.8583,
       "n_cells_gt": 126,
       "n_cells_pred": 120
     },
     {
       "file": "HAG_Q4_2024_51.json",
       "teds_struct": 0.8942,
-      "teds": 0.849,
+      "teds": 0.8669,
       "n_cells_gt": 119,
       "n_cells_pred": 106
     },
@@ -1284,28 +1284,28 @@
     {
       "file": "HPG_CN_2023_13.json",
       "teds_struct": 1.0,
-      "teds": 0.9588,
+      "teds": 0.9768,
       "n_cells_gt": 48,
       "n_cells_pred": 48
     },
     {
       "file": "HPG_CN_2023_16.json",
       "teds_struct": 0.8808,
-      "teds": 0.8178,
+      "teds": 0.8179,
       "n_cells_gt": 110,
       "n_cells_pred": 125
     },
     {
       "file": "HPG_CN_2023_23.json",
       "teds_struct": 1.0,
-      "teds": 0.8568,
+      "teds": 0.8584,
       "n_cells_gt": 60,
       "n_cells_pred": 60
     },
     {
       "file": "HPG_CN_2023_28.json",
       "teds_struct": 0.9881,
-      "teds": 0.8767,
+      "teds": 0.8891,
       "n_cells_gt": 111,
       "n_cells_pred": 112
     },
@@ -1319,56 +1319,56 @@
     {
       "file": "HPG_CN_2023_3.json",
       "teds_struct": 1.0,
-      "teds": 0.9264,
+      "teds": 0.9478,
       "n_cells_gt": 72,
       "n_cells_pred": 72
     },
     {
       "file": "HPG_CN_2023_32.json",
       "teds_struct": 1.0,
-      "teds": 0.8938,
+      "teds": 0.8922,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "HPG_CN_2023_33.json",
       "teds_struct": 1.0,
-      "teds": 0.9675,
+      "teds": 0.9753,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "HPG_CN_2023_4.json",
       "teds_struct": 1.0,
-      "teds": 0.9818,
+      "teds": 0.989,
       "n_cells_gt": 54,
       "n_cells_pred": 54
     },
     {
       "file": "HPG_CN_2023_46.json",
       "teds_struct": 1.0,
-      "teds": 0.9352,
+      "teds": 0.9405,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "HPG_CN_2023_51.json",
       "teds_struct": 1.0,
-      "teds": 0.9182,
+      "teds": 0.9155,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "HPG_CN_2023_55.json",
       "teds_struct": 0.8705,
-      "teds": 0.8508,
+      "teds": 0.83,
       "n_cells_gt": 100,
       "n_cells_pred": 115
     },
     {
       "file": "HPG_CN_2023_59.json",
       "teds_struct": 0.9384,
-      "teds": 0.8826,
+      "teds": 0.8864,
       "n_cells_gt": 56,
       "n_cells_pred": 60
     },
@@ -1382,7 +1382,7 @@
     {
       "file": "HPG_CN_2024_30.json",
       "teds_struct": 1.0,
-      "teds": 0.9599,
+      "teds": 0.9578,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
@@ -1396,28 +1396,28 @@
     {
       "file": "HPG_CN_2024_45.json",
       "teds_struct": 1.0,
-      "teds": 0.901,
+      "teds": 0.9011,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "HPG_CN_2024_49.json",
       "teds_struct": 0.8647,
-      "teds": 0.8358,
+      "teds": 0.8139,
       "n_cells_gt": 95,
       "n_cells_pred": 110
     },
     {
       "file": "HPG_CN_2024_59.json",
       "teds_struct": 1.0,
-      "teds": 0.9852,
+      "teds": 0.9903,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "HPG_CN_2024_60.json",
       "teds_struct": 1.0,
-      "teds": 0.9008,
+      "teds": 0.996,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
@@ -1431,7 +1431,7 @@
     {
       "file": "HPG_Q1_2024_3.json",
       "teds_struct": 1.0,
-      "teds": 0.9179,
+      "teds": 0.929,
       "n_cells_gt": 87,
       "n_cells_pred": 87
     },
@@ -1445,7 +1445,7 @@
     {
       "file": "HPG_Q2_2023_18.json",
       "teds_struct": 1.0,
-      "teds": 0.9583,
+      "teds": 0.9569,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
@@ -1459,42 +1459,42 @@
     {
       "file": "HPG_Q2_2023_50.json",
       "teds_struct": 0.8846,
-      "teds": 0.7669,
+      "teds": 0.7745,
       "n_cells_gt": 68,
       "n_cells_pred": 77
     },
     {
       "file": "HPG_Q2_2023_57.json",
       "teds_struct": 0.8857,
-      "teds": 0.7507,
+      "teds": 0.8318,
       "n_cells_gt": 76,
       "n_cells_pred": 86
     },
     {
       "file": "HPG_Q2_2024_1.json",
       "teds_struct": 0.8471,
-      "teds": 0.7201,
+      "teds": 0.7467,
       "n_cells_gt": 110,
       "n_cells_pred": 130
     },
     {
       "file": "HPG_Q2_2024_11.json",
       "teds_struct": 1.0,
-      "teds": 0.9492,
+      "teds": 0.9486,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "HPG_Q2_2024_22.json",
       "teds_struct": 1.0,
-      "teds": 0.9145,
+      "teds": 0.9314,
       "n_cells_gt": 32,
       "n_cells_pred": 32
     },
     {
       "file": "HPG_Q2_2024_23.json",
       "teds_struct": 1.0,
-      "teds": 0.9489,
+      "teds": 0.9634,
       "n_cells_gt": 63,
       "n_cells_pred": 63
     },
@@ -1515,21 +1515,21 @@
     {
       "file": "HPG_Q2_2024_48.json",
       "teds_struct": 1.0,
-      "teds": 0.9643,
+      "teds": 0.9669,
       "n_cells_gt": 26,
       "n_cells_pred": 26
     },
     {
       "file": "HPG_Q2_2024_53.json",
       "teds_struct": 0.9306,
-      "teds": 0.9046,
+      "teds": 0.9073,
       "n_cells_gt": 24,
       "n_cells_pred": 26
     },
     {
       "file": "HPG_Q2_2024_65.json",
       "teds_struct": 0.8378,
-      "teds": 0.6227,
+      "teds": 0.7162,
       "n_cells_gt": 76,
       "n_cells_pred": 91
     },
@@ -1550,21 +1550,21 @@
     {
       "file": "HPG_Q2_2025_28.json",
       "teds_struct": 1.0,
-      "teds": 0.9806,
+      "teds": 0.9862,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "HPG_Q2_2025_3.json",
       "teds_struct": 0.8548,
-      "teds": 0.8106,
+      "teds": 0.8124,
       "n_cells_gt": 21,
       "n_cells_pred": 25
     },
     {
       "file": "HPG_Q2_2025_30.json",
       "teds_struct": 1.0,
-      "teds": 0.9459,
+      "teds": 0.9549,
       "n_cells_gt": 78,
       "n_cells_pred": 78
     },
@@ -1585,70 +1585,70 @@
     {
       "file": "HPG_Q2_2025_9.json",
       "teds_struct": 1.0,
-      "teds": 0.9388,
+      "teds": 0.9493,
       "n_cells_gt": 48,
       "n_cells_pred": 48
     },
     {
       "file": "HPG_Q3_2023_5.json",
       "teds_struct": 0.9235,
-      "teds": 0.7616,
+      "teds": 0.7717,
       "n_cells_gt": 144,
       "n_cells_pred": 156
     },
     {
       "file": "HPG_Q3_2025_17.json",
       "teds_struct": 1.0,
-      "teds": 0.8461,
+      "teds": 0.8459,
       "n_cells_gt": 48,
       "n_cells_pred": 48
     },
     {
       "file": "HPG_Q4_2023_15.json",
       "teds_struct": 0.8583,
-      "teds": 0.7566,
+      "teds": 0.764,
       "n_cells_gt": 90,
       "n_cells_pred": 105
     },
     {
       "file": "HPG_Q4_2023_4.json",
       "teds_struct": 0.9877,
-      "teds": 0.8478,
+      "teds": 0.8557,
       "n_cells_gt": 107,
       "n_cells_pred": 106
     },
     {
       "file": "HPG_Q4_2023_9.json",
       "teds_struct": 1.0,
-      "teds": 0.92,
+      "teds": 0.9209,
       "n_cells_gt": 65,
       "n_cells_pred": 65
     },
     {
       "file": "HPG_Q4_2024_9.json",
       "teds_struct": 1.0,
-      "teds": 0.9621,
+      "teds": 0.981,
       "n_cells_gt": 48,
       "n_cells_pred": 48
     },
     {
       "file": "MB_CN_2023_15.json",
       "teds_struct": 1.0,
-      "teds": 0.917,
+      "teds": 0.9113,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "MB_CN_2023_22.json",
       "teds_struct": 1.0,
-      "teds": 0.9336,
+      "teds": 0.9327,
       "n_cells_gt": 16,
       "n_cells_pred": 16
     },
     {
       "file": "MB_CN_2023_28.json",
       "teds_struct": 0.9007,
-      "teds": 0.743,
+      "teds": 0.7784,
       "n_cells_gt": 108,
       "n_cells_pred": 120
     },
@@ -1662,49 +1662,49 @@
     {
       "file": "MB_CN_2023_33.json",
       "teds_struct": 0.863,
-      "teds": 0.7475,
+      "teds": 0.7751,
       "n_cells_gt": 100,
       "n_cells_pred": 116
     },
     {
       "file": "MB_CN_2023_41.json",
       "teds_struct": 1.0,
-      "teds": 0.9874,
+      "teds": 0.986,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "MB_CN_2023_47.json",
       "teds_struct": 1.0,
-      "teds": 0.9194,
+      "teds": 0.9324,
       "n_cells_gt": 23,
       "n_cells_pred": 23
     },
     {
       "file": "MB_CN_2023_56.json",
       "teds_struct": 1.0,
-      "teds": 0.9601,
+      "teds": 0.9871,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "MB_CN_2023_67.json",
       "teds_struct": 1.0,
-      "teds": 0.8854,
+      "teds": 0.8859,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "MB_CN_2023_77.json",
       "teds_struct": 0.9144,
-      "teds": 0.7735,
+      "teds": 0.7793,
       "n_cells_gt": 212,
       "n_cells_pred": 232
     },
     {
       "file": "MB_CN_2023_89.json",
       "teds_struct": 0.9383,
-      "teds": 0.86,
+      "teds": 0.8735,
       "n_cells_gt": 60,
       "n_cells_pred": 64
     },
@@ -1718,7 +1718,7 @@
     {
       "file": "MB_CN_2024_15.json",
       "teds_struct": 1.0,
-      "teds": 0.9803,
+      "teds": 0.9743,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
@@ -1732,21 +1732,21 @@
     {
       "file": "MB_CN_2024_22.json",
       "teds_struct": 1.0,
-      "teds": 0.8774,
+      "teds": 0.9369,
       "n_cells_gt": 28,
       "n_cells_pred": 28
     },
     {
       "file": "MB_CN_2024_36.json",
       "teds_struct": 0.8583,
-      "teds": 0.7973,
+      "teds": 0.804,
       "n_cells_gt": 90,
       "n_cells_pred": 105
     },
     {
       "file": "MB_CN_2024_4.json",
       "teds_struct": 0.9098,
-      "teds": 0.8715,
+      "teds": 0.8797,
       "n_cells_gt": 100,
       "n_cells_pred": 110
     },
@@ -1767,7 +1767,7 @@
     {
       "file": "MB_CN_2024_7.json",
       "teds_struct": 0.8901,
-      "teds": 0.8242,
+      "teds": 0.8333,
       "n_cells_gt": 64,
       "n_cells_pred": 72
     },
@@ -1781,7 +1781,7 @@
     {
       "file": "MB_CN_2024_83.json",
       "teds_struct": 1.0,
-      "teds": 0.9875,
+      "teds": 0.9845,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
@@ -1795,56 +1795,56 @@
     {
       "file": "MB_CN_2024_93.json",
       "teds_struct": 1.0,
-      "teds": 0.9078,
+      "teds": 0.9363,
       "n_cells_gt": 63,
       "n_cells_pred": 63
     },
     {
       "file": "MB_Q1_2023_10.json",
       "teds_struct": 0.9296,
-      "teds": 0.8673,
+      "teds": 0.8758,
       "n_cells_gt": 52,
       "n_cells_pred": 56
     },
     {
       "file": "MB_Q1_2023_14.json",
       "teds_struct": 1.0,
-      "teds": 0.9232,
+      "teds": 0.9286,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "MB_Q1_2023_3.json",
       "teds_struct": 1.0,
-      "teds": 0.9702,
+      "teds": 0.9466,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "MB_Q1_2023_44.json",
       "teds_struct": 0.9242,
-      "teds": 0.8806,
+      "teds": 0.8831,
       "n_cells_gt": 218,
       "n_cells_pred": 236
     },
     {
       "file": "MB_Q1_2023_59.json",
       "teds_struct": 1.0,
-      "teds": 0.8681,
+      "teds": 0.8998,
       "n_cells_gt": 64,
       "n_cells_pred": 64
     },
     {
       "file": "MB_Q1_2024_10.json",
       "teds_struct": 0.8955,
-      "teds": 0.8215,
+      "teds": 0.8165,
       "n_cells_gt": 102,
       "n_cells_pred": 114
     },
     {
       "file": "MB_Q1_2024_11.json",
       "teds_struct": 0.9478,
-      "teds": 0.8347,
+      "teds": 0.8776,
       "n_cells_gt": 108,
       "n_cells_pred": 114
     },
@@ -1858,28 +1858,28 @@
     {
       "file": "MB_Q1_2024_38.json",
       "teds_struct": 1.0,
-      "teds": 0.9927,
+      "teds": 0.9864,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "MB_Q1_2024_42.json",
       "teds_struct": 1.0,
-      "teds": 0.9228,
+      "teds": 0.9927,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "MB_Q1_2024_48.json",
       "teds_struct": 0.9275,
-      "teds": 0.7333,
+      "teds": 0.7541,
       "n_cells_gt": 152,
       "n_cells_pred": 164
     },
     {
       "file": "MB_Q1_2024_52.json",
       "teds_struct": 1.0,
-      "teds": 0.9436,
+      "teds": 0.9509,
       "n_cells_gt": 49,
       "n_cells_pred": 49
     },
@@ -1893,7 +1893,7 @@
     {
       "file": "MB_Q1_2024_58.json",
       "teds_struct": 1.0,
-      "teds": 0.9121,
+      "teds": 0.9393,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
@@ -1907,7 +1907,7 @@
     {
       "file": "MB_Q1_2024_65.json",
       "teds_struct": 0.9568,
-      "teds": 0.7976,
+      "teds": 0.9132,
       "n_cells_gt": 110,
       "n_cells_pred": 115
     },
@@ -1928,14 +1928,14 @@
     {
       "file": "MB_Q1_2025_16.json",
       "teds_struct": 1.0,
-      "teds": 0.84,
+      "teds": 0.8651,
       "n_cells_gt": 9,
       "n_cells_pred": 9
     },
     {
       "file": "MB_Q1_2025_24.json",
       "teds_struct": 0.9568,
-      "teds": 0.8165,
+      "teds": 0.9136,
       "n_cells_gt": 110,
       "n_cells_pred": 115
     },
@@ -1956,21 +1956,21 @@
     {
       "file": "MB_Q1_2025_38.json",
       "teds_struct": 1.0,
-      "teds": 0.8589,
+      "teds": 0.9617,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "MB_Q1_2025_40.json",
       "teds_struct": 1.0,
-      "teds": 0.9263,
+      "teds": 0.9402,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "MB_Q1_2025_49.json",
       "teds_struct": 1.0,
-      "teds": 0.9596,
+      "teds": 0.9681,
       "n_cells_gt": 49,
       "n_cells_pred": 49
     },
@@ -1984,112 +1984,112 @@
     {
       "file": "MB_Q2_2023_36.json",
       "teds_struct": 1.0,
-      "teds": 0.9832,
+      "teds": 0.9867,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "MB_Q2_2023_38.json",
       "teds_struct": 1.0,
-      "teds": 0.8799,
+      "teds": 0.9263,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "MB_Q2_2023_63.json",
       "teds_struct": 1.0,
-      "teds": 0.9506,
+      "teds": 0.9764,
       "n_cells_gt": 27,
       "n_cells_pred": 27
     },
     {
       "file": "MB_Q2_2023_68.json",
       "teds_struct": 1.0,
-      "teds": 0.8849,
+      "teds": 0.8781,
       "n_cells_gt": 9,
       "n_cells_pred": 9
     },
     {
       "file": "MB_Q2_2023_7.json",
       "teds_struct": 1.0,
-      "teds": 0.9894,
+      "teds": 0.9878,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "MB_Q2_2023_75.json",
       "teds_struct": 1.0,
-      "teds": 0.8423,
+      "teds": 0.8548,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "MB_Q2_2023_86.json",
       "teds_struct": 1.0,
-      "teds": 0.8355,
+      "teds": 0.8348,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "MB_Q2_2024_32.json",
       "teds_struct": 0.8583,
-      "teds": 0.8006,
+      "teds": 0.8135,
       "n_cells_gt": 90,
       "n_cells_pred": 105
     },
     {
       "file": "MB_Q2_2024_38.json",
       "teds_struct": 1.0,
-      "teds": 0.9811,
+      "teds": 0.9777,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "MB_Q2_2024_63.json",
       "teds_struct": 1.0,
-      "teds": 0.8893,
+      "teds": 0.9526,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "MB_Q2_2024_72.json",
       "teds_struct": 1.0,
-      "teds": 0.8349,
+      "teds": 0.9331,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "MB_Q2_2024_74.json",
       "teds_struct": 1.0,
-      "teds": 0.9381,
+      "teds": 0.9367,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "MB_Q2_2024_80.json",
       "teds_struct": 1.0,
-      "teds": 0.8261,
+      "teds": 0.8133,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "MB_Q2_2024_82.json",
       "teds_struct": 1.0,
-      "teds": 0.9295,
+      "teds": 0.9733,
       "n_cells_gt": 84,
       "n_cells_pred": 84
     },
     {
       "file": "MB_Q2_2024_86.json",
       "teds_struct": 0.8397,
-      "teds": 0.7402,
+      "teds": 0.7539,
       "n_cells_gt": 104,
       "n_cells_pred": 124
     },
     {
       "file": "MB_Q2_2024_92.json",
       "teds_struct": 0.8769,
-      "teds": 0.7777,
+      "teds": 0.7837,
       "n_cells_gt": 212,
       "n_cells_pred": 242
     },
@@ -2103,21 +2103,21 @@
     {
       "file": "MB_Q2_2025_48.json",
       "teds_struct": 1.0,
-      "teds": 0.9775,
+      "teds": 0.9847,
       "n_cells_gt": 49,
       "n_cells_pred": 49
     },
     {
       "file": "MB_Q2_2025_5.json",
       "teds_struct": 0.8043,
-      "teds": 0.7638,
+      "teds": 0.7708,
       "n_cells_gt": 27,
       "n_cells_pred": 36
     },
     {
       "file": "MB_Q3_2023_11.json",
       "teds_struct": 0.8435,
-      "teds": 0.7627,
+      "teds": 0.7911,
       "n_cells_gt": 80,
       "n_cells_pred": 95
     },
@@ -2131,56 +2131,56 @@
     {
       "file": "MB_Q3_2023_20.json",
       "teds_struct": 1.0,
-      "teds": 0.9901,
+      "teds": 0.9882,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "MB_Q3_2023_31.json",
       "teds_struct": 0.8763,
-      "teds": 0.8127,
+      "teds": 0.8264,
       "n_cells_gt": 63,
       "n_cells_pred": 72
     },
     {
       "file": "MB_Q3_2023_49.json",
       "teds_struct": 1.0,
-      "teds": 0.9579,
+      "teds": 0.9644,
       "n_cells_gt": 49,
       "n_cells_pred": 49
     },
     {
       "file": "MB_Q3_2024_15.json",
       "teds_struct": 0.9008,
-      "teds": 0.8568,
+      "teds": 0.8699,
       "n_cells_gt": 90,
       "n_cells_pred": 100
     },
     {
       "file": "MB_Q3_2024_16.json",
       "teds_struct": 0.9008,
-      "teds": 0.8105,
+      "teds": 0.8444,
       "n_cells_gt": 90,
       "n_cells_pred": 100
     },
     {
       "file": "MB_Q3_2024_24.json",
       "teds_struct": 1.0,
-      "teds": 0.9876,
+      "teds": 0.9846,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "MB_Q3_2024_33.json",
       "teds_struct": 0.8904,
-      "teds": 0.8368,
+      "teds": 0.8516,
       "n_cells_gt": 48,
       "n_cells_pred": 54
     },
     {
       "file": "MB_Q3_2024_36.json",
       "teds_struct": 1.0,
-      "teds": 0.9129,
+      "teds": 0.957,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
@@ -2194,7 +2194,7 @@
     {
       "file": "MB_Q3_2024_45.json",
       "teds_struct": 1.0,
-      "teds": 0.9033,
+      "teds": 0.9306,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
@@ -2208,35 +2208,35 @@
     {
       "file": "MB_Q4_2023_49.json",
       "teds_struct": 1.0,
-      "teds": 0.886,
+      "teds": 0.9353,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
     {
       "file": "MB_Q4_2023_51.json",
       "teds_struct": 0.8974,
-      "teds": 0.8618,
+      "teds": 0.8799,
       "n_cells_gt": 139,
       "n_cells_pred": 155
     },
     {
       "file": "MB_Q4_2023_53.json",
       "teds_struct": 1.0,
-      "teds": 0.8211,
+      "teds": 0.8904,
       "n_cells_gt": 40,
       "n_cells_pred": 40
     },
     {
       "file": "MB_Q4_2023_57.json",
       "teds_struct": 0.9172,
-      "teds": 0.7569,
+      "teds": 0.8692,
       "n_cells_gt": 110,
       "n_cells_pred": 120
     },
     {
       "file": "MB_Q4_2023_60.json",
       "teds_struct": 1.0,
-      "teds": 0.8679,
+      "teds": 0.883,
       "n_cells_gt": 74,
       "n_cells_pred": 74
     },
@@ -2250,28 +2250,28 @@
     {
       "file": "MB_Q4_2024_3.json",
       "teds_struct": 1.0,
-      "teds": 0.9501,
+      "teds": 0.9718,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "MB_Q4_2024_46.json",
       "teds_struct": 1.0,
-      "teds": 0.9602,
+      "teds": 0.9593,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "MB_Q4_2024_52.json",
       "teds_struct": 1.0,
-      "teds": 0.9748,
+      "teds": 0.9821,
       "n_cells_gt": 49,
       "n_cells_pred": 49
     },
     {
       "file": "MB_Q4_2024_63.json",
       "teds_struct": 1.0,
-      "teds": 0.8586,
+      "teds": 0.8633,
       "n_cells_gt": 64,
       "n_cells_pred": 64
     },
@@ -2285,14 +2285,14 @@
     {
       "file": "MB_Q4_2024_9.json",
       "teds_struct": 0.9478,
-      "teds": 0.8571,
+      "teds": 0.8766,
       "n_cells_gt": 108,
       "n_cells_pred": 114
     },
     {
       "file": "PVD_CN_2023_102.json",
       "teds_struct": 1.0,
-      "teds": 0.8746,
+      "teds": 0.8723,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
@@ -2306,28 +2306,28 @@
     {
       "file": "PVD_CN_2023_144.json",
       "teds_struct": 1.0,
-      "teds": 0.9264,
+      "teds": 0.9637,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "PVD_CN_2023_25.json",
       "teds_struct": 1.0,
-      "teds": 0.9079,
+      "teds": 0.9099,
       "n_cells_gt": 32,
       "n_cells_pred": 32
     },
     {
       "file": "PVD_CN_2023_41.json",
       "teds_struct": 1.0,
-      "teds": 0.9562,
+      "teds": 0.9652,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "PVD_CN_2023_43.json",
       "teds_struct": 1.0,
-      "teds": 0.9169,
+      "teds": 0.9235,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
@@ -2348,21 +2348,21 @@
     {
       "file": "PVD_CN_2023_66.json",
       "teds_struct": 1.0,
-      "teds": 0.8622,
+      "teds": 0.934,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "PVD_CN_2023_73.json",
       "teds_struct": 0.9028,
-      "teds": 0.6067,
+      "teds": 0.7534,
       "n_cells_gt": 185,
       "n_cells_pred": 205
     },
     {
       "file": "PVD_CN_2023_92.json",
       "teds_struct": 1.0,
-      "teds": 0.8969,
+      "teds": 0.9156,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
@@ -2376,21 +2376,21 @@
     {
       "file": "PVD_CN_2024_105.json",
       "teds_struct": 1.0,
-      "teds": 0.8611,
+      "teds": 1.0,
       "n_cells_gt": 10,
       "n_cells_pred": 10
     },
     {
       "file": "PVD_CN_2024_12.json",
       "teds_struct": 1.0,
-      "teds": 0.9035,
+      "teds": 0.9289,
       "n_cells_gt": 45,
       "n_cells_pred": 45
     },
     {
       "file": "PVD_CN_2024_121.json",
       "teds_struct": 1.0,
-      "teds": 0.977,
+      "teds": 0.9801,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
@@ -2404,7 +2404,7 @@
     {
       "file": "PVD_CN_2024_18.json",
       "teds_struct": 1.0,
-      "teds": 0.9721,
+      "teds": 0.9777,
       "n_cells_gt": 27,
       "n_cells_pred": 27
     },
@@ -2418,21 +2418,21 @@
     {
       "file": "PVD_CN_2024_80.json",
       "teds_struct": 1.0,
-      "teds": 0.6771,
+      "teds": 0.676,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "PVD_CN_2024_93.json",
       "teds_struct": 0.913,
-      "teds": 0.795,
+      "teds": 0.8072,
       "n_cells_gt": 83,
       "n_cells_pred": 91
     },
     {
       "file": "PVD_CN_2024_94.json",
       "teds_struct": 1.0,
-      "teds": 0.91,
+      "teds": 0.9176,
       "n_cells_gt": 28,
       "n_cells_pred": 28
     },
@@ -2446,168 +2446,168 @@
     {
       "file": "PVD_Q1_2023_13.json",
       "teds_struct": 1.0,
-      "teds": 0.91,
+      "teds": 0.9233,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
     {
       "file": "PVD_Q1_2023_22.json",
       "teds_struct": 1.0,
-      "teds": 0.9402,
+      "teds": 0.9843,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "PVD_Q1_2023_25.json",
       "teds_struct": 1.0,
-      "teds": 0.9517,
+      "teds": 0.9875,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "PVD_Q1_2023_33.json",
       "teds_struct": 0.8341,
-      "teds": 0.7056,
+      "teds": 0.7692,
       "n_cells_gt": 150,
       "n_cells_pred": 180
     },
     {
       "file": "PVD_Q1_2023_36.json",
       "teds_struct": 1.0,
-      "teds": 0.938,
+      "teds": 0.9649,
       "n_cells_gt": 46,
       "n_cells_pred": 46
     },
     {
       "file": "PVD_Q1_2023_66.json",
       "teds_struct": 1.0,
-      "teds": 0.9051,
+      "teds": 0.9735,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "PVD_Q1_2023_67.json",
       "teds_struct": 1.0,
-      "teds": 0.8876,
+      "teds": 0.9174,
       "n_cells_gt": 60,
       "n_cells_pred": 60
     },
     {
       "file": "PVD_Q1_2024_16.json",
       "teds_struct": 1.0,
-      "teds": 0.9459,
+      "teds": 0.9994,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
     {
       "file": "PVD_Q1_2024_17.json",
       "teds_struct": 1.0,
-      "teds": 0.9476,
+      "teds": 0.9942,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "PVD_Q1_2024_24.json",
       "teds_struct": 0.9273,
-      "teds": 0.7163,
+      "teds": 0.7491,
       "n_cells_gt": 177,
       "n_cells_pred": 191
     },
     {
       "file": "PVD_Q1_2024_34.json",
       "teds_struct": 0.8462,
-      "teds": 0.7394,
+      "teds": 0.8011,
       "n_cells_gt": 136,
       "n_cells_pred": 161
     },
     {
       "file": "PVD_Q1_2024_40.json",
       "teds_struct": 1.0,
-      "teds": 0.9188,
+      "teds": 0.9588,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "PVD_Q1_2024_64.json",
       "teds_struct": 1.0,
-      "teds": 0.9703,
+      "teds": 0.9956,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "PVD_Q1_2024_69.json",
       "teds_struct": 1.0,
-      "teds": 0.9365,
+      "teds": 0.9652,
       "n_cells_gt": 52,
       "n_cells_pred": 52
     },
     {
       "file": "PVD_Q1_2025_15.json",
       "teds_struct": 1.0,
-      "teds": 0.9277,
+      "teds": 0.9816,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "PVD_Q1_2025_26.json",
       "teds_struct": 1.0,
-      "teds": 0.907,
+      "teds": 0.9411,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
     {
       "file": "PVD_Q1_2025_35.json",
       "teds_struct": 1.0,
-      "teds": 0.9295,
+      "teds": 0.9582,
       "n_cells_gt": 51,
       "n_cells_pred": 51
     },
     {
       "file": "PVD_Q1_2025_50.json",
       "teds_struct": 1.0,
-      "teds": 0.8809,
+      "teds": 0.9348,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
     {
       "file": "PVD_Q1_2025_58.json",
       "teds_struct": 1.0,
-      "teds": 0.955,
+      "teds": 0.9899,
       "n_cells_gt": 51,
       "n_cells_pred": 51
     },
     {
       "file": "PVD_Q1_2025_67.json",
       "teds_struct": 1.0,
-      "teds": 0.865,
+      "teds": 0.9676,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "PVD_Q1_2025_69.json",
       "teds_struct": 1.0,
-      "teds": 0.9005,
+      "teds": 0.9431,
       "n_cells_gt": 60,
       "n_cells_pred": 60
     },
     {
       "file": "PVD_Q1_2025_72.json",
       "teds_struct": 1.0,
-      "teds": 0.9568,
+      "teds": 0.9978,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "PVD_Q1_2025_79.json",
       "teds_struct": 1.0,
-      "teds": 0.9071,
+      "teds": 0.9829,
       "n_cells_gt": 27,
       "n_cells_pred": 27
     },
     {
       "file": "PVD_Q2_2023_102.json",
       "teds_struct": 1.0,
-      "teds": 0.9744,
+      "teds": 0.9932,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
@@ -2621,21 +2621,21 @@
     {
       "file": "PVD_Q2_2023_112.json",
       "teds_struct": 1.0,
-      "teds": 0.939,
+      "teds": 0.9383,
       "n_cells_gt": 171,
       "n_cells_pred": 171
     },
     {
       "file": "PVD_Q2_2023_126.json",
       "teds_struct": 1.0,
-      "teds": 0.8776,
+      "teds": 0.8771,
       "n_cells_gt": 39,
       "n_cells_pred": 39
     },
     {
       "file": "PVD_Q2_2023_35.json",
       "teds_struct": 1.0,
-      "teds": 0.9434,
+      "teds": 0.9436,
       "n_cells_gt": 50,
       "n_cells_pred": 50
     },
@@ -2649,7 +2649,7 @@
     {
       "file": "PVD_Q2_2023_6.json",
       "teds_struct": 1.0,
-      "teds": 0.8125,
+      "teds": 0.8132,
       "n_cells_gt": 23,
       "n_cells_pred": 23
     },
@@ -2663,28 +2663,28 @@
     {
       "file": "PVD_Q2_2023_63.json",
       "teds_struct": 0.9738,
-      "teds": 0.8503,
+      "teds": 0.852,
       "n_cells_gt": 185,
       "n_cells_pred": 190
     },
     {
       "file": "PVD_Q2_2023_84.json",
       "teds_struct": 1.0,
-      "teds": 0.9479,
+      "teds": 0.9486,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "PVD_Q2_2023_90.json",
       "teds_struct": 1.0,
-      "teds": 0.9647,
+      "teds": 0.9765,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "PVD_Q2_2024_101.json",
       "teds_struct": 0.8519,
-      "teds": 0.8052,
+      "teds": 0.8353,
       "n_cells_gt": 51,
       "n_cells_pred": 60
     },
@@ -2705,7 +2705,7 @@
     {
       "file": "PVD_Q2_2024_125.json",
       "teds_struct": 0.9326,
-      "teds": 0.9111,
+      "teds": 0.9175,
       "n_cells_gt": 68,
       "n_cells_pred": 73
     },
@@ -2719,28 +2719,28 @@
     {
       "file": "PVD_Q2_2024_14.json",
       "teds_struct": 1.0,
-      "teds": 0.937,
+      "teds": 0.9351,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "PVD_Q2_2024_22.json",
       "teds_struct": 0.8649,
-      "teds": 0.7641,
+      "teds": 0.779,
       "n_cells_gt": 76,
       "n_cells_pred": 88
     },
     {
       "file": "PVD_Q2_2024_33.json",
       "teds_struct": 1.0,
-      "teds": 0.9135,
+      "teds": 0.9162,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "PVD_Q2_2024_34.json",
       "teds_struct": 0.8519,
-      "teds": 0.7994,
+      "teds": 0.8141,
       "n_cells_gt": 51,
       "n_cells_pred": 60
     },
@@ -2754,14 +2754,14 @@
     {
       "file": "PVD_Q2_2024_38.json",
       "teds_struct": 0.9504,
-      "teds": 0.8299,
+      "teds": 0.8302,
       "n_cells_gt": 95,
       "n_cells_pred": 100
     },
     {
       "file": "PVD_Q2_2024_55.json",
       "teds_struct": 1.0,
-      "teds": 0.8167,
+      "teds": 0.8185,
       "n_cells_gt": 60,
       "n_cells_pred": 60
     },
@@ -2775,28 +2775,28 @@
     {
       "file": "PVD_Q2_2024_70.json",
       "teds_struct": 0.9171,
-      "teds": 0.8497,
+      "teds": 0.8682,
       "n_cells_gt": 154,
       "n_cells_pred": 168
     },
     {
       "file": "PVD_Q2_2024_73.json",
       "teds_struct": 1.0,
-      "teds": 0.9196,
+      "teds": 0.9502,
       "n_cells_gt": 45,
       "n_cells_pred": 45
     },
     {
       "file": "PVD_Q2_2024_8.json",
       "teds_struct": 0.8723,
-      "teds": 0.7,
+      "teds": 0.6988,
       "n_cells_gt": 38,
       "n_cells_pred": 33
     },
     {
       "file": "PVD_Q2_2024_9.json",
       "teds_struct": 1.0,
-      "teds": 0.8846,
+      "teds": 0.8917,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
@@ -2810,7 +2810,7 @@
     {
       "file": "PVD_Q2_2025_111.json",
       "teds_struct": 1.0,
-      "teds": 0.9064,
+      "teds": 0.9056,
       "n_cells_gt": 80,
       "n_cells_pred": 80
     },
@@ -2824,14 +2824,14 @@
     {
       "file": "PVD_Q2_2025_18.json",
       "teds_struct": 1.0,
-      "teds": 0.9203,
+      "teds": 0.9242,
       "n_cells_gt": 27,
       "n_cells_pred": 27
     },
     {
       "file": "PVD_Q2_2025_29.json",
       "teds_struct": 1.0,
-      "teds": 0.8853,
+      "teds": 0.8857,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
@@ -2845,14 +2845,14 @@
     {
       "file": "PVD_Q2_2025_46.json",
       "teds_struct": 1.0,
-      "teds": 0.9301,
+      "teds": 0.9222,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "PVD_Q2_2025_49.json",
       "teds_struct": 1.0,
-      "teds": 0.9557,
+      "teds": 0.9563,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
@@ -2866,7 +2866,7 @@
     {
       "file": "PVD_Q2_2025_69.json",
       "teds_struct": 0.9548,
-      "teds": 0.7946,
+      "teds": 0.8198,
       "n_cells_gt": 147,
       "n_cells_pred": 154
     },
@@ -2880,273 +2880,273 @@
     {
       "file": "PVD_Q2_2025_80.json",
       "teds_struct": 1.0,
-      "teds": 0.9103,
+      "teds": 0.9378,
       "n_cells_gt": 28,
       "n_cells_pred": 28
     },
     {
       "file": "PVD_Q2_2025_86.json",
       "teds_struct": 1.0,
-      "teds": 0.8825,
+      "teds": 0.8949,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "PVD_Q3_2023_41.json",
       "teds_struct": 1.0,
-      "teds": 0.8285,
+      "teds": 0.8903,
       "n_cells_gt": 66,
       "n_cells_pred": 66
     },
     {
       "file": "PVD_Q3_2023_45.json",
       "teds_struct": 1.0,
-      "teds": 0.9469,
+      "teds": 0.9867,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "PVD_Q3_2023_66.json",
       "teds_struct": 1.0,
-      "teds": 0.8888,
+      "teds": 0.9299,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "PVD_Q3_2023_67.json",
       "teds_struct": 0.8049,
-      "teds": 0.6371,
+      "teds": 0.6756,
       "n_cells_gt": 114,
       "n_cells_pred": 142
     },
     {
       "file": "PVD_Q3_2023_71.json",
       "teds_struct": 1.0,
-      "teds": 0.8249,
+      "teds": 0.8972,
       "n_cells_gt": 37,
       "n_cells_pred": 37
     },
     {
       "file": "PVD_Q3_2024_22.json",
       "teds_struct": 1.0,
-      "teds": 0.9402,
+      "teds": 0.9967,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
     {
       "file": "PVD_Q3_2024_26.json",
       "teds_struct": 1.0,
-      "teds": 0.8987,
+      "teds": 0.9508,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "PVD_Q3_2024_29.json",
       "teds_struct": 0.7851,
-      "teds": 0.6095,
+      "teds": 0.7057,
       "n_cells_gt": 152,
       "n_cells_pred": 198
     },
     {
       "file": "PVD_Q3_2024_3.json",
       "teds_struct": 1.0,
-      "teds": 0.9268,
+      "teds": 0.9688,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "PVD_Q3_2024_30.json",
       "teds_struct": 1.0,
-      "teds": 0.8935,
+      "teds": 0.9294,
       "n_cells_gt": 60,
       "n_cells_pred": 60
     },
     {
       "file": "PVD_Q3_2024_62.json",
       "teds_struct": 1.0,
-      "teds": 0.8418,
+      "teds": 0.9257,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "PVD_Q3_2024_71.json",
       "teds_struct": 1.0,
-      "teds": 0.9553,
+      "teds": 0.9903,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "PVD_Q3_2025_15.json",
       "teds_struct": 1.0,
-      "teds": 0.938,
+      "teds": 0.9981,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "PVD_Q3_2025_16.json",
       "teds_struct": 1.0,
-      "teds": 0.9205,
+      "teds": 0.9634,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "PVD_Q3_2025_34.json",
       "teds_struct": 0.8769,
-      "teds": 0.7803,
+      "teds": 0.8179,
       "n_cells_gt": 141,
       "n_cells_pred": 161
     },
     {
       "file": "PVD_Q3_2025_38.json",
       "teds_struct": 0.9344,
-      "teds": 0.8883,
+      "teds": 0.9301,
       "n_cells_gt": 42,
       "n_cells_pred": 45
     },
     {
       "file": "PVD_Q3_2025_48.json",
       "teds_struct": 1.0,
-      "teds": 0.9317,
+      "teds": 0.9863,
       "n_cells_gt": 39,
       "n_cells_pred": 39
     },
     {
       "file": "PVD_Q3_2025_53.json",
       "teds_struct": 1.0,
-      "teds": 0.946,
+      "teds": 0.953,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "PVD_Q3_2025_58.json",
       "teds_struct": 1.0,
-      "teds": 0.9468,
+      "teds": 0.9905,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "PVD_Q3_2025_63.json",
       "teds_struct": 1.0,
-      "teds": 0.9455,
+      "teds": 0.9942,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
     {
       "file": "PVD_Q3_2025_69.json",
       "teds_struct": 1.0,
-      "teds": 0.9182,
+      "teds": 0.9501,
       "n_cells_gt": 60,
       "n_cells_pred": 60
     },
     {
       "file": "PVD_Q3_2025_77.json",
       "teds_struct": 1.0,
-      "teds": 0.9059,
+      "teds": 0.9295,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "PVD_Q4_2023_18.json",
       "teds_struct": 1.0,
-      "teds": 0.8868,
+      "teds": 0.9373,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "PVD_Q4_2023_39.json",
       "teds_struct": 0.9344,
-      "teds": 0.8924,
+      "teds": 0.9266,
       "n_cells_gt": 42,
       "n_cells_pred": 45
     },
     {
       "file": "PVD_Q4_2023_44.json",
       "teds_struct": 1.0,
-      "teds": 0.8403,
+      "teds": 0.9022,
       "n_cells_gt": 66,
       "n_cells_pred": 66
     },
     {
       "file": "PVD_Q4_2023_47.json",
       "teds_struct": 1.0,
-      "teds": 0.8335,
+      "teds": 0.8786,
       "n_cells_gt": 27,
       "n_cells_pred": 27
     },
     {
       "file": "PVD_Q4_2023_52.json",
       "teds_struct": 1.0,
-      "teds": 0.8991,
+      "teds": 0.9272,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "PVD_Q4_2023_62.json",
       "teds_struct": 1.0,
-      "teds": 0.8949,
+      "teds": 0.9792,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "PVD_Q4_2024_10.json",
       "teds_struct": 1.0,
-      "teds": 0.9452,
+      "teds": 0.9574,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "PVD_Q4_2024_16.json",
       "teds_struct": 1.0,
-      "teds": 0.9457,
+      "teds": 0.9914,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "PVD_Q4_2024_38.json",
       "teds_struct": 0.9344,
-      "teds": 0.8797,
+      "teds": 0.9239,
       "n_cells_gt": 42,
       "n_cells_pred": 45
     },
     {
       "file": "PVD_Q4_2024_42.json",
       "teds_struct": 1.0,
-      "teds": 0.877,
+      "teds": 0.9586,
       "n_cells_gt": 42,
       "n_cells_pred": 42
     },
     {
       "file": "PVD_Q4_2024_50.json",
       "teds_struct": 0.9344,
-      "teds": 0.8058,
+      "teds": 0.8712,
       "n_cells_gt": 42,
       "n_cells_pred": 45
     },
     {
       "file": "PVD_Q4_2024_62.json",
       "teds_struct": 1.0,
-      "teds": 0.962,
+      "teds": 0.9968,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "PVD_Q4_2024_71.json",
       "teds_struct": 1.0,
-      "teds": 0.9579,
+      "teds": 0.9968,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "PVD_Q4_2024_76.json",
       "teds_struct": 0.7966,
-      "teds": 0.7569,
+      "teds": 0.7754,
       "n_cells_gt": 77,
       "n_cells_pred": 97
     },
     {
       "file": "PVS_CN_2023_25.json",
       "teds_struct": 0.8477,
-      "teds": 0.7156,
+      "teds": 0.7159,
       "n_cells_gt": 138,
       "n_cells_pred": 163
     },
@@ -3167,126 +3167,126 @@
     {
       "file": "PVS_CN_2023_52.json",
       "teds_struct": 0.9467,
-      "teds": 0.684,
+      "teds": 0.8155,
       "n_cells_gt": 176,
       "n_cells_pred": 186
     },
     {
       "file": "PVS_CN_2023_61.json",
       "teds_struct": 0.8967,
-      "teds": 0.8078,
+      "teds": 0.8141,
       "n_cells_gt": 172,
       "n_cells_pred": 192
     },
     {
       "file": "PVS_CN_2024_102.json",
       "teds_struct": 0.8477,
-      "teds": 0.6823,
+      "teds": 0.7247,
       "n_cells_gt": 138,
       "n_cells_pred": 163
     },
     {
       "file": "PVS_CN_2024_105.json",
       "teds_struct": 1.0,
-      "teds": 0.9189,
+      "teds": 0.9768,
       "n_cells_gt": 50,
       "n_cells_pred": 50
     },
     {
       "file": "PVS_CN_2024_109.json",
       "teds_struct": 1.0,
-      "teds": 0.84,
+      "teds": 0.8658,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "PVS_CN_2024_122.json",
       "teds_struct": 1.0,
-      "teds": 0.8748,
+      "teds": 0.9212,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "PVS_CN_2024_125.json",
       "teds_struct": 0.8904,
-      "teds": 0.7605,
+      "teds": 0.7907,
       "n_cells_gt": 48,
       "n_cells_pred": 54
     },
     {
       "file": "PVS_CN_2024_23.json",
       "teds_struct": 1.0,
-      "teds": 0.9635,
+      "teds": 0.971,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "PVS_CN_2024_49.json",
       "teds_struct": 0.8904,
-      "teds": 0.8361,
+      "teds": 0.8382,
       "n_cells_gt": 48,
       "n_cells_pred": 54
     },
     {
       "file": "PVS_CN_2024_58.json",
       "teds_struct": 0.8678,
-      "teds": 0.8055,
+      "teds": 0.8051,
       "n_cells_gt": 78,
       "n_cells_pred": 90
     },
     {
       "file": "PVS_CN_2024_63.json",
       "teds_struct": 0.9922,
-      "teds": 0.7588,
+      "teds": 0.7637,
       "n_cells_gt": 173,
       "n_cells_pred": 172
     },
     {
       "file": "PVS_CN_2024_68.json",
       "teds_struct": 0.8723,
-      "teds": 0.6212,
+      "teds": 0.7698,
       "n_cells_gt": 101,
       "n_cells_pred": 116
     },
     {
       "file": "PVS_CN_2024_70.json",
       "teds_struct": 1.0,
-      "teds": 0.6809,
+      "teds": 0.8398,
       "n_cells_gt": 181,
       "n_cells_pred": 181
     },
     {
       "file": "PVS_CN_2024_79.json",
       "teds_struct": 0.8788,
-      "teds": 0.618,
+      "teds": 0.7342,
       "n_cells_gt": 24,
       "n_cells_pred": 21
     },
     {
       "file": "PVS_CN_2024_97.json",
       "teds_struct": 1.0,
-      "teds": 0.9429,
+      "teds": 0.9631,
       "n_cells_gt": 20,
       "n_cells_pred": 20
     },
     {
       "file": "PVS_Q1_2023_17.json",
       "teds_struct": 0.828,
-      "teds": 0.7852,
+      "teds": 0.7836,
       "n_cells_gt": 57,
       "n_cells_pred": 69
     },
     {
       "file": "PVS_Q1_2023_23.json",
       "teds_struct": 1.0,
-      "teds": 0.962,
+      "teds": 0.9586,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
     {
       "file": "PVS_Q1_2023_48.json",
       "teds_struct": 1.0,
-      "teds": 0.9198,
+      "teds": 0.9583,
       "n_cells_gt": 28,
       "n_cells_pred": 28
     },
@@ -3314,245 +3314,245 @@
     {
       "file": "PVS_Q1_2025_12.json",
       "teds_struct": 1.0,
-      "teds": 0.9843,
+      "teds": 0.9811,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "PVS_Q1_2025_31.json",
       "teds_struct": 1.0,
-      "teds": 0.9739,
+      "teds": 0.9676,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
     {
       "file": "PVS_Q1_2025_36.json",
       "teds_struct": 0.9296,
-      "teds": 0.8566,
+      "teds": 0.8525,
       "n_cells_gt": 52,
       "n_cells_pred": 56
     },
     {
       "file": "PVS_Q1_2025_46.json",
       "teds_struct": 1.0,
-      "teds": 0.96,
+      "teds": 0.9957,
       "n_cells_gt": 22,
       "n_cells_pred": 22
     },
     {
       "file": "PVS_Q1_2025_52.json",
       "teds_struct": 1.0,
-      "teds": 0.9098,
+      "teds": 0.9459,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "PVS_Q1_2025_53.json",
       "teds_struct": 1.0,
-      "teds": 0.9242,
+      "teds": 0.9549,
       "n_cells_gt": 28,
       "n_cells_pred": 28
     },
     {
       "file": "PVS_Q1_2025_61.json",
       "teds_struct": 1.0,
-      "teds": 0.9372,
+      "teds": 0.9667,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "PVS_Q1_2025_7.json",
       "teds_struct": 1.0,
-      "teds": 0.8518,
+      "teds": 0.8503,
       "n_cells_gt": 48,
       "n_cells_pred": 48
     },
     {
       "file": "PVS_Q1_2025_71.json",
       "teds_struct": 1.0,
-      "teds": 0.9441,
+      "teds": 0.9402,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "PVS_Q1_2025_80.json",
       "teds_struct": 1.0,
-      "teds": 0.9776,
+      "teds": 0.9758,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
     {
       "file": "PVS_Q2_2023_26.json",
       "teds_struct": 1.0,
-      "teds": 0.9361,
+      "teds": 0.937,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
     {
       "file": "PVS_Q2_2023_32.json",
       "teds_struct": 1.0,
-      "teds": 0.7749,
+      "teds": 0.78,
       "n_cells_gt": 42,
       "n_cells_pred": 42
     },
     {
       "file": "PVS_Q2_2023_33.json",
       "teds_struct": 1.0,
-      "teds": 0.9665,
+      "teds": 0.9658,
       "n_cells_gt": 14,
       "n_cells_pred": 14
     },
     {
       "file": "PVS_Q2_2023_37.json",
       "teds_struct": 1.0,
-      "teds": 0.9221,
+      "teds": 0.929,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "PVS_Q2_2023_68.json",
       "teds_struct": 1.0,
-      "teds": 0.8565,
+      "teds": 0.864,
       "n_cells_gt": 31,
       "n_cells_pred": 31
     },
     {
       "file": "PVS_Q2_2024_15.json",
       "teds_struct": 0.9381,
-      "teds": 0.8534,
+      "teds": 0.8533,
       "n_cells_gt": 75,
       "n_cells_pred": 80
     },
     {
       "file": "PVS_Q2_2024_21.json",
       "teds_struct": 1.0,
-      "teds": 0.9775,
+      "teds": 0.9766,
       "n_cells_gt": 27,
       "n_cells_pred": 27
     },
     {
       "file": "PVS_Q2_2024_27.json",
       "teds_struct": 1.0,
-      "teds": 0.8659,
+      "teds": 0.8899,
       "n_cells_gt": 23,
       "n_cells_pred": 23
     },
     {
       "file": "PVS_Q2_2024_42.json",
       "teds_struct": 1.0,
-      "teds": 0.9913,
+      "teds": 0.9885,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "PVS_Q2_2024_54.json",
       "teds_struct": 1.0,
-      "teds": 0.9045,
+      "teds": 0.9064,
       "n_cells_gt": 45,
       "n_cells_pred": 45
     },
     {
       "file": "PVS_Q2_2024_63.json",
       "teds_struct": 0.8195,
-      "teds": 0.7748,
+      "teds": 0.774,
       "n_cells_gt": 81,
       "n_cells_pred": 99
     },
     {
       "file": "PVS_Q2_2025_104.json",
       "teds_struct": 0.9241,
-      "teds": 0.8442,
+      "teds": 0.8771,
       "n_cells_gt": 60,
       "n_cells_pred": 65
     },
     {
       "file": "PVS_Q2_2025_109.json",
       "teds_struct": 1.0,
-      "teds": 0.9606,
+      "teds": 0.9609,
       "n_cells_gt": 28,
       "n_cells_pred": 28
     },
     {
       "file": "PVS_Q2_2025_133.json",
       "teds_struct": 0.9552,
-      "teds": 0.8369,
+      "teds": 0.8355,
       "n_cells_gt": 55,
       "n_cells_pred": 53
     },
     {
       "file": "PVS_Q2_2025_139.json",
       "teds_struct": 0.9184,
-      "teds": 0.8027,
+      "teds": 0.8341,
       "n_cells_gt": 36,
       "n_cells_pred": 33
     },
     {
       "file": "PVS_Q2_2025_142.json",
       "teds_struct": 0.8025,
-      "teds": 0.718,
+      "teds": 0.7403,
       "n_cells_gt": 48,
       "n_cells_pred": 60
     },
     {
       "file": "PVS_Q2_2025_18.json",
       "teds_struct": 0.929,
-      "teds": 0.56,
+      "teds": 0.6533,
       "n_cells_gt": 130,
       "n_cells_pred": 140
     },
     {
       "file": "PVS_Q2_2025_26.json",
       "teds_struct": 0.808,
-      "teds": 0.637,
+      "teds": 0.6358,
       "n_cells_gt": 83,
       "n_cells_pred": 103
     },
     {
       "file": "PVS_Q2_2025_39.json",
       "teds_struct": 1.0,
-      "teds": 0.9428,
+      "teds": 0.9511,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "PVS_Q2_2025_4.json",
       "teds_struct": 1.0,
-      "teds": 0.9764,
+      "teds": 0.9826,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "PVS_Q2_2025_54.json",
       "teds_struct": 0.8025,
-      "teds": 0.7422,
+      "teds": 0.7536,
       "n_cells_gt": 48,
       "n_cells_pred": 60
     },
     {
       "file": "PVS_Q2_2025_65.json",
       "teds_struct": 0.8442,
-      "teds": 0.7769,
+      "teds": 0.7764,
       "n_cells_gt": 48,
       "n_cells_pred": 57
     },
     {
       "file": "PVS_Q2_2025_87.json",
       "teds_struct": 0.7978,
-      "teds": 0.728,
+      "teds": 0.7572,
       "n_cells_gt": 117,
       "n_cells_pred": 147
     },
     {
       "file": "PVS_Q2_2025_97.json",
       "teds_struct": 0.9344,
-      "teds": 0.8465,
+      "teds": 0.8791,
       "n_cells_gt": 42,
       "n_cells_pred": 45
     },
     {
       "file": "PVS_Q3_2023_11.json",
       "teds_struct": 1.0,
-      "teds": 0.8919,
+      "teds": 0.9241,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
@@ -3566,21 +3566,21 @@
     {
       "file": "PVS_Q3_2023_2.json",
       "teds_struct": 0.9193,
-      "teds": 0.6691,
+      "teds": 0.7816,
       "n_cells_gt": 170,
       "n_cells_pred": 185
     },
     {
       "file": "PVS_Q3_2023_20.json",
       "teds_struct": 1.0,
-      "teds": 0.9782,
+      "teds": 0.9753,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "PVS_Q3_2023_23.json",
       "teds_struct": 1.0,
-      "teds": 0.9887,
+      "teds": 0.9878,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
@@ -3594,63 +3594,63 @@
     {
       "file": "PVS_Q3_2023_34.json",
       "teds_struct": 1.0,
-      "teds": 0.9163,
+      "teds": 0.9549,
       "n_cells_gt": 28,
       "n_cells_pred": 28
     },
     {
       "file": "PVS_Q3_2023_6.json",
       "teds_struct": 1.0,
-      "teds": 0.8536,
+      "teds": 0.8495,
       "n_cells_gt": 23,
       "n_cells_pred": 23
     },
     {
       "file": "PVS_Q3_2024_26.json",
       "teds_struct": 1.0,
-      "teds": 0.9773,
+      "teds": 0.9768,
       "n_cells_gt": 90,
       "n_cells_pred": 90
     },
     {
       "file": "PVS_Q3_2024_37.json",
       "teds_struct": 1.0,
-      "teds": 0.8871,
+      "teds": 0.8827,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "PVS_Q3_2024_42.json",
       "teds_struct": 1.0,
-      "teds": 0.9416,
+      "teds": 0.9347,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "PVS_Q3_2024_47.json",
       "teds_struct": 0.9417,
-      "teds": 0.8525,
+      "teds": 0.8451,
       "n_cells_gt": 80,
       "n_cells_pred": 85
     },
     {
       "file": "PVS_Q3_2025_12.json",
       "teds_struct": 0.7989,
-      "teds": 0.6623,
+      "teds": 0.6605,
       "n_cells_gt": 118,
       "n_cells_pred": 148
     },
     {
       "file": "PVS_Q3_2025_13.json",
       "teds_struct": 0.8792,
-      "teds": 0.7516,
+      "teds": 0.7515,
       "n_cells_gt": 108,
       "n_cells_pred": 123
     },
     {
       "file": "PVS_Q3_2025_16.json",
       "teds_struct": 1.0,
-      "teds": 0.9511,
+      "teds": 0.9499,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
@@ -3664,21 +3664,21 @@
     {
       "file": "PVS_Q3_2025_31.json",
       "teds_struct": 1.0,
-      "teds": 0.8516,
+      "teds": 0.8612,
       "n_cells_gt": 120,
       "n_cells_pred": 120
     },
     {
       "file": "PVS_Q3_2025_36.json",
       "teds_struct": 1.0,
-      "teds": 0.9641,
+      "teds": 0.9654,
       "n_cells_gt": 153,
       "n_cells_pred": 153
     },
     {
       "file": "PVS_Q3_2025_37.json",
       "teds_struct": 0.8118,
-      "teds": 0.786,
+      "teds": 0.7832,
       "n_cells_gt": 51,
       "n_cells_pred": 63
     },
@@ -3692,7 +3692,7 @@
     {
       "file": "PVS_Q3_2025_69.json",
       "teds_struct": 1.0,
-      "teds": 0.827,
+      "teds": 0.8574,
       "n_cells_gt": 53,
       "n_cells_pred": 53
     },
@@ -3706,70 +3706,70 @@
     {
       "file": "PVS_Q3_2025_87.json",
       "teds_struct": 1.0,
-      "teds": 0.8721,
+      "teds": 0.9426,
       "n_cells_gt": 48,
       "n_cells_pred": 48
     },
     {
       "file": "PVS_Q3_2025_88.json",
       "teds_struct": 1.0,
-      "teds": 0.8182,
+      "teds": 0.8706,
       "n_cells_gt": 120,
       "n_cells_pred": 120
     },
     {
       "file": "PVS_Q3_2025_91.json",
       "teds_struct": 1.0,
-      "teds": 0.8615,
+      "teds": 0.9253,
       "n_cells_gt": 96,
       "n_cells_pred": 96
     },
     {
       "file": "PVS_Q4_2023_1.json",
       "teds_struct": 0.8708,
-      "teds": 0.6172,
+      "teds": 0.7571,
       "n_cells_gt": 235,
       "n_cells_pred": 270
     },
     {
       "file": "PVS_Q4_2023_11.json",
       "teds_struct": 0.8741,
-      "teds": 0.7401,
+      "teds": 0.7398,
       "n_cells_gt": 103,
       "n_cells_pred": 118
     },
     {
       "file": "PVS_Q4_2023_16.json",
       "teds_struct": 1.0,
-      "teds": 0.9581,
+      "teds": 0.9544,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "PVS_Q4_2023_17.json",
       "teds_struct": 0.8017,
-      "teds": 0.7814,
+      "teds": 0.78,
       "n_cells_gt": 72,
       "n_cells_pred": 90
     },
     {
       "file": "PVS_Q4_2023_28.json",
       "teds_struct": 1.0,
-      "teds": 0.9081,
+      "teds": 0.9175,
       "n_cells_gt": 120,
       "n_cells_pred": 120
     },
     {
       "file": "PVS_Q4_2023_47.json",
       "teds_struct": 0.9348,
-      "teds": 0.8705,
+      "teds": 0.8638,
       "n_cells_gt": 28,
       "n_cells_pred": 30
     },
     {
       "file": "PVS_Q4_2024_10.json",
       "teds_struct": 1.0,
-      "teds": 0.9625,
+      "teds": 0.9583,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
@@ -3804,56 +3804,56 @@
     {
       "file": "PVS_Q4_2024_33.json",
       "teds_struct": 1.0,
-      "teds": 0.9319,
+      "teds": 0.9697,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "PVS_Q4_2024_4.json",
       "teds_struct": 1.0,
-      "teds": 0.8822,
+      "teds": 0.8978,
       "n_cells_gt": 60,
       "n_cells_pred": 60
     },
     {
       "file": "PVS_Q4_2024_47.json",
       "teds_struct": 1.0,
-      "teds": 0.8752,
+      "teds": 0.9206,
       "n_cells_gt": 60,
       "n_cells_pred": 60
     },
     {
       "file": "PVS_Q4_2024_57.json",
       "teds_struct": 0.9298,
-      "teds": 0.8414,
+      "teds": 0.8566,
       "n_cells_gt": 39,
       "n_cells_pred": 42
     },
     {
       "file": "PVS_Q4_2024_6.json",
       "teds_struct": 0.7919,
-      "teds": 0.6768,
+      "teds": 0.6759,
       "n_cells_gt": 113,
       "n_cells_pred": 143
     },
     {
       "file": "SSI_CN_2023_13.json",
       "teds_struct": 0.8191,
-      "teds": 0.6201,
+      "teds": 0.6779,
       "n_cells_gt": 135,
       "n_cells_pred": 165
     },
     {
       "file": "SSI_CN_2023_17.json",
       "teds_struct": 1.0,
-      "teds": 0.911,
+      "teds": 0.9299,
       "n_cells_gt": 43,
       "n_cells_pred": 43
     },
     {
       "file": "SSI_CN_2023_35.json",
       "teds_struct": 1.0,
-      "teds": 0.7821,
+      "teds": 0.8622,
       "n_cells_gt": 35,
       "n_cells_pred": 35
     },
@@ -3867,21 +3867,21 @@
     {
       "file": "SSI_CN_2023_4.json",
       "teds_struct": 0.8952,
-      "teds": 0.6491,
+      "teds": 0.7119,
       "n_cells_gt": 170,
       "n_cells_pred": 190
     },
     {
       "file": "SSI_CN_2023_40.json",
       "teds_struct": 0.8954,
-      "teds": 0.6878,
+      "teds": 0.747,
       "n_cells_gt": 119,
       "n_cells_pred": 133
     },
     {
       "file": "SSI_CN_2023_41.json",
       "teds_struct": 0.9448,
-      "teds": 0.7473,
+      "teds": 0.7965,
       "n_cells_gt": 119,
       "n_cells_pred": 126
     },
@@ -3916,28 +3916,28 @@
     {
       "file": "SSI_CN_2024_41.json",
       "teds_struct": 1.0,
-      "teds": 0.9583,
+      "teds": 0.9568,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "SSI_CN_2024_64.json",
       "teds_struct": 1.0,
-      "teds": 0.8321,
+      "teds": 0.856,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "SSI_CN_2024_88.json",
       "teds_struct": 1.0,
-      "teds": 0.8469,
+      "teds": 0.8795,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "SSI_Q1_2023_13.json",
       "teds_struct": 1.0,
-      "teds": 0.6548,
+      "teds": 0.6718,
       "n_cells_gt": 49,
       "n_cells_pred": 49
     },
@@ -3951,21 +3951,21 @@
     {
       "file": "SSI_Q1_2023_33.json",
       "teds_struct": 1.0,
-      "teds": 0.9602,
+      "teds": 0.9685,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "SSI_Q1_2023_34.json",
       "teds_struct": 1.0,
-      "teds": 0.7053,
+      "teds": 0.7108,
       "n_cells_gt": 90,
       "n_cells_pred": 90
     },
     {
       "file": "SSI_Q1_2023_36.json",
       "teds_struct": 0.8435,
-      "teds": 0.6844,
+      "teds": 0.7186,
       "n_cells_gt": 80,
       "n_cells_pred": 95
     },
@@ -3993,14 +3993,14 @@
     {
       "file": "SSI_Q1_2023_50.json",
       "teds_struct": 0.8812,
-      "teds": 0.7976,
+      "teds": 0.8084,
       "n_cells_gt": 66,
       "n_cells_pred": 75
     },
     {
       "file": "SSI_Q1_2023_53.json",
       "teds_struct": 1.0,
-      "teds": 0.8963,
+      "teds": 0.9002,
       "n_cells_gt": 105,
       "n_cells_pred": 105
     },
@@ -4028,14 +4028,14 @@
     {
       "file": "SSI_Q1_2024_3.json",
       "teds_struct": 0.8857,
-      "teds": 0.6887,
+      "teds": 0.7432,
       "n_cells_gt": 76,
       "n_cells_pred": 86
     },
     {
       "file": "SSI_Q1_2024_49.json",
       "teds_struct": 1.0,
-      "teds": 0.92,
+      "teds": 0.9242,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
@@ -4049,21 +4049,21 @@
     {
       "file": "SSI_Q1_2025_37.json",
       "teds_struct": 0.9294,
-      "teds": 0.7293,
+      "teds": 0.7288,
       "n_cells_gt": 65,
       "n_cells_pred": 70
     },
     {
       "file": "SSI_Q2_2023_10.json",
       "teds_struct": 0.8952,
-      "teds": 0.6643,
+      "teds": 0.7132,
       "n_cells_gt": 170,
       "n_cells_pred": 190
     },
     {
       "file": "SSI_Q2_2023_17.json",
       "teds_struct": 1.0,
-      "teds": 0.8983,
+      "teds": 0.9009,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
@@ -4091,35 +4091,35 @@
     {
       "file": "SSI_Q2_2023_41.json",
       "teds_struct": 0.8511,
-      "teds": 0.7612,
+      "teds": 0.7688,
       "n_cells_gt": 102,
       "n_cells_pred": 120
     },
     {
       "file": "SSI_Q2_2023_47.json",
       "teds_struct": 1.0,
-      "teds": 0.8678,
+      "teds": 0.8842,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "SSI_Q2_2023_62.json",
       "teds_struct": 0.8492,
-      "teds": 0.6499,
+      "teds": 0.7212,
       "n_cells_gt": 140,
       "n_cells_pred": 165
     },
     {
       "file": "SSI_Q2_2023_63.json",
       "teds_struct": 0.9115,
-      "teds": 0.8237,
+      "teds": 0.8379,
       "n_cells_gt": 164,
       "n_cells_pred": 180
     },
     {
       "file": "SSI_Q2_2024_21.json",
       "teds_struct": 1.0,
-      "teds": 0.8809,
+      "teds": 0.8804,
       "n_cells_gt": 43,
       "n_cells_pred": 43
     },
@@ -4140,21 +4140,21 @@
     {
       "file": "SSI_Q2_2024_45.json",
       "teds_struct": 0.9006,
-      "teds": 0.6511,
+      "teds": 0.6915,
       "n_cells_gt": 126,
       "n_cells_pred": 140
     },
     {
       "file": "SSI_Q2_2024_49.json",
       "teds_struct": 1.0,
-      "teds": 0.8838,
+      "teds": 0.8915,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "SSI_Q2_2024_53.json",
       "teds_struct": 0.884,
-      "teds": 0.695,
+      "teds": 0.708,
       "n_cells_gt": 94,
       "n_cells_pred": 106
     },
@@ -4168,77 +4168,77 @@
     {
       "file": "SSI_Q2_2025_10.json",
       "teds_struct": 1.0,
-      "teds": 0.9103,
+      "teds": 0.9475,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "SSI_Q2_2025_100.json",
       "teds_struct": 1.0,
-      "teds": 0.8694,
+      "teds": 0.8772,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "SSI_Q2_2025_101.json",
       "teds_struct": 1.0,
-      "teds": 0.6263,
+      "teds": 0.6296,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "SSI_Q2_2025_115.json",
       "teds_struct": 0.9111,
-      "teds": 0.7977,
+      "teds": 0.834,
       "n_cells_gt": 33,
       "n_cells_pred": 30
     },
     {
       "file": "SSI_Q2_2025_118.json",
       "teds_struct": 1.0,
-      "teds": 0.918,
+      "teds": 0.972,
       "n_cells_gt": 60,
       "n_cells_pred": 60
     },
     {
       "file": "SSI_Q2_2025_120.json",
       "teds_struct": 0.8788,
-      "teds": 0.7265,
+      "teds": 0.7522,
       "n_cells_gt": 21,
       "n_cells_pred": 24
     },
     {
       "file": "SSI_Q2_2025_130.json",
       "teds_struct": 0.9011,
-      "teds": 0.7301,
+      "teds": 0.7575,
       "n_cells_gt": 72,
       "n_cells_pred": 80
     },
     {
       "file": "SSI_Q2_2025_136.json",
       "teds_struct": 1.0,
-      "teds": 0.9481,
+      "teds": 0.998,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "SSI_Q2_2025_14.json",
       "teds_struct": 1.0,
-      "teds": 0.9235,
+      "teds": 0.9598,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "SSI_Q2_2025_20.json",
       "teds_struct": 0.9451,
-      "teds": 0.8258,
+      "teds": 0.8311,
       "n_cells_gt": 68,
       "n_cells_pred": 72
     },
     {
       "file": "SSI_Q2_2025_21.json",
       "teds_struct": 1.0,
-      "teds": 0.9147,
+      "teds": 0.9476,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
@@ -4259,42 +4259,42 @@
     {
       "file": "SSI_Q2_2025_57.json",
       "teds_struct": 1.0,
-      "teds": 0.9281,
+      "teds": 0.9341,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "SSI_Q2_2025_7.json",
       "teds_struct": 1.0,
-      "teds": 0.8403,
+      "teds": 0.8733,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "SSI_Q2_2025_89.json",
       "teds_struct": 0.8537,
-      "teds": 0.5842,
+      "teds": 0.6827,
       "n_cells_gt": 145,
       "n_cells_pred": 170
     },
     {
       "file": "SSI_Q2_2025_9.json",
       "teds_struct": 1.0,
-      "teds": 0.8775,
+      "teds": 0.9313,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "SSI_Q2_2025_91.json",
       "teds_struct": 0.9193,
-      "teds": 0.6269,
+      "teds": 0.736,
       "n_cells_gt": 170,
       "n_cells_pred": 185
     },
     {
       "file": "SSI_Q2_2025_95.json",
       "teds_struct": 0.9478,
-      "teds": 0.6623,
+      "teds": 0.7893,
       "n_cells_gt": 90,
       "n_cells_pred": 95
     },
@@ -4308,14 +4308,14 @@
     {
       "file": "SSI_Q3_2023_3.json",
       "teds_struct": 0.6842,
-      "teds": 0.507,
+      "teds": 0.5057,
       "n_cells_gt": 10,
       "n_cells_pred": 15
     },
     {
       "file": "SSI_Q3_2023_49.json",
       "teds_struct": 0.823,
-      "teds": 0.7693,
+      "teds": 0.7772,
       "n_cells_gt": 69,
       "n_cells_pred": 84
     },
@@ -4329,14 +4329,14 @@
     {
       "file": "SSI_Q3_2023_50.json",
       "teds_struct": 0.8154,
-      "teds": 0.7108,
+      "teds": 0.72,
       "n_cells_gt": 39,
       "n_cells_pred": 48
     },
     {
       "file": "SSI_Q3_2023_56.json",
       "teds_struct": 0.9355,
-      "teds": 0.7767,
+      "teds": 0.8244,
       "n_cells_gt": 100,
       "n_cells_pred": 107
     },
@@ -4357,7 +4357,7 @@
     {
       "file": "SSI_Q3_2024_34.json",
       "teds_struct": 1.0,
-      "teds": 0.8571,
+      "teds": 0.9144,
       "n_cells_gt": 56,
       "n_cells_pred": 56
     },
@@ -4385,49 +4385,49 @@
     {
       "file": "SSI_Q3_2024_47.json",
       "teds_struct": 1.0,
-      "teds": 0.8262,
+      "teds": 0.835,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "SSI_Q3_2025_15.json",
       "teds_struct": 0.9528,
-      "teds": 0.8648,
+      "teds": 0.873,
       "n_cells_gt": 100,
       "n_cells_pred": 105
     },
     {
       "file": "SSI_Q3_2025_33.json",
       "teds_struct": 0.8757,
-      "teds": 0.7238,
+      "teds": 0.7277,
       "n_cells_gt": 140,
       "n_cells_pred": 160
     },
     {
       "file": "SSI_Q3_2025_39.json",
       "teds_struct": 1.0,
-      "teds": 0.9086,
+      "teds": 0.886,
       "n_cells_gt": 56,
       "n_cells_pred": 56
     },
     {
       "file": "SSI_Q3_2025_46.json",
       "teds_struct": 1.0,
-      "teds": 0.6984,
+      "teds": 0.6988,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "SSI_Q3_2025_51.json",
       "teds_struct": 0.8788,
-      "teds": 0.8003,
+      "teds": 0.8058,
       "n_cells_gt": 21,
       "n_cells_pred": 24
     },
     {
       "file": "SSI_Q3_2025_54.json",
       "teds_struct": 1.0,
-      "teds": 0.9053,
+      "teds": 0.9102,
       "n_cells_gt": 105,
       "n_cells_pred": 105
     },
@@ -4448,28 +4448,28 @@
     {
       "file": "SSI_Q4_2023_43.json",
       "teds_struct": 1.0,
-      "teds": 0.9449,
+      "teds": 0.945,
       "n_cells_gt": 40,
       "n_cells_pred": 40
     },
     {
       "file": "SSI_Q4_2023_57.json",
       "teds_struct": 1.0,
-      "teds": 0.9163,
+      "teds": 0.9203,
       "n_cells_gt": 105,
       "n_cells_pred": 105
     },
     {
       "file": "SSI_Q4_2024_10.json",
       "teds_struct": 1.0,
-      "teds": 0.6324,
+      "teds": 0.6362,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "SSI_Q4_2024_21.json",
       "teds_struct": 1.0,
-      "teds": 0.7393,
+      "teds": 0.7404,
       "n_cells_gt": 56,
       "n_cells_pred": 56
     },
@@ -4490,21 +4490,21 @@
     {
       "file": "TPB_CN_2023_21.json",
       "teds_struct": 1.0,
-      "teds": 0.9327,
+      "teds": 0.9915,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "TPB_CN_2023_29.json",
       "teds_struct": 1.0,
-      "teds": 0.9014,
+      "teds": 0.9193,
       "n_cells_gt": 90,
       "n_cells_pred": 90
     },
     {
       "file": "TPB_CN_2023_32.json",
       "teds_struct": 0.8769,
-      "teds": 0.8651,
+      "teds": 0.8642,
       "n_cells_gt": 42,
       "n_cells_pred": 48
     },
@@ -4518,49 +4518,49 @@
     {
       "file": "TPB_CN_2023_52.json",
       "teds_struct": 1.0,
-      "teds": 0.9311,
+      "teds": 0.9816,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "TPB_CN_2023_54.json",
       "teds_struct": 1.0,
-      "teds": 0.8871,
+      "teds": 0.9042,
       "n_cells_gt": 98,
       "n_cells_pred": 98
     },
     {
       "file": "TPB_CN_2023_58.json",
       "teds_struct": 1.0,
-      "teds": 0.9458,
+      "teds": 0.9883,
       "n_cells_gt": 39,
       "n_cells_pred": 39
     },
     {
       "file": "TPB_CN_2023_64.json",
       "teds_struct": 1.0,
-      "teds": 0.9299,
+      "teds": 0.9757,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "TPB_CN_2023_87.json",
       "teds_struct": 1.0,
-      "teds": 0.9383,
+      "teds": 0.9588,
       "n_cells_gt": 72,
       "n_cells_pred": 72
     },
     {
       "file": "TPB_CN_2023_93.json",
       "teds_struct": 0.9449,
-      "teds": 0.9021,
+      "teds": 0.9113,
       "n_cells_gt": 102,
       "n_cells_pred": 108
     },
     {
       "file": "TPB_CN_2023_96.json",
       "teds_struct": 0.9095,
-      "teds": 0.8593,
+      "teds": 0.863,
       "n_cells_gt": 200,
       "n_cells_pred": 220
     },
@@ -4574,7 +4574,7 @@
     {
       "file": "TPB_CN_2024_23.json",
       "teds_struct": 0.8075,
-      "teds": 0.6297,
+      "teds": 0.6869,
       "n_cells_gt": 125,
       "n_cells_pred": 155
     },
@@ -4595,7 +4595,7 @@
     {
       "file": "TPB_CN_2024_56.json",
       "teds_struct": 1.0,
-      "teds": 0.8058,
+      "teds": 0.8782,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
@@ -4609,14 +4609,14 @@
     {
       "file": "TPB_CN_2024_87.json",
       "teds_struct": 1.0,
-      "teds": 0.8643,
+      "teds": 0.9101,
       "n_cells_gt": 35,
       "n_cells_pred": 35
     },
     {
       "file": "TPB_CN_2024_94.json",
       "teds_struct": 1.0,
-      "teds": 0.8302,
+      "teds": 0.8489,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
@@ -4651,42 +4651,42 @@
     {
       "file": "TPB_Q1_2023_43.json",
       "teds_struct": 0.8588,
-      "teds": 0.7194,
+      "teds": 0.8135,
       "n_cells_gt": 72,
       "n_cells_pred": 60
     },
     {
       "file": "TPB_Q1_2023_45.json",
       "teds_struct": 0.8492,
-      "teds": 0.6776,
+      "teds": 0.7846,
       "n_cells_gt": 140,
       "n_cells_pred": 165
     },
     {
       "file": "TPB_Q1_2023_47.json",
       "teds_struct": 0.8011,
-      "teds": 0.6786,
+      "teds": 0.7534,
       "n_cells_gt": 120,
       "n_cells_pred": 150
     },
     {
       "file": "TPB_Q1_2024_4.json",
       "teds_struct": 1.0,
-      "teds": 0.8592,
+      "teds": 0.9082,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "TPB_Q1_2025_20.json",
       "teds_struct": 1.0,
-      "teds": 0.9883,
+      "teds": 0.9903,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "TPB_Q1_2025_53.json",
       "teds_struct": 1.0,
-      "teds": 0.8548,
+      "teds": 0.9229,
       "n_cells_gt": 60,
       "n_cells_pred": 60
     },
@@ -4700,14 +4700,14 @@
     {
       "file": "TPB_Q2_2023_25.json",
       "teds_struct": 1.0,
-      "teds": 0.941,
+      "teds": 0.9621,
       "n_cells_gt": 84,
       "n_cells_pred": 84
     },
     {
       "file": "TPB_Q2_2023_34.json",
       "teds_struct": 1.0,
-      "teds": 0.8298,
+      "teds": 0.9001,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
@@ -4721,7 +4721,7 @@
     {
       "file": "TPB_Q2_2023_47.json",
       "teds_struct": 1.0,
-      "teds": 0.9729,
+      "teds": 0.9705,
       "n_cells_gt": 32,
       "n_cells_pred": 32
     },
@@ -4735,49 +4735,49 @@
     {
       "file": "TPB_Q2_2023_58.json",
       "teds_struct": 1.0,
-      "teds": 0.9311,
+      "teds": 0.949,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "TPB_Q2_2023_65.json",
       "teds_struct": 1.0,
-      "teds": 0.8532,
+      "teds": 0.8835,
       "n_cells_gt": 60,
       "n_cells_pred": 60
     },
     {
       "file": "TPB_Q2_2023_7.json",
       "teds_struct": 1.0,
-      "teds": 0.9804,
+      "teds": 0.9701,
       "n_cells_gt": 9,
       "n_cells_pred": 9
     },
     {
       "file": "TPB_Q2_2023_83.json",
       "teds_struct": 0.9098,
-      "teds": 0.8336,
+      "teds": 0.8826,
       "n_cells_gt": 100,
       "n_cells_pred": 110
     },
     {
       "file": "TPB_Q2_2024_10.json",
       "teds_struct": 0.8759,
-      "teds": 0.6908,
+      "teds": 0.7332,
       "n_cells_gt": 105,
       "n_cells_pred": 120
     },
     {
       "file": "TPB_Q2_2024_11.json",
       "teds_struct": 1.0,
-      "teds": 0.9247,
+      "teds": 0.9971,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "TPB_Q2_2024_18.json",
       "teds_struct": 1.0,
-      "teds": 0.8772,
+      "teds": 0.9084,
       "n_cells_gt": 84,
       "n_cells_pred": 84
     },
@@ -4791,7 +4791,7 @@
     {
       "file": "TPB_Q2_2024_39.json",
       "teds_struct": 1.0,
-      "teds": 0.9475,
+      "teds": 0.9844,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
@@ -4812,7 +4812,7 @@
     {
       "file": "TPB_Q2_2024_74.json",
       "teds_struct": 0.9549,
-      "teds": 0.8487,
+      "teds": 0.8682,
       "n_cells_gt": 105,
       "n_cells_pred": 110
     },
@@ -4833,7 +4833,7 @@
     {
       "file": "TPB_Q2_2025_12.json",
       "teds_struct": 1.0,
-      "teds": 0.7891,
+      "teds": 0.8042,
       "n_cells_gt": 16,
       "n_cells_pred": 16
     },
@@ -4854,14 +4854,14 @@
     {
       "file": "TPB_Q2_2025_4.json",
       "teds_struct": 1.0,
-      "teds": 0.9954,
+      "teds": 0.9933,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "TPB_Q2_2025_48.json",
       "teds_struct": 0.9167,
-      "teds": 0.8183,
+      "teds": 0.8731,
       "n_cells_gt": 32,
       "n_cells_pred": 35
     },
@@ -4875,35 +4875,35 @@
     {
       "file": "TPB_Q3_2024_18.json",
       "teds_struct": 0.9527,
-      "teds": 0.8174,
+      "teds": 0.8643,
       "n_cells_gt": 120,
       "n_cells_pred": 126
     },
     {
       "file": "TPB_Q4_2023_4.json",
       "teds_struct": 0.9277,
-      "teds": 0.7775,
+      "teds": 0.8843,
       "n_cells_gt": 63,
       "n_cells_pred": 68
     },
     {
       "file": "TPB_Q4_2023_40.json",
       "teds_struct": 1.0,
-      "teds": 0.9899,
+      "teds": 0.9904,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "TPB_Q4_2023_5.json",
       "teds_struct": 1.0,
-      "teds": 0.8536,
+      "teds": 0.9863,
       "n_cells_gt": 68,
       "n_cells_pred": 68
     },
     {
       "file": "TPB_Q4_2024_21.json",
       "teds_struct": 1.0,
-      "teds": 0.845,
+      "teds": 0.9332,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
@@ -4917,7 +4917,7 @@
     {
       "file": "TPB_Q4_2024_28.json",
       "teds_struct": 1.0,
-      "teds": 0.914,
+      "teds": 0.9134,
       "n_cells_gt": 32,
       "n_cells_pred": 32
     },
@@ -4931,7 +4931,7 @@
     {
       "file": "TPB_Q4_2024_39.json",
       "teds_struct": 1.0,
-      "teds": 0.841,
+      "teds": 0.9351,
       "n_cells_gt": 27,
       "n_cells_pred": 27
     },
@@ -4945,7 +4945,7 @@
     {
       "file": "TPB_Q4_2024_52.json",
       "teds_struct": 0.9556,
-      "teds": 0.8329,
+      "teds": 0.8483,
       "n_cells_gt": 183,
       "n_cells_pred": 191
     },
@@ -4959,14 +4959,14 @@
     {
       "file": "VIN_CN_2023_3.json",
       "teds_struct": 1.0,
-      "teds": 0.9563,
+      "teds": 0.9757,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "VIN_CN_2023_44.json",
       "teds_struct": 0.7899,
-      "teds": 0.6828,
+      "teds": 0.6825,
       "n_cells_gt": 90,
       "n_cells_pred": 114
     },
@@ -4980,28 +4980,28 @@
     {
       "file": "VIN_CN_2023_6.json",
       "teds_struct": 0.9602,
-      "teds": 0.8752,
+      "teds": 0.9036,
       "n_cells_gt": 175,
       "n_cells_pred": 168
     },
     {
       "file": "VIN_CN_2023_74.json",
       "teds_struct": 1.0,
-      "teds": 0.8052,
+      "teds": 0.9177,
       "n_cells_gt": 77,
       "n_cells_pred": 77
     },
     {
       "file": "VIN_CN_2023_77.json",
       "teds_struct": 1.0,
-      "teds": 0.788,
+      "teds": 0.9099,
       "n_cells_gt": 60,
       "n_cells_pred": 60
     },
     {
       "file": "VIN_CN_2024_27.json",
       "teds_struct": 0.9175,
-      "teds": 0.8387,
+      "teds": 0.8382,
       "n_cells_gt": 66,
       "n_cells_pred": 72
     },
@@ -5015,7 +5015,7 @@
     {
       "file": "VIN_CN_2024_36.json",
       "teds_struct": 1.0,
-      "teds": 0.8582,
+      "teds": 0.8597,
       "n_cells_gt": 38,
       "n_cells_pred": 38
     },
@@ -5036,35 +5036,35 @@
     {
       "file": "VIN_CN_2024_63.json",
       "teds_struct": 1.0,
-      "teds": 0.8816,
+      "teds": 0.9621,
       "n_cells_gt": 16,
       "n_cells_pred": 16
     },
     {
       "file": "VIN_CN_2024_80.json",
       "teds_struct": 1.0,
-      "teds": 0.8142,
+      "teds": 0.9357,
       "n_cells_gt": 70,
       "n_cells_pred": 70
     },
     {
       "file": "VIN_CN_2024_84.json",
       "teds_struct": 0.9238,
-      "teds": 0.6894,
+      "teds": 0.8159,
       "n_cells_gt": 84,
       "n_cells_pred": 91
     },
     {
       "file": "VIN_CN_2024_88.json",
       "teds_struct": 0.9589,
-      "teds": 0.8462,
+      "teds": 0.8487,
       "n_cells_gt": 46,
       "n_cells_pred": 48
     },
     {
       "file": "VIN_Q1_2023_1.json",
       "teds_struct": 0.8294,
-      "teds": 0.599,
+      "teds": 0.6916,
       "n_cells_gt": 145,
       "n_cells_pred": 175
     },
@@ -5078,14 +5078,14 @@
     {
       "file": "VIN_Q1_2023_33.json",
       "teds_struct": 1.0,
-      "teds": 0.7852,
+      "teds": 0.8876,
       "n_cells_gt": 72,
       "n_cells_pred": 72
     },
     {
       "file": "VIN_Q1_2023_46.json",
       "teds_struct": 1.0,
-      "teds": 0.7592,
+      "teds": 0.8895,
       "n_cells_gt": 55,
       "n_cells_pred": 55
     },
@@ -5106,42 +5106,42 @@
     {
       "file": "VIN_Q1_2024_41.json",
       "teds_struct": 0.8191,
-      "teds": 0.6574,
+      "teds": 0.7075,
       "n_cells_gt": 135,
       "n_cells_pred": 165
     },
     {
       "file": "VIN_Q1_2024_46.json",
       "teds_struct": 0.9054,
-      "teds": 0.8064,
+      "teds": 0.8311,
       "n_cells_gt": 114,
       "n_cells_pred": 126
     },
     {
       "file": "VIN_Q1_2025_17.json",
       "teds_struct": 1.0,
-      "teds": 0.9838,
+      "teds": 0.9824,
       "n_cells_gt": 27,
       "n_cells_pred": 27
     },
     {
       "file": "VIN_Q1_2025_20.json",
       "teds_struct": 1.0,
-      "teds": 0.9553,
+      "teds": 0.967,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "VIN_Q1_2025_27.json",
       "teds_struct": 0.9293,
-      "teds": 0.7703,
+      "teds": 0.8475,
       "n_cells_gt": 78,
       "n_cells_pred": 84
     },
     {
       "file": "VIN_Q1_2025_32.json",
       "teds_struct": 1.0,
-      "teds": 0.6896,
+      "teds": 0.7734,
       "n_cells_gt": 66,
       "n_cells_pred": 66
     },
@@ -5155,91 +5155,91 @@
     {
       "file": "VIN_Q1_2025_45.json",
       "teds_struct": 1.0,
-      "teds": 0.9123,
+      "teds": 0.9143,
       "n_cells_gt": 55,
       "n_cells_pred": 55
     },
     {
       "file": "VIN_Q1_2025_48.json",
       "teds_struct": 1.0,
-      "teds": 0.8933,
+      "teds": 0.893,
       "n_cells_gt": 84,
       "n_cells_pred": 84
     },
     {
       "file": "VIN_Q2_2023_15.json",
       "teds_struct": 0.9306,
-      "teds": 0.6284,
+      "teds": 0.6562,
       "n_cells_gt": 146,
       "n_cells_pred": 157
     },
     {
       "file": "VIN_Q2_2023_27.json",
       "teds_struct": 0.8345,
-      "teds": 0.6493,
+      "teds": 0.703,
       "n_cells_gt": 100,
       "n_cells_pred": 120
     },
     {
       "file": "VIN_Q2_2023_30.json",
       "teds_struct": 1.0,
-      "teds": 0.8938,
+      "teds": 0.9149,
       "n_cells_gt": 90,
       "n_cells_pred": 90
     },
     {
       "file": "VIN_Q2_2023_4.json",
       "teds_struct": 1.0,
-      "teds": 0.9378,
+      "teds": 0.9688,
       "n_cells_gt": 53,
       "n_cells_pred": 53
     },
     {
       "file": "VIN_Q2_2023_40.json",
       "teds_struct": 1.0,
-      "teds": 0.9793,
+      "teds": 0.9797,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "VIN_Q2_2023_42.json",
       "teds_struct": 1.0,
-      "teds": 0.8485,
+      "teds": 0.8672,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "VIN_Q2_2024_12.json",
       "teds_struct": 1.0,
-      "teds": 0.9334,
+      "teds": 0.971,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "VIN_Q2_2024_23.json",
       "teds_struct": 0.8812,
-      "teds": 0.8263,
+      "teds": 0.8261,
       "n_cells_gt": 66,
       "n_cells_pred": 75
     },
     {
       "file": "VIN_Q2_2024_27.json",
       "teds_struct": 0.9098,
-      "teds": 0.6173,
+      "teds": 0.6712,
       "n_cells_gt": 100,
       "n_cells_pred": 110
     },
     {
       "file": "VIN_Q2_2024_43.json",
       "teds_struct": 0.9184,
-      "teds": 0.8624,
+      "teds": 0.8766,
       "n_cells_gt": 36,
       "n_cells_pred": 33
     },
     {
       "file": "VIN_Q2_2024_64.json",
       "teds_struct": 0.8411,
-      "teds": 0.635,
+      "teds": 0.7468,
       "n_cells_gt": 105,
       "n_cells_pred": 125
     },
@@ -5253,14 +5253,14 @@
     {
       "file": "VIN_Q2_2024_74.json",
       "teds_struct": 0.8904,
-      "teds": 0.7112,
+      "teds": 0.8143,
       "n_cells_gt": 63,
       "n_cells_pred": 56
     },
     {
       "file": "VIN_Q2_2024_79.json",
       "teds_struct": 1.0,
-      "teds": 0.9244,
+      "teds": 0.9332,
       "n_cells_gt": 27,
       "n_cells_pred": 27
     },
@@ -5288,14 +5288,14 @@
     {
       "file": "VIN_Q2_2025_32.json",
       "teds_struct": 1.0,
-      "teds": 0.8352,
+      "teds": 0.8375,
       "n_cells_gt": 38,
       "n_cells_pred": 38
     },
     {
       "file": "VIN_Q2_2025_33.json",
       "teds_struct": 1.0,
-      "teds": 0.8089,
+      "teds": 0.8066,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
@@ -5309,49 +5309,49 @@
     {
       "file": "VIN_Q2_2025_51.json",
       "teds_struct": 0.8977,
-      "teds": 0.7522,
+      "teds": 0.7515,
       "n_cells_gt": 64,
       "n_cells_pred": 70
     },
     {
       "file": "VIN_Q2_2025_6.json",
       "teds_struct": 0.9344,
-      "teds": 0.8902,
+      "teds": 0.8883,
       "n_cells_gt": 42,
       "n_cells_pred": 45
     },
     {
       "file": "VIN_Q2_2025_62.json",
       "teds_struct": 1.0,
-      "teds": 0.8227,
+      "teds": 0.8906,
       "n_cells_gt": 44,
       "n_cells_pred": 44
     },
     {
       "file": "VIN_Q2_2025_68.json",
       "teds_struct": 1.0,
-      "teds": 0.886,
+      "teds": 0.9053,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "VIN_Q2_2025_72.json",
       "teds_struct": 1.0,
-      "teds": 0.8992,
+      "teds": 0.9237,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "VIN_Q2_2025_74.json",
       "teds_struct": 0.8583,
-      "teds": 0.6353,
+      "teds": 0.7209,
       "n_cells_gt": 90,
       "n_cells_pred": 105
     },
     {
       "file": "VIN_Q2_2025_82.json",
       "teds_struct": 1.0,
-      "teds": 0.8001,
+      "teds": 0.925,
       "n_cells_gt": 70,
       "n_cells_pred": 70
     },
@@ -5365,35 +5365,35 @@
     {
       "file": "VIN_Q3_2023_14.json",
       "teds_struct": 1.0,
-      "teds": 0.9736,
+      "teds": 0.972,
       "n_cells_gt": 32,
       "n_cells_pred": 32
     },
     {
       "file": "VIN_Q3_2023_20.json",
       "teds_struct": 0.8416,
-      "teds": 0.7498,
+      "teds": 0.7539,
       "n_cells_gt": 63,
       "n_cells_pred": 75
     },
     {
       "file": "VIN_Q3_2023_21.json",
       "teds_struct": 1.0,
-      "teds": 0.9699,
+      "teds": 0.9768,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "VIN_Q3_2023_40.json",
       "teds_struct": 1.0,
-      "teds": 0.7417,
+      "teds": 0.8285,
       "n_cells_gt": 72,
       "n_cells_pred": 72
     },
     {
       "file": "VIN_Q3_2023_41.json",
       "teds_struct": 0.9293,
-      "teds": 0.6784,
+      "teds": 0.7659,
       "n_cells_gt": 84,
       "n_cells_pred": 78
     },
@@ -5414,21 +5414,21 @@
     {
       "file": "VIN_Q3_2024_33.json",
       "teds_struct": 1.0,
-      "teds": 0.827,
+      "teds": 0.9432,
       "n_cells_gt": 84,
       "n_cells_pred": 84
     },
     {
       "file": "VIN_Q3_2024_35.json",
       "teds_struct": 0.9054,
-      "teds": 0.8046,
+      "teds": 0.8316,
       "n_cells_gt": 114,
       "n_cells_pred": 126
     },
     {
       "file": "VIN_Q3_2024_43.json",
       "teds_struct": 1.0,
-      "teds": 0.7863,
+      "teds": 0.912,
       "n_cells_gt": 55,
       "n_cells_pred": 55
     },
@@ -5442,77 +5442,77 @@
     {
       "file": "VIN_Q4_2023_44.json",
       "teds_struct": 1.0,
-      "teds": 0.8484,
+      "teds": 0.9033,
       "n_cells_gt": 55,
       "n_cells_pred": 55
     },
     {
       "file": "VIN_Q4_2023_46.json",
       "teds_struct": 0.8955,
-      "teds": 0.8008,
+      "teds": 0.8288,
       "n_cells_gt": 102,
       "n_cells_pred": 114
     },
     {
       "file": "VIN_Q4_2023_48.json",
       "teds_struct": 1.0,
-      "teds": 0.9473,
+      "teds": 0.9548,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "VIN_Q4_2024_10.json",
       "teds_struct": 1.0,
-      "teds": 0.9832,
+      "teds": 0.9815,
       "n_cells_gt": 40,
       "n_cells_pred": 40
     },
     {
       "file": "VIN_Q4_2024_12.json",
       "teds_struct": 0.7812,
-      "teds": 0.7095,
+      "teds": 0.7238,
       "n_cells_gt": 62,
       "n_cells_pred": 72
     },
     {
       "file": "VIN_Q4_2024_34.json",
       "teds_struct": 1.0,
-      "teds": 0.6934,
+      "teds": 0.7765,
       "n_cells_gt": 66,
       "n_cells_pred": 66
     },
     {
       "file": "VIN_Q4_2024_47.json",
       "teds_struct": 1.0,
-      "teds": 0.9558,
+      "teds": 0.9948,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "VJC_CN_2023_19.json",
       "teds_struct": 1.0,
-      "teds": 0.8839,
+      "teds": 0.9015,
       "n_cells_gt": 42,
       "n_cells_pred": 42
     },
     {
       "file": "VJC_CN_2023_3.json",
       "teds_struct": 1.0,
-      "teds": 0.9479,
+      "teds": 0.9463,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "VJC_CN_2023_39.json",
       "teds_struct": 1.0,
-      "teds": 0.9398,
+      "teds": 0.9433,
       "n_cells_gt": 27,
       "n_cells_pred": 27
     },
     {
       "file": "VJC_CN_2023_48.json",
       "teds_struct": 0.8416,
-      "teds": 0.7774,
+      "teds": 0.7783,
       "n_cells_gt": 63,
       "n_cells_pred": 75
     },
@@ -5526,7 +5526,7 @@
     {
       "file": "VJC_CN_2023_66.json",
       "teds_struct": 1.0,
-      "teds": 0.8304,
+      "teds": 0.8247,
       "n_cells_gt": 13,
       "n_cells_pred": 13
     },
@@ -5540,7 +5540,7 @@
     {
       "file": "VJC_CN_2024_1.json",
       "teds_struct": 0.7791,
-      "teds": 0.6653,
+      "teds": 0.6669,
       "n_cells_gt": 105,
       "n_cells_pred": 135
     },
@@ -5561,7 +5561,7 @@
     {
       "file": "VJC_CN_2024_25.json",
       "teds_struct": 1.0,
-      "teds": 0.9311,
+      "teds": 0.9434,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
@@ -5575,21 +5575,21 @@
     {
       "file": "VJC_CN_2024_42.json",
       "teds_struct": 1.0,
-      "teds": 0.9328,
+      "teds": 0.9325,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "VJC_CN_2024_48.json",
       "teds_struct": 1.0,
-      "teds": 0.9436,
+      "teds": 0.9457,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "VJC_CN_2024_52.json",
       "teds_struct": 0.8286,
-      "teds": 0.7628,
+      "teds": 0.7742,
       "n_cells_gt": 120,
       "n_cells_pred": 145
     },
@@ -5610,14 +5610,14 @@
     {
       "file": "VJC_Q1_2023_42.json",
       "teds_struct": 0.8261,
-      "teds": 0.6391,
+      "teds": 0.737,
       "n_cells_gt": 141,
       "n_cells_pred": 171
     },
     {
       "file": "VJC_Q1_2023_52.json",
       "teds_struct": 1.0,
-      "teds": 0.8852,
+      "teds": 0.8913,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
@@ -5631,14 +5631,14 @@
     {
       "file": "VJC_Q1_2024_53.json",
       "teds_struct": 1.0,
-      "teds": 0.9204,
+      "teds": 0.9196,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "VJC_Q1_2025_16.json",
       "teds_struct": 0.8596,
-      "teds": 0.6252,
+      "teds": 0.76,
       "n_cells_gt": 121,
       "n_cells_pred": 141
     },
@@ -5673,21 +5673,21 @@
     {
       "file": "VJC_Q2_2023_1.json",
       "teds_struct": 0.8367,
-      "teds": 0.6003,
+      "teds": 0.6907,
       "n_cells_gt": 101,
       "n_cells_pred": 121
     },
     {
       "file": "VJC_Q2_2023_20.json",
       "teds_struct": 1.0,
-      "teds": 0.8332,
+      "teds": 0.8381,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "VJC_Q2_2023_25.json",
       "teds_struct": 1.0,
-      "teds": 0.9048,
+      "teds": 0.9104,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
@@ -5701,7 +5701,7 @@
     {
       "file": "VJC_Q2_2024_26.json",
       "teds_struct": 1.0,
-      "teds": 0.8679,
+      "teds": 0.8885,
       "n_cells_gt": 56,
       "n_cells_pred": 56
     },
@@ -5722,7 +5722,7 @@
     {
       "file": "VJC_Q2_2024_47.json",
       "teds_struct": 1.0,
-      "teds": 0.9047,
+      "teds": 0.9507,
       "n_cells_gt": 23,
       "n_cells_pred": 23
     },
@@ -5736,42 +5736,42 @@
     {
       "file": "VJC_Q2_2024_62.json",
       "teds_struct": 1.0,
-      "teds": 0.868,
+      "teds": 0.9305,
       "n_cells_gt": 11,
       "n_cells_pred": 11
     },
     {
       "file": "VJC_Q2_2024_71.json",
       "teds_struct": 1.0,
-      "teds": 0.9127,
+      "teds": 0.9136,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "VJC_Q2_2024_77.json",
       "teds_struct": 0.7846,
-      "teds": 0.6347,
+      "teds": 0.7341,
       "n_cells_gt": 126,
       "n_cells_pred": 161
     },
     {
       "file": "VJC_Q2_2024_8.json",
       "teds_struct": 1.0,
-      "teds": 0.9426,
+      "teds": 0.941,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "VJC_Q2_2025_22.json",
       "teds_struct": 1.0,
-      "teds": 0.9176,
+      "teds": 0.9303,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
     {
       "file": "VJC_Q2_2025_34.json",
       "teds_struct": 1.0,
-      "teds": 0.9158,
+      "teds": 0.9292,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
@@ -5792,14 +5792,14 @@
     {
       "file": "VJC_Q3_2023_13.json",
       "teds_struct": 1.0,
-      "teds": 0.9505,
+      "teds": 0.9468,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "VJC_Q3_2023_45.json",
       "teds_struct": 1.0,
-      "teds": 0.7586,
+      "teds": 0.7634,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
@@ -5827,28 +5827,28 @@
     {
       "file": "VJC_Q3_2023_7.json",
       "teds_struct": 0.9339,
-      "teds": 0.8527,
+      "teds": 0.861,
       "n_cells_gt": 98,
       "n_cells_pred": 105
     },
     {
       "file": "VJC_Q3_2024_14.json",
       "teds_struct": 1.0,
-      "teds": 0.8911,
+      "teds": 0.9069,
       "n_cells_gt": 48,
       "n_cells_pred": 48
     },
     {
       "file": "VJC_Q4_2023_20.json",
       "teds_struct": 1.0,
-      "teds": 0.8945,
+      "teds": 0.9025,
       "n_cells_gt": 42,
       "n_cells_pred": 42
     },
     {
       "file": "VJC_Q4_2023_25.json",
       "teds_struct": 1.0,
-      "teds": 0.8854,
+      "teds": 0.8847,
       "n_cells_gt": 59,
       "n_cells_pred": 59
     },
@@ -5869,14 +5869,14 @@
     {
       "file": "VNM_CN_2023_14.json",
       "teds_struct": 1.0,
-      "teds": 0.9169,
+      "teds": 0.9271,
       "n_cells_gt": 45,
       "n_cells_pred": 45
     },
     {
       "file": "VNM_CN_2023_18.json",
       "teds_struct": 1.0,
-      "teds": 0.9015,
+      "teds": 0.9063,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
@@ -5890,7 +5890,7 @@
     {
       "file": "VNM_CN_2023_60.json",
       "teds_struct": 0.8261,
-      "teds": 0.7138,
+      "teds": 0.7203,
       "n_cells_gt": 32,
       "n_cells_pred": 39
     },
@@ -5911,7 +5911,7 @@
     {
       "file": "VNM_CN_2024_25.json",
       "teds_struct": 1.0,
-      "teds": 0.8953,
+      "teds": 0.9007,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
@@ -5925,7 +5925,7 @@
     {
       "file": "VNM_CN_2024_47.json",
       "teds_struct": 1.0,
-      "teds": 0.9215,
+      "teds": 0.9268,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
@@ -5939,14 +5939,14 @@
     {
       "file": "VNM_CN_2024_50.json",
       "teds_struct": 0.9344,
-      "teds": 0.8601,
+      "teds": 0.8918,
       "n_cells_gt": 42,
       "n_cells_pred": 45
     },
     {
       "file": "VNM_CN_2024_51.json",
       "teds_struct": 1.0,
-      "teds": 0.9281,
+      "teds": 0.9971,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
@@ -5960,7 +5960,7 @@
     {
       "file": "VNM_CN_2024_9.json",
       "teds_struct": 1.0,
-      "teds": 0.9383,
+      "teds": 0.9379,
       "n_cells_gt": 27,
       "n_cells_pred": 27
     },
@@ -5974,14 +5974,14 @@
     {
       "file": "VNM_Q1_2023_26.json",
       "teds_struct": 1.0,
-      "teds": 0.9499,
+      "teds": 0.9488,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "VNM_Q1_2023_31.json",
       "teds_struct": 0.8805,
-      "teds": 0.7627,
+      "teds": 0.769,
       "n_cells_gt": 198,
       "n_cells_pred": 225
     },
@@ -5995,28 +5995,28 @@
     {
       "file": "VNM_Q1_2023_4.json",
       "teds_struct": 1.0,
-      "teds": 0.8434,
+      "teds": 0.8704,
       "n_cells_gt": 14,
       "n_cells_pred": 14
     },
     {
       "file": "VNM_Q1_2023_49.json",
       "teds_struct": 1.0,
-      "teds": 0.9399,
+      "teds": 0.9541,
       "n_cells_gt": 32,
       "n_cells_pred": 32
     },
     {
       "file": "VNM_Q1_2023_7.json",
       "teds_struct": 0.9095,
-      "teds": 0.7851,
+      "teds": 0.8032,
       "n_cells_gt": 160,
       "n_cells_pred": 176
     },
     {
       "file": "VNM_Q1_2024_11.json",
       "teds_struct": 1.0,
-      "teds": 0.9354,
+      "teds": 0.9334,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
@@ -6051,14 +6051,14 @@
     {
       "file": "VNM_Q1_2025_17.json",
       "teds_struct": 1.0,
-      "teds": 0.9431,
+      "teds": 0.9487,
       "n_cells_gt": 14,
       "n_cells_pred": 14
     },
     {
       "file": "VNM_Q1_2025_2.json",
       "teds_struct": 0.8244,
-      "teds": 0.7671,
+      "teds": 0.7731,
       "n_cells_gt": 140,
       "n_cells_pred": 170
     },
@@ -6072,7 +6072,7 @@
     {
       "file": "VNM_Q1_2025_47.json",
       "teds_struct": 1.0,
-      "teds": 0.9307,
+      "teds": 0.9279,
       "n_cells_gt": 23,
       "n_cells_pred": 23
     },
@@ -6086,7 +6086,7 @@
     {
       "file": "VNM_Q1_2025_54.json",
       "teds_struct": 1.0,
-      "teds": 0.9414,
+      "teds": 0.9416,
       "n_cells_gt": 32,
       "n_cells_pred": 32
     },
@@ -6100,35 +6100,35 @@
     {
       "file": "VNM_Q2_2023_1.json",
       "teds_struct": 0.8411,
-      "teds": 0.7863,
+      "teds": 0.7881,
       "n_cells_gt": 105,
       "n_cells_pred": 125
     },
     {
       "file": "VNM_Q2_2023_10.json",
       "teds_struct": 1.0,
-      "teds": 0.931,
+      "teds": 0.9461,
       "n_cells_gt": 40,
       "n_cells_pred": 40
     },
     {
       "file": "VNM_Q2_2023_2.json",
       "teds_struct": 0.8191,
-      "teds": 0.7038,
+      "teds": 0.7092,
       "n_cells_gt": 135,
       "n_cells_pred": 165
     },
     {
       "file": "VNM_Q2_2023_20.json",
       "teds_struct": 1.0,
-      "teds": 0.927,
+      "teds": 0.9363,
       "n_cells_gt": 42,
       "n_cells_pred": 42
     },
     {
       "file": "VNM_Q2_2023_27.json",
       "teds_struct": 0.8507,
-      "teds": 0.7748,
+      "teds": 0.7816,
       "n_cells_gt": 153,
       "n_cells_pred": 180
     },
@@ -6142,98 +6142,98 @@
     {
       "file": "VNM_Q2_2024_2.json",
       "teds_struct": 0.8244,
-      "teds": 0.7419,
+      "teds": 0.7583,
       "n_cells_gt": 140,
       "n_cells_pred": 170
     },
     {
       "file": "VNM_Q2_2024_22.json",
       "teds_struct": 1.0,
-      "teds": 0.9534,
+      "teds": 0.9524,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "VNM_Q2_2024_34.json",
       "teds_struct": 1.0,
-      "teds": 0.9878,
+      "teds": 0.9858,
       "n_cells_gt": 14,
       "n_cells_pred": 14
     },
     {
       "file": "VNM_Q2_2024_35.json",
       "teds_struct": 1.0,
-      "teds": 0.8887,
+      "teds": 0.8892,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
     {
       "file": "VNM_Q2_2024_50.json",
       "teds_struct": 1.0,
-      "teds": 0.99,
+      "teds": 0.9946,
       "n_cells_gt": 14,
       "n_cells_pred": 14
     },
     {
       "file": "VNM_Q2_2024_61.json",
       "teds_struct": 1.0,
-      "teds": 0.8698,
+      "teds": 0.8957,
       "n_cells_gt": 17,
       "n_cells_pred": 17
     },
     {
       "file": "VNM_Q2_2024_63.json",
       "teds_struct": 1.0,
-      "teds": 0.8497,
+      "teds": 0.8524,
       "n_cells_gt": 129,
       "n_cells_pred": 129
     },
     {
       "file": "VNM_Q2_2025_11.json",
       "teds_struct": 0.8829,
-      "teds": 0.8176,
+      "teds": 0.8154,
       "n_cells_gt": 150,
       "n_cells_pred": 170
     },
     {
       "file": "VNM_Q2_2025_15.json",
       "teds_struct": 1.0,
-      "teds": 0.9013,
+      "teds": 0.9161,
       "n_cells_gt": 27,
       "n_cells_pred": 27
     },
     {
       "file": "VNM_Q2_2025_20.json",
       "teds_struct": 1.0,
-      "teds": 0.9098,
+      "teds": 0.9163,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "VNM_Q2_2025_29.json",
       "teds_struct": 0.9526,
-      "teds": 0.8654,
+      "teds": 0.8724,
       "n_cells_gt": 180,
       "n_cells_pred": 189
     },
     {
       "file": "VNM_Q2_2025_40.json",
       "teds_struct": 1.0,
-      "teds": 0.9622,
+      "teds": 0.9649,
       "n_cells_gt": 26,
       "n_cells_pred": 26
     },
     {
       "file": "VNM_Q2_2025_48.json",
       "teds_struct": 0.9167,
-      "teds": 0.8301,
+      "teds": 0.8364,
       "n_cells_gt": 35,
       "n_cells_pred": 32
     },
     {
       "file": "VNM_Q3_2023_18.json",
       "teds_struct": 1.0,
-      "teds": 0.9613,
+      "teds": 0.9604,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
@@ -6247,21 +6247,21 @@
     {
       "file": "VNM_Q3_2023_23.json",
       "teds_struct": 1.0,
-      "teds": 0.9039,
+      "teds": 0.9165,
       "n_cells_gt": 42,
       "n_cells_pred": 42
     },
     {
       "file": "VNM_Q3_2023_24.json",
       "teds_struct": 1.0,
-      "teds": 0.9336,
+      "teds": 0.9466,
       "n_cells_gt": 23,
       "n_cells_pred": 23
     },
     {
       "file": "VNM_Q3_2023_32.json",
       "teds_struct": 0.8981,
-      "teds": 0.8373,
+      "teds": 0.8414,
       "n_cells_gt": 122,
       "n_cells_pred": 136
     },
@@ -6282,35 +6282,35 @@
     {
       "file": "VNM_Q3_2023_60.json",
       "teds_struct": 1.0,
-      "teds": 0.8578,
+      "teds": 0.8539,
       "n_cells_gt": 31,
       "n_cells_pred": 31
     },
     {
       "file": "VNM_Q3_2023_62.json",
       "teds_struct": 0.931,
-      "teds": 0.8724,
+      "teds": 0.8752,
       "n_cells_gt": 120,
       "n_cells_pred": 129
     },
     {
       "file": "VNM_Q3_2023_9.json",
       "teds_struct": 1.0,
-      "teds": 0.9195,
+      "teds": 0.9406,
       "n_cells_gt": 35,
       "n_cells_pred": 35
     },
     {
       "file": "VNM_Q3_2024_12.json",
       "teds_struct": 1.0,
-      "teds": 0.9347,
+      "teds": 0.932,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "VNM_Q3_2024_16.json",
       "teds_struct": 1.0,
-      "teds": 0.9344,
+      "teds": 0.9472,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
@@ -6331,21 +6331,21 @@
     {
       "file": "VNM_Q3_2024_20.json",
       "teds_struct": 1.0,
-      "teds": 0.9381,
+      "teds": 0.9396,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "VNM_Q3_2024_21.json",
       "teds_struct": 1.0,
-      "teds": 0.9106,
+      "teds": 0.9287,
       "n_cells_gt": 56,
       "n_cells_pred": 56
     },
     {
       "file": "VNM_Q3_2024_31.json",
       "teds_struct": 1.0,
-      "teds": 0.8469,
+      "teds": 0.8478,
       "n_cells_gt": 20,
       "n_cells_pred": 20
     },
@@ -6359,14 +6359,14 @@
     {
       "file": "VNM_Q3_2024_44.json",
       "teds_struct": 1.0,
-      "teds": 0.9486,
+      "teds": 0.9482,
       "n_cells_gt": 20,
       "n_cells_pred": 20
     },
     {
       "file": "VNM_Q4_2023_16.json",
       "teds_struct": 1.0,
-      "teds": 0.9556,
+      "teds": 0.9633,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
@@ -6380,14 +6380,14 @@
     {
       "file": "VNM_Q4_2023_27.json",
       "teds_struct": 1.0,
-      "teds": 0.9404,
+      "teds": 0.9375,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "VNM_Q4_2023_32.json",
       "teds_struct": 1.0,
-      "teds": 0.879,
+      "teds": 0.887,
       "n_cells_gt": 108,
       "n_cells_pred": 108
     },
@@ -6401,21 +6401,21 @@
     {
       "file": "VNM_Q4_2023_47.json",
       "teds_struct": 1.0,
-      "teds": 0.9815,
+      "teds": 0.9809,
       "n_cells_gt": 45,
       "n_cells_pred": 45
     },
     {
       "file": "VNM_Q4_2023_53.json",
       "teds_struct": 1.0,
-      "teds": 0.9694,
+      "teds": 0.9748,
       "n_cells_gt": 12,
       "n_cells_pred": 12
     },
     {
       "file": "VNM_Q4_2023_6.json",
       "teds_struct": 1.0,
-      "teds": 0.8276,
+      "teds": 0.8349,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
@@ -6429,56 +6429,56 @@
     {
       "file": "VNM_Q4_2024_27.json",
       "teds_struct": 1.0,
-      "teds": 0.9398,
+      "teds": 0.9407,
       "n_cells_gt": 39,
       "n_cells_pred": 39
     },
     {
       "file": "VNM_Q4_2024_41.json",
       "teds_struct": 0.8155,
-      "teds": 0.7628,
+      "teds": 0.7626,
       "n_cells_gt": 68,
       "n_cells_pred": 81
     },
     {
       "file": "VNM_Q4_2024_49.json",
       "teds_struct": 1.0,
-      "teds": 0.8622,
+      "teds": 0.8582,
       "n_cells_gt": 46,
       "n_cells_pred": 46
     },
     {
       "file": "VNM_Q4_2024_51.json",
       "teds_struct": 1.0,
-      "teds": 0.9413,
+      "teds": 0.936,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "VNM_Q4_2024_7.json",
       "teds_struct": 1.0,
-      "teds": 0.9621,
+      "teds": 0.9601,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "VNM_Q4_2024_9.json",
       "teds_struct": 1.0,
-      "teds": 0.8896,
+      "teds": 0.9025,
       "n_cells_gt": 30,
       "n_cells_pred": 30
     },
     {
       "file": "VTB_CN_2023_13.json",
       "teds_struct": 0.9214,
-      "teds": 0.6202,
+      "teds": 0.6803,
       "n_cells_gt": 175,
       "n_cells_pred": 190
     },
     {
       "file": "VTB_CN_2023_16.json",
       "teds_struct": 1.0,
-      "teds": 0.8798,
+      "teds": 0.9304,
       "n_cells_gt": 132,
       "n_cells_pred": 132
     },
@@ -6492,7 +6492,7 @@
     {
       "file": "VTB_CN_2023_34.json",
       "teds_struct": 0.8717,
-      "teds": 0.64,
+      "teds": 0.6667,
       "n_cells_gt": 135,
       "n_cells_pred": 155
     },
@@ -6506,63 +6506,63 @@
     {
       "file": "VTB_CN_2023_6.json",
       "teds_struct": 1.0,
-      "teds": 0.9402,
+      "teds": 0.9469,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "VTB_CN_2023_74.json",
       "teds_struct": 0.9148,
-      "teds": 0.8545,
+      "teds": 0.8538,
       "n_cells_gt": 256,
       "n_cells_pred": 278
     },
     {
       "file": "VTB_CN_2023_78.json",
       "teds_struct": 0.876,
-      "teds": 0.7625,
+      "teds": 0.7635,
       "n_cells_gt": 84,
       "n_cells_pred": 96
     },
     {
       "file": "VTB_CN_2023_8.json",
       "teds_struct": 1.0,
-      "teds": 0.9564,
+      "teds": 0.9746,
       "n_cells_gt": 42,
       "n_cells_pred": 42
     },
     {
       "file": "VTB_CN_2023_89.json",
       "teds_struct": 0.8841,
-      "teds": 0.8448,
+      "teds": 0.8646,
       "n_cells_gt": 45,
       "n_cells_pred": 51
     },
     {
       "file": "VTB_CN_2023_90.json",
       "teds_struct": 1.0,
-      "teds": 0.9901,
+      "teds": 0.989,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "VTB_CN_2024_11.json",
       "teds_struct": 1.0,
-      "teds": 0.9466,
+      "teds": 0.9533,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "VTB_CN_2024_14.json",
       "teds_struct": 1.0,
-      "teds": 0.9591,
+      "teds": 0.9687,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "VTB_CN_2024_25.json",
       "teds_struct": 1.0,
-      "teds": 0.9701,
+      "teds": 0.9688,
       "n_cells_gt": 21,
       "n_cells_pred": 21
     },
@@ -6576,7 +6576,7 @@
     {
       "file": "VTB_CN_2024_4.json",
       "teds_struct": 1.0,
-      "teds": 0.8562,
+      "teds": 0.8891,
       "n_cells_gt": 58,
       "n_cells_pred": 58
     },
@@ -6590,7 +6590,7 @@
     {
       "file": "VTB_CN_2024_44.json",
       "teds_struct": 1.0,
-      "teds": 0.9184,
+      "teds": 0.9167,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
@@ -6611,14 +6611,14 @@
     {
       "file": "VTB_CN_2024_69.json",
       "teds_struct": 1.0,
-      "teds": 0.9355,
+      "teds": 0.9731,
       "n_cells_gt": 40,
       "n_cells_pred": 40
     },
     {
       "file": "VTB_CN_2024_82.json",
       "teds_struct": 0.9383,
-      "teds": 0.7309,
+      "teds": 0.7705,
       "n_cells_gt": 60,
       "n_cells_pred": 64
     },
@@ -6639,7 +6639,7 @@
     {
       "file": "VTB_Q1_2024_11.json",
       "teds_struct": 1.0,
-      "teds": 0.8931,
+      "teds": 0.9085,
       "n_cells_gt": 38,
       "n_cells_pred": 38
     },
@@ -6674,70 +6674,70 @@
     {
       "file": "VTB_Q1_2024_43.json",
       "teds_struct": 1.0,
-      "teds": 0.9649,
+      "teds": 0.9868,
       "n_cells_gt": 39,
       "n_cells_pred": 39
     },
     {
       "file": "VTB_Q1_2024_46.json",
       "teds_struct": 1.0,
-      "teds": 0.9149,
+      "teds": 0.9137,
       "n_cells_gt": 25,
       "n_cells_pred": 25
     },
     {
       "file": "VTB_Q1_2024_48.json",
       "teds_struct": 1.0,
-      "teds": 0.9659,
+      "teds": 0.9933,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
     {
       "file": "VTB_Q1_2024_51.json",
       "teds_struct": 1.0,
-      "teds": 0.9592,
+      "teds": 0.9811,
       "n_cells_gt": 39,
       "n_cells_pred": 39
     },
     {
       "file": "VTB_Q1_2024_55.json",
       "teds_struct": 1.0,
-      "teds": 0.9936,
+      "teds": 0.9911,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "VTB_Q1_2024_83.json",
       "teds_struct": 0.7953,
-      "teds": 0.6646,
+      "teds": 0.6919,
       "n_cells_gt": 108,
       "n_cells_pred": 136
     },
     {
       "file": "VTB_Q1_2024_90.json",
       "teds_struct": 1.0,
-      "teds": 0.9894,
+      "teds": 0.9883,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "VTB_Q1_2025_15.json",
       "teds_struct": 1.0,
-      "teds": 0.9087,
+      "teds": 0.9073,
       "n_cells_gt": 36,
       "n_cells_pred": 36
     },
     {
       "file": "VTB_Q1_2025_30.json",
       "teds_struct": 0.9551,
-      "teds": 0.9235,
+      "teds": 0.925,
       "n_cells_gt": 210,
       "n_cells_pred": 219
     },
     {
       "file": "VTB_Q1_2025_33.json",
       "teds_struct": 0.8673,
-      "teds": 0.7965,
+      "teds": 0.8063,
       "n_cells_gt": 156,
       "n_cells_pred": 180
     },
@@ -6751,7 +6751,7 @@
     {
       "file": "VTB_Q1_2025_9.json",
       "teds_struct": 1.0,
-      "teds": 0.8606,
+      "teds": 0.9087,
       "n_cells_gt": 70,
       "n_cells_pred": 70
     },
@@ -6772,35 +6772,35 @@
     {
       "file": "VTB_Q2_2023_25.json",
       "teds_struct": 0.8202,
-      "teds": 0.8107,
+      "teds": 0.8114,
       "n_cells_gt": 54,
       "n_cells_pred": 66
     },
     {
       "file": "VTB_Q2_2023_29.json",
       "teds_struct": 0.9178,
-      "teds": 0.7251,
+      "teds": 0.7658,
       "n_cells_gt": 60,
       "n_cells_pred": 55
     },
     {
       "file": "VTB_Q2_2023_33.json",
       "teds_struct": 0.9754,
-      "teds": 0.8644,
+      "teds": 0.9129,
       "n_cells_gt": 47,
       "n_cells_pred": 46
     },
     {
       "file": "VTB_Q2_2023_35.json",
       "teds_struct": 1.0,
-      "teds": 0.9473,
+      "teds": 0.9633,
       "n_cells_gt": 42,
       "n_cells_pred": 42
     },
     {
       "file": "VTB_Q2_2023_39.json",
       "teds_struct": 0.9555,
-      "teds": 0.8085,
+      "teds": 0.809,
       "n_cells_gt": 256,
       "n_cells_pred": 245
     },
@@ -6814,21 +6814,21 @@
     {
       "file": "VTB_Q2_2023_5.json",
       "teds_struct": 1.0,
-      "teds": 0.959,
+      "teds": 0.9569,
       "n_cells_gt": 27,
       "n_cells_pred": 27
     },
     {
       "file": "VTB_Q2_2024_25.json",
       "teds_struct": 1.0,
-      "teds": 0.9553,
+      "teds": 0.9849,
       "n_cells_gt": 18,
       "n_cells_pred": 18
     },
     {
       "file": "VTB_Q2_2024_31.json",
       "teds_struct": 1.0,
-      "teds": 0.9143,
+      "teds": 0.9133,
       "n_cells_gt": 20,
       "n_cells_pred": 20
     },
@@ -6842,42 +6842,42 @@
     {
       "file": "VTB_Q2_2024_55.json",
       "teds_struct": 0.8356,
-      "teds": 0.8006,
+      "teds": 0.8155,
       "n_cells_gt": 45,
       "n_cells_pred": 54
     },
     {
       "file": "VTB_Q2_2024_56.json",
       "teds_struct": 0.9324,
-      "teds": 0.8117,
+      "teds": 0.8371,
       "n_cells_gt": 58,
       "n_cells_pred": 54
     },
     {
       "file": "VTB_Q2_2024_61.json",
       "teds_struct": 1.0,
-      "teds": 0.7309,
+      "teds": 0.7579,
       "n_cells_gt": 31,
       "n_cells_pred": 31
     },
     {
       "file": "VTB_Q2_2025_20.json",
       "teds_struct": 1.0,
-      "teds": 0.923,
+      "teds": 0.9436,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "VTB_Q2_2025_23.json",
       "teds_struct": 0.828,
-      "teds": 0.7824,
+      "teds": 0.7849,
       "n_cells_gt": 57,
       "n_cells_pred": 69
     },
     {
       "file": "VTB_Q2_2025_36.json",
       "teds_struct": 0.897,
-      "teds": 0.8472,
+      "teds": 0.8492,
       "n_cells_gt": 182,
       "n_cells_pred": 203
     },
@@ -6891,21 +6891,21 @@
     {
       "file": "VTB_Q2_2025_42.json",
       "teds_struct": 1.0,
-      "teds": 0.9481,
+      "teds": 0.9542,
       "n_cells_gt": 33,
       "n_cells_pred": 33
     },
     {
       "file": "VTB_Q2_2025_6.json",
       "teds_struct": 1.0,
-      "teds": 0.9195,
+      "teds": 0.9232,
       "n_cells_gt": 24,
       "n_cells_pred": 24
     },
     {
       "file": "VTB_Q2_2025_7.json",
       "teds_struct": 0.8812,
-      "teds": 0.8189,
+      "teds": 0.8366,
       "n_cells_gt": 66,
       "n_cells_pred": 75
     },
@@ -6919,14 +6919,14 @@
     {
       "file": "VTB_Q3_2023_15.json",
       "teds_struct": 1.0,
-      "teds": 0.9087,
+      "teds": 0.9472,
       "n_cells_gt": 15,
       "n_cells_pred": 15
     },
     {
       "file": "VTB_Q3_2023_30.json",
       "teds_struct": 0.8652,
-      "teds": 0.7666,
+      "teds": 0.786,
       "n_cells_gt": 57,
       "n_cells_pred": 66
     },
@@ -6947,21 +6947,21 @@
     {
       "file": "VTB_Q3_2023_40.json",
       "teds_struct": 0.914,
-      "teds": 0.8338,
+      "teds": 0.8521,
       "n_cells_gt": 63,
       "n_cells_pred": 69
     },
     {
       "file": "VTB_Q3_2024_31.json",
       "teds_struct": 0.897,
-      "teds": 0.8155,
+      "teds": 0.8197,
       "n_cells_gt": 182,
       "n_cells_pred": 203
     },
     {
       "file": "VTB_Q3_2024_36.json",
       "teds_struct": 0.897,
-      "teds": 0.7981,
+      "teds": 0.8003,
       "n_cells_gt": 182,
       "n_cells_pred": 203
     },
@@ -6975,14 +6975,14 @@
     {
       "file": "VTB_Q4_2023_38.json",
       "teds_struct": 1.0,
-      "teds": 0.8212,
+      "teds": 0.8879,
       "n_cells_gt": 16,
       "n_cells_pred": 16
     },
     {
       "file": "VTB_Q4_2023_44.json",
       "teds_struct": 0.9394,
-      "teds": 0.712,
+      "teds": 0.757,
       "n_cells_gt": 154,
       "n_cells_pred": 164
     },
@@ -6996,7 +6996,7 @@
     {
       "file": "VTB_Q4_2024_27.json",
       "teds_struct": 0.9592,
-      "teds": 0.9323,
+      "teds": 0.9333,
       "n_cells_gt": 210,
       "n_cells_pred": 219
     },

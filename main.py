@@ -25,7 +25,7 @@ Examples:
 OCR mode (--ocr, default from OCR_MODE in config/settings.py = "hybrid"):
   hybrid : Surya text + PP-OCRv5 numbers (steps 1, 2, 3) - Surya was best on text, PP-OCRv5 best on numbers
   surya  : Surya only; steps 2-3 are skipped and step 6 reads 01_surya_ocr directly.
-           On the 1,000 table images of the evaluation set Surya-only scored a higher table TEDS than hybrid (0.916 vs 0.872).
+           On the 1,000 table images of the evaluation set Surya-only scored a higher table TEDS than hybrid (0.926 vs 0.892).
 
 Step 8 uses the model(s) marked "default": true in config/llm_models.json. Without an API key it runs without the LLM
 (the complete markdown is still built from the OCR) and does NOT stop the pipeline.

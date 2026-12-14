@@ -3,7 +3,7 @@ check_structure_threshold.py - find out which TATR confidence threshold a finish
 
 Step 5 keeps only the rows, columns and spanning cells whose score is >= the threshold and writes that score into
 every object of <image>.json. The lowest score in a run's structure folder therefore bounds the threshold it used:
-  - any score in [0.3, 0.5)  -> the run used a threshold <= that score (the old default 0.3), not 0.5;
+  - any score in [0.3, 0.5)  -> the run used a threshold <= that score (e.g. 0.3), not 0.5;
   - every score >= 0.5       -> consistent with 0.5 (with 0.3, 1,000 tables almost always contain some 0.3-0.5 objects).
 
     py -3.10 tools/check_structure_threshold.py validation_predictions\\_structure
@@ -62,7 +62,7 @@ def main():
         print("\nAll scores are 1.0: this looks like the hand-made ground truth, not a TATR run.")
     elif lo < 0.5:
         print(f"\nConclusion: the run kept objects down to {lo:.3f}, so its threshold was <= {lo:.3f} "
-              f"(the old default 0.3), NOT 0.5.")
+              f"(e.g. 0.3), NOT 0.5.")
     else:
         print("\nConclusion: no object below 0.5, consistent with threshold 0.5.")
 
